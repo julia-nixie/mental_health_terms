@@ -24,6 +24,11 @@ REMOVE = {
     34: "function verbs and prepositions (keeping, through, provide, shall, want, set)",
     17: "qualifying adverbs and adjectives (special, general, especially, often)",
     3: "time and position words (around, period, come, during, before, next)",
+    6: "quantity and level words (up, rank, increase, rise, high, value)",
+    14: "abstract classification words (concept, category, type, class)",
+    19: "abstract relation words (against, condition, cause, outcome, case)",
+    26: "perception and appearance words (see, visible, appear, manifest)",
+    32: "abstract qualifiers (pure, affect, actual, true, justice)",
 }
 
 
