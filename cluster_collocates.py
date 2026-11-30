@@ -18,7 +18,8 @@ Output:
 
 Usage: python3 cluster_collocates.py [--model Qwen/Qwen3-Embedding-0.6B] [--clusters 20]
 
-With no --clusters the full tree is built (n_clusters=None, distance_threshold=0) and written as
+With --distance-threshold T the tree is cut at linkage distance T instead (the number of clusters follows
+from T). With neither option the full tree is built (n_clusters=None, distance_threshold=0) and written as
 autism_collocate_tree.csv (scipy linkage layout: child_1, child_2, distance, size; node n+i is row i;
 leaf numbers refer to autism_collocate_leaves.csv); with --clusters N the tree is cut into N flat
 clusters and the two cluster files are written instead.
@@ -40,6 +41,8 @@ def main():
     ap.add_argument("--model", default="Qwen/Qwen3-Embedding-0.6B")
     ap.add_argument("--clusters", type=int, default=None,
                     help="cut the tree into this many flat clusters; default None = the full tree, no cut")
+    ap.add_argument("--distance-threshold", type=float, default=None,
+                    help="cut the tree at this linkage distance (n_clusters=None, distance_threshold=T)")
     ap.add_argument("--linkage", default="ward")
     ap.add_argument("--batch-size", type=int, default=64)
     ap.add_argument("--prefix", default=str(HERE / "autism_collocate"))
@@ -72,7 +75,7 @@ def main():
     kw = dict(linkage=args.linkage)
     if args.linkage != "ward":
         kw["metric"] = "cosine"
-    if args.clusters is None:
+    if args.clusters is None and args.distance_threshold is None:
         # n_clusters=None with distance_threshold=0 builds the whole tree down to single words.
         model = AgglomerativeClustering(n_clusters=None, distance_threshold=0, compute_distances=True, **kw).fit(emb)
         n = len(words)
@@ -90,7 +93,11 @@ def main():
             wr.writerows(enumerate(words))
         print(f"wrote {args.prefix}_tree.csv ({n - 1} merges) and {args.prefix}_leaves.csv")
         return
-    labels = AgglomerativeClustering(n_clusters=args.clusters, **kw).fit_predict(emb)
+    if args.distance_threshold is not None:
+        labels = AgglomerativeClustering(n_clusters=None, distance_threshold=args.distance_threshold, **kw).fit_predict(emb)
+    else:
+        labels = AgglomerativeClustering(n_clusters=args.clusters, **kw).fit_predict(emb)
+    print(f"{len(set(labels))} clusters")
 
     with open(args.prefix + "_clusters.csv", "w", newline="", encoding="utf-8") as f:
         wr = csv.writer(f)
