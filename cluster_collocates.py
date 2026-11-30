@@ -16,7 +16,7 @@ Output:
                                       total_frequency
     autism_collocate_cluster_summary.csv   cluster, size, closest_to_centre (10 lemmas)
 
-Usage: python3 cluster_collocates.py [--model Qwen/Qwen3-Embedding-0.6B] [--clusters 30]
+Usage: python3 cluster_collocates.py [--model Qwen/Qwen3-Embedding-0.6B] [--clusters 20]
 """
 import argparse
 import csv
@@ -33,7 +33,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", default=str(HERE / "autism_collocates.csv"))
     ap.add_argument("--model", default="Qwen/Qwen3-Embedding-0.6B")
-    ap.add_argument("--clusters", type=int, default=30)
+    ap.add_argument("--clusters", type=int, default=20)
     ap.add_argument("--linkage", default="ward")
     ap.add_argument("--batch-size", type=int, default=64)
     ap.add_argument("--prefix", default=str(HERE / "autism_collocate"))
