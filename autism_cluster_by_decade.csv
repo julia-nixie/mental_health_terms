@@ -1,0 +1,1958 @@
+group,decade,cluster,label,mass_per_year,share
+All terms,1800,13,"constitution, party, government",1.819004e-08,0.031966
+All terms,1810,13,"constitution, party, government",2.415885e-08,0.040244
+All terms,1820,13,"constitution, party, government",2.192769e-08,0.030237
+All terms,1830,13,"constitution, party, government",3.671251e-08,0.040755
+All terms,1840,13,"constitution, party, government",3.311603e-08,0.033331
+All terms,1850,13,"constitution, party, government",2.359662e-08,0.024642
+All terms,1860,13,"constitution, party, government",1.171874e-08,0.010764
+All terms,1870,13,"constitution, party, government",2.640491e-09,0.002731
+All terms,1880,13,"constitution, party, government",1.888660e-09,0.002015
+All terms,1890,13,"constitution, party, government",1.676995e-09,0.001719
+All terms,1900,13,"constitution, party, government",1.428491e-09,0.001343
+All terms,1910,13,"constitution, party, government",6.826609e-10,0.000535
+All terms,1920,13,"constitution, party, government",1.500970e-10,0.000104
+All terms,1930,13,"constitution, party, government",1.969425e-09,0.001027
+All terms,1940,13,"constitution, party, government",2.524740e-09,0.001469
+All terms,1950,13,"constitution, party, government",1.656293e-09,0.000405
+All terms,1960,13,"constitution, party, government",3.119243e-09,0.000402
+All terms,1970,13,"constitution, party, government",9.022637e-09,0.001003
+All terms,1980,13,"constitution, party, government",6.650443e-09,0.000947
+All terms,1990,13,"constitution, party, government",9.035931e-09,0.001799
+All terms,2000,13,"constitution, party, government",2.423059e-08,0.004281
+All terms,2010,13,"constitution, party, government",2.985557e-08,0.004605
+All terms,1800,22,"incompetence, incapable, incompetent",5.932453e-09,0.010425
+All terms,1810,22,"incompetence, incapable, incompetent",1.066017e-08,0.017758
+All terms,1820,22,"incompetence, incapable, incompetent",2.221546e-08,0.030634
+All terms,1830,22,"incompetence, incapable, incompetent",1.837381e-08,0.020397
+All terms,1840,22,"incompetence, incapable, incompetent",3.505151e-08,0.035279
+All terms,1850,22,"incompetence, incapable, incompetent",3.615850e-08,0.037760
+All terms,1860,22,"incompetence, incapable, incompetent",3.978395e-08,0.036543
+All terms,1870,22,"incompetence, incapable, incompetent",2.458657e-08,0.025431
+All terms,1880,22,"incompetence, incapable, incompetent",2.890282e-08,0.030832
+All terms,1890,22,"incompetence, incapable, incompetent",1.260691e-08,0.012924
+All terms,1900,22,"incompetence, incapable, incompetent",4.391743e-09,0.004129
+All terms,1910,22,"incompetence, incapable, incompetent",5.283349e-09,0.004140
+All terms,1920,22,"incompetence, incapable, incompetent",3.378133e-09,0.002333
+All terms,1930,22,"incompetence, incapable, incompetent",4.777388e-09,0.002491
+All terms,1940,22,"incompetence, incapable, incompetent",2.424556e-09,0.001411
+All terms,1950,22,"incompetence, incapable, incompetent",1.570076e-09,0.000384
+All terms,1960,22,"incompetence, incapable, incompetent",5.221261e-09,0.000673
+All terms,1970,22,"incompetence, incapable, incompetent",2.193245e-09,0.000244
+All terms,1980,22,"incompetence, incapable, incompetent",2.352121e-09,0.000335
+All terms,1990,22,"incompetence, incapable, incompetent",2.117669e-09,0.000422
+All terms,2000,22,"incompetence, incapable, incompetent",4.230653e-09,0.000747
+All terms,2010,22,"incompetence, incapable, incompetent",3.420236e-09,0.000528
+All terms,1800,11,"misery, insanity, depravity",1.554200e-07,0.273128
+All terms,1810,11,"misery, insanity, depravity",1.894004e-07,0.315505
+All terms,1820,11,"misery, insanity, depravity",2.017096e-07,0.278149
+All terms,1830,11,"misery, insanity, depravity",2.177929e-07,0.241777
+All terms,1840,11,"misery, insanity, depravity",2.207143e-07,0.222147
+All terms,1850,11,"misery, insanity, depravity",1.602946e-07,0.167394
+All terms,1860,11,"misery, insanity, depravity",1.517092e-07,0.139349
+All terms,1870,11,"misery, insanity, depravity",1.459039e-07,0.150913
+All terms,1880,11,"misery, insanity, depravity",1.301842e-07,0.138874
+All terms,1890,11,"misery, insanity, depravity",1.301843e-07,0.133461
+All terms,1900,11,"misery, insanity, depravity",1.275217e-07,0.119888
+All terms,1910,11,"misery, insanity, depravity",1.407972e-07,0.110334
+All terms,1920,11,"misery, insanity, depravity",1.186945e-07,0.081975
+All terms,1930,11,"misery, insanity, depravity",8.687544e-08,0.045304
+All terms,1940,11,"misery, insanity, depravity",7.054441e-08,0.041059
+All terms,1950,11,"misery, insanity, depravity",6.685574e-08,0.016359
+All terms,1960,11,"misery, insanity, depravity",6.974631e-08,0.008993
+All terms,1970,11,"misery, insanity, depravity",6.130423e-08,0.006812
+All terms,1980,11,"misery, insanity, depravity",3.392244e-08,0.004830
+All terms,1990,11,"misery, insanity, depravity",3.262737e-08,0.006495
+All terms,2000,11,"misery, insanity, depravity",6.276535e-08,0.011089
+All terms,2010,11,"misery, insanity, depravity",1.204781e-07,0.018584
+All terms,1800,1,"damage, menace, defense",4.880248e-08,0.085763
+All terms,1810,1,"damage, menace, defense",3.539135e-08,0.058955
+All terms,1820,1,"damage, menace, defense",4.535851e-08,0.062547
+All terms,1830,1,"damage, menace, defense",6.829659e-08,0.075818
+All terms,1840,1,"damage, menace, defense",4.365604e-08,0.043939
+All terms,1850,1,"damage, menace, defense",2.025434e-08,0.021151
+All terms,1860,1,"damage, menace, defense",3.099587e-08,0.028471
+All terms,1870,1,"damage, menace, defense",1.189749e-08,0.012306
+All terms,1880,1,"damage, menace, defense",8.888012e-09,0.009481
+All terms,1890,1,"damage, menace, defense",8.927013e-09,0.009152
+All terms,1900,1,"damage, menace, defense",1.025278e-08,0.009639
+All terms,1910,1,"damage, menace, defense",1.779934e-08,0.013948
+All terms,1920,1,"damage, menace, defense",2.845600e-08,0.019653
+All terms,1930,1,"damage, menace, defense",3.278492e-08,0.017097
+All terms,1940,1,"damage, menace, defense",4.735181e-08,0.027560
+All terms,1950,1,"damage, menace, defense",3.018154e-08,0.007385
+All terms,1960,1,"damage, menace, defense",6.249445e-08,0.008058
+All terms,1970,1,"damage, menace, defense",3.641358e-08,0.004046
+All terms,1980,1,"damage, menace, defense",3.679053e-08,0.005239
+All terms,1990,1,"damage, menace, defense",3.380780e-08,0.006730
+All terms,2000,1,"damage, menace, defense",3.105907e-08,0.005487
+All terms,2010,1,"damage, menace, defense",7.470177e-08,0.011523
+All terms,1800,37,"motor, transportation, system",1.409298e-08,0.024766
+All terms,1810,37,"motor, transportation, system",1.594612e-08,0.026563
+All terms,1820,37,"motor, transportation, system",1.210605e-08,0.016694
+All terms,1830,37,"motor, transportation, system",1.944814e-08,0.021590
+All terms,1840,37,"motor, transportation, system",1.624156e-08,0.016347
+All terms,1850,37,"motor, transportation, system",1.805481e-08,0.018854
+All terms,1860,37,"motor, transportation, system",2.290244e-08,0.021037
+All terms,1870,37,"motor, transportation, system",1.870450e-08,0.019347
+All terms,1880,37,"motor, transportation, system",1.946750e-08,0.020767
+All terms,1890,37,"motor, transportation, system",1.776726e-08,0.018214
+All terms,1900,37,"motor, transportation, system",1.601492e-08,0.015056
+All terms,1910,37,"motor, transportation, system",1.387429e-08,0.010872
+All terms,1920,37,"motor, transportation, system",1.048508e-08,0.007241
+All terms,1930,37,"motor, transportation, system",9.305562e-09,0.004853
+All terms,1940,37,"motor, transportation, system",1.005922e-08,0.005855
+All terms,1950,37,"motor, transportation, system",9.595182e-09,0.002348
+All terms,1960,37,"motor, transportation, system",9.201917e-09,0.001186
+All terms,1970,37,"motor, transportation, system",8.463566e-09,0.000940
+All terms,1980,37,"motor, transportation, system",1.013987e-08,0.001444
+All terms,1990,37,"motor, transportation, system",5.491114e-09,0.001093
+All terms,2000,37,"motor, transportation, system",5.147074e-09,0.000909
+All terms,2010,37,"motor, transportation, system",1.976712e-09,0.000305
+All terms,1800,38,"joy, positive, successful",1.637616e-08,0.028779
+All terms,1810,38,"joy, positive, successful",2.366179e-08,0.039416
+All terms,1820,38,"joy, positive, successful",1.760352e-08,0.024274
+All terms,1830,38,"joy, positive, successful",2.036910e-09,0.002261
+All terms,1840,38,"joy, positive, successful",1.218856e-08,0.012268
+All terms,1850,38,"joy, positive, successful",7.839693e-09,0.008187
+All terms,1860,38,"joy, positive, successful",5.114938e-09,0.004698
+All terms,1870,38,"joy, positive, successful",4.308638e-09,0.004457
+All terms,1880,38,"joy, positive, successful",2.611816e-09,0.002786
+All terms,1890,38,"joy, positive, successful",8.673908e-09,0.008892
+All terms,1900,38,"joy, positive, successful",4.906904e-09,0.004613
+All terms,1910,38,"joy, positive, successful",2.829714e-08,0.022175
+All terms,1920,38,"joy, positive, successful",2.709245e-08,0.018711
+All terms,1930,38,"joy, positive, successful",9.841130e-09,0.005132
+All terms,1940,38,"joy, positive, successful",6.792320e-09,0.003953
+All terms,1950,38,"joy, positive, successful",1.094494e-08,0.002678
+All terms,1960,38,"joy, positive, successful",1.861170e-08,0.002400
+All terms,1970,38,"joy, positive, successful",2.894108e-08,0.003216
+All terms,1980,38,"joy, positive, successful",2.446756e-08,0.003484
+All terms,1990,38,"joy, positive, successful",1.157869e-08,0.002305
+All terms,2000,38,"joy, positive, successful",1.378168e-08,0.002435
+All terms,2010,38,"joy, positive, successful",1.253446e-08,0.001933
+All terms,1800,20,"house, home, housing",2.079870e-08,0.036551
+All terms,1810,20,"house, home, housing",2.867301e-08,0.047764
+All terms,1820,20,"house, home, housing",6.241652e-08,0.086070
+All terms,1830,20,"house, home, housing",6.532806e-08,0.072522
+All terms,1840,20,"house, home, housing",1.005828e-07,0.101236
+All terms,1850,20,"house, home, housing",1.249242e-07,0.130457
+All terms,1860,20,"house, home, housing",1.797167e-07,0.165075
+All terms,1870,20,"house, home, housing",1.648424e-07,0.170502
+All terms,1880,20,"house, home, housing",1.390143e-07,0.148294
+All terms,1890,20,"house, home, housing",7.930909e-08,0.081305
+All terms,1900,20,"house, home, housing",8.026083e-08,0.075456
+All terms,1910,20,"house, home, housing",2.782870e-08,0.021808
+All terms,1920,20,"house, home, housing",1.095017e-08,0.007563
+All terms,1930,20,"house, home, housing",9.515923e-09,0.004962
+All terms,1940,20,"house, home, housing",8.864222e-09,0.005159
+All terms,1950,20,"house, home, housing",1.111597e-08,0.002720
+All terms,1960,20,"house, home, housing",1.942678e-08,0.002505
+All terms,1970,20,"house, home, housing",1.552714e-07,0.017253
+All terms,1980,20,"house, home, housing",3.227286e-07,0.045955
+All terms,1990,20,"house, home, housing",2.963373e-07,0.058994
+All terms,2000,20,"house, home, housing",1.816255e-07,0.032089
+All terms,2010,20,"house, home, housing",8.118339e-08,0.012523
+All terms,1800,2,"crop, verge, air",9.047420e-08,0.158995
+All terms,1810,2,"crop, verge, air",7.020355e-08,0.116946
+All terms,1820,2,"crop, verge, air",7.741179e-08,0.106747
+All terms,1830,2,"crop, verge, air",5.934098e-08,0.065876
+All terms,1840,2,"crop, verge, air",5.657589e-08,0.056943
+All terms,1850,2,"crop, verge, air",5.116074e-08,0.053427
+All terms,1860,2,"crop, verge, air",3.938904e-08,0.036180
+All terms,1870,2,"crop, verge, air",3.229744e-08,0.033406
+All terms,1880,2,"crop, verge, air",6.925416e-08,0.073877
+All terms,1890,2,"crop, verge, air",1.684884e-07,0.172729
+All terms,1900,2,"crop, verge, air",1.731792e-07,0.162812
+All terms,1910,2,"crop, verge, air",1.571327e-07,0.123135
+All terms,1920,2,"crop, verge, air",1.764546e-07,0.121866
+All terms,1930,2,"crop, verge, air",1.809768e-07,0.094376
+All terms,1940,2,"crop, verge, air",1.687366e-07,0.098211
+All terms,1950,2,"crop, verge, air",1.458702e-07,0.035693
+All terms,1960,2,"crop, verge, air",1.097894e-07,0.014156
+All terms,1970,2,"crop, verge, air",7.568589e-08,0.008410
+All terms,1980,2,"crop, verge, air",4.378192e-08,0.006234
+All terms,1990,2,"crop, verge, air",4.080657e-08,0.008124
+All terms,2000,2,"crop, verge, air",2.634754e-08,0.004655
+All terms,2010,2,"crop, verge, air",2.238376e-08,0.003453
+All terms,1800,36,"nation, district, town",2.342296e-08,0.041162
+All terms,1810,36,"nation, district, town",3.076906e-08,0.051255
+All terms,1820,36,"nation, district, town",7.628976e-09,0.010520
+All terms,1830,36,"nation, district, town",5.787088e-09,0.006424
+All terms,1840,36,"nation, district, town",6.022030e-09,0.006061
+All terms,1850,36,"nation, district, town",4.211298e-09,0.004398
+All terms,1860,36,"nation, district, town",7.525038e-09,0.006912
+All terms,1870,36,"nation, district, town",1.140365e-08,0.011795
+All terms,1880,36,"nation, district, town",1.042633e-08,0.011122
+All terms,1890,36,"nation, district, town",1.184419e-08,0.012142
+All terms,1900,36,"nation, district, town",1.535512e-08,0.014436
+All terms,1910,36,"nation, district, town",1.493825e-08,0.011706
+All terms,1920,36,"nation, district, town",1.989821e-08,0.013742
+All terms,1930,36,"nation, district, town",2.161450e-08,0.011272
+All terms,1940,36,"nation, district, town",2.152115e-08,0.012526
+All terms,1950,36,"nation, district, town",2.621176e-08,0.006414
+All terms,1960,36,"nation, district, town",2.177595e-08,0.002808
+All terms,1970,36,"nation, district, town",3.166986e-08,0.003519
+All terms,1980,36,"nation, district, town",2.950691e-08,0.004202
+All terms,1990,36,"nation, district, town",4.756542e-08,0.009469
+All terms,2000,36,"nation, district, town",7.717953e-08,0.013636
+All terms,2010,36,"nation, district, town",8.935211e-08,0.013783
+All terms,1800,8,"management, agency, serve",2.504942e-08,0.044021
+All terms,1810,8,"management, agency, serve",3.365199e-08,0.056058
+All terms,1820,8,"management, agency, serve",2.399832e-08,0.033093
+All terms,1830,8,"management, agency, serve",3.827910e-08,0.042495
+All terms,1840,8,"management, agency, serve",1.204884e-07,0.121271
+All terms,1850,8,"management, agency, serve",1.305307e-07,0.136312
+All terms,1860,8,"management, agency, serve",1.339255e-07,0.123014
+All terms,1870,8,"management, agency, serve",2.820274e-08,0.029171
+All terms,1880,8,"management, agency, serve",1.615279e-08,0.017231
+All terms,1890,8,"management, agency, serve",1.932476e-08,0.019811
+All terms,1900,8,"management, agency, serve",3.457991e-08,0.032510
+All terms,1910,8,"management, agency, serve",5.144547e-08,0.040315
+All terms,1920,8,"management, agency, serve",7.126565e-08,0.049219
+All terms,1930,8,"management, agency, serve",8.174097e-08,0.042627
+All terms,1940,8,"management, agency, serve",9.266501e-08,0.053934
+All terms,1950,8,"management, agency, serve",1.496394e-07,0.036615
+All terms,1960,8,"management, agency, serve",1.833349e-07,0.023638
+All terms,1970,8,"management, agency, serve",2.148167e-07,0.023870
+All terms,1980,8,"management, agency, serve",2.482670e-07,0.035352
+All terms,1990,8,"management, agency, serve",1.447194e-07,0.028810
+All terms,2000,8,"management, agency, serve",1.178749e-07,0.020826
+All terms,2010,8,"management, agency, serve",6.075216e-08,0.009371
+All terms,1820,28,"cretin, gene, cell",2.465352e-09,0.003400
+All terms,1830,28,"cretin, gene, cell",3.520670e-09,0.003908
+All terms,1840,28,"cretin, gene, cell",5.030552e-09,0.005063
+All terms,1850,28,"cretin, gene, cell",1.481323e-08,0.015469
+All terms,1860,28,"cretin, gene, cell",7.494571e-09,0.006884
+All terms,1870,28,"cretin, gene, cell",7.684255e-09,0.007948
+All terms,1880,28,"cretin, gene, cell",6.411117e-09,0.006839
+All terms,1890,28,"cretin, gene, cell",1.153513e-08,0.011825
+All terms,1900,28,"cretin, gene, cell",4.963604e-09,0.004666
+All terms,1910,28,"cretin, gene, cell",4.145070e-09,0.003248
+All terms,1920,28,"cretin, gene, cell",7.996088e-09,0.005522
+All terms,1930,28,"cretin, gene, cell",4.386025e-09,0.002287
+All terms,1940,28,"cretin, gene, cell",1.850311e-09,0.001077
+All terms,1950,28,"cretin, gene, cell",3.001627e-09,0.000734
+All terms,1960,28,"cretin, gene, cell",2.429024e-09,0.000313
+All terms,1970,28,"cretin, gene, cell",9.289726e-09,0.001032
+All terms,1980,28,"cretin, gene, cell",4.126267e-09,0.000588
+All terms,1990,28,"cretin, gene, cell",1.257305e-08,0.002503
+All terms,2000,28,"cretin, gene, cell",1.160565e-08,0.002050
+All terms,2010,28,"cretin, gene, cell",9.671405e-09,0.001492
+All terms,1800,10,"mol, mold, absorption",8.532725e-09,0.014995
+All terms,1810,10,"mol, mold, absorption",9.659663e-09,0.016091
+All terms,1820,10,"mol, mold, absorption",1.995941e-08,0.027523
+All terms,1830,10,"mol, mold, absorption",1.719370e-08,0.019087
+All terms,1840,10,"mol, mold, absorption",1.376265e-08,0.013852
+All terms,1850,10,"mol, mold, absorption",1.435230e-08,0.014988
+All terms,1860,10,"mol, mold, absorption",2.008466e-08,0.018448
+All terms,1870,10,"mol, mold, absorption",2.415495e-08,0.024984
+All terms,1880,10,"mol, mold, absorption",4.610562e-08,0.049183
+All terms,1890,10,"mol, mold, absorption",4.955824e-08,0.050805
+All terms,1900,10,"mol, mold, absorption",6.295759e-08,0.059189
+All terms,1910,10,"mol, mold, absorption",5.132012e-08,0.040216
+All terms,1920,10,"mol, mold, absorption",5.325277e-08,0.036778
+All terms,1930,10,"mol, mold, absorption",6.948681e-08,0.036236
+All terms,1940,10,"mol, mold, absorption",6.879180e-08,0.040039
+All terms,1950,10,"mol, mold, absorption",5.484777e-08,0.013421
+All terms,1960,10,"mol, mold, absorption",4.697922e-08,0.006057
+All terms,1970,10,"mol, mold, absorption",5.354390e-08,0.005950
+All terms,1980,10,"mol, mold, absorption",5.098927e-08,0.007261
+All terms,1990,10,"mol, mold, absorption",3.801928e-08,0.007569
+All terms,2000,10,"mol, mold, absorption",4.435196e-08,0.007836
+All terms,2010,10,"mol, mold, absorption",6.326786e-08,0.009759
+All terms,1800,24,"infancy, offspring, fecundation",1.667936e-08,0.029312
+All terms,1810,24,"infancy, offspring, fecundation",1.423781e-08,0.023717
+All terms,1820,24,"infancy, offspring, fecundation",1.338749e-08,0.018461
+All terms,1830,24,"infancy, offspring, fecundation",1.332866e-08,0.014796
+All terms,1840,24,"infancy, offspring, fecundation",3.044736e-08,0.030645
+All terms,1850,24,"infancy, offspring, fecundation",1.840573e-08,0.019221
+All terms,1860,24,"infancy, offspring, fecundation",2.367603e-08,0.021747
+All terms,1870,24,"infancy, offspring, fecundation",3.043275e-08,0.031478
+All terms,1880,24,"infancy, offspring, fecundation",2.908419e-08,0.031026
+All terms,1890,24,"infancy, offspring, fecundation",3.444628e-08,0.035313
+All terms,1900,24,"infancy, offspring, fecundation",3.766094e-08,0.035406
+All terms,1910,24,"infancy, offspring, fecundation",2.662654e-08,0.020866
+All terms,1920,24,"infancy, offspring, fecundation",2.354308e-08,0.016260
+All terms,1930,24,"infancy, offspring, fecundation",3.326086e-08,0.017345
+All terms,1940,24,"infancy, offspring, fecundation",2.328576e-08,0.013553
+All terms,1950,24,"infancy, offspring, fecundation",3.142370e-08,0.007689
+All terms,1960,24,"infancy, offspring, fecundation",6.091019e-08,0.007853
+All terms,1970,24,"infancy, offspring, fecundation",1.369317e-07,0.015215
+All terms,1980,24,"infancy, offspring, fecundation",1.226992e-07,0.017472
+All terms,1990,24,"infancy, offspring, fecundation",8.050773e-08,0.016027
+All terms,2000,24,"infancy, offspring, fecundation",9.320264e-08,0.016467
+All terms,2010,24,"infancy, offspring, fecundation",2.115050e-07,0.032625
+All terms,1800,18,"industry, business, employment",9.393437e-09,0.016508
+All terms,1810,18,"industry, business, employment",5.635131e-09,0.009387
+All terms,1820,18,"industry, business, employment",1.274593e-08,0.017576
+All terms,1830,18,"industry, business, employment",8.775426e-09,0.009742
+All terms,1840,18,"industry, business, employment",2.230972e-09,0.002245
+All terms,1850,18,"industry, business, employment",7.280307e-09,0.007603
+All terms,1860,18,"industry, business, employment",2.413988e-09,0.002217
+All terms,1870,18,"industry, business, employment",1.773363e-08,0.018342
+All terms,1880,18,"industry, business, employment",2.413568e-08,0.025747
+All terms,1890,18,"industry, business, employment",2.356215e-08,0.024155
+All terms,1900,18,"industry, business, employment",2.348931e-08,0.022083
+All terms,1910,18,"industry, business, employment",1.982509e-08,0.015536
+All terms,1920,18,"industry, business, employment",4.818059e-08,0.033275
+All terms,1930,18,"industry, business, employment",5.589799e-08,0.029150
+All terms,1940,18,"industry, business, employment",2.434847e-08,0.014172
+All terms,1950,18,"industry, business, employment",3.594826e-08,0.008796
+All terms,1960,18,"industry, business, employment",5.360367e-08,0.006911
+All terms,1970,18,"industry, business, employment",5.165772e-08,0.005740
+All terms,1980,18,"industry, business, employment",5.126038e-08,0.007299
+All terms,1990,18,"industry, business, employment",3.642184e-08,0.007251
+All terms,2000,18,"industry, business, employment",2.596576e-08,0.004588
+All terms,2010,18,"industry, business, employment",2.284222e-08,0.003523
+All terms,1800,27,"suspect, criminal, offender",2.482884e-10,0.000436
+All terms,1810,27,"suspect, criminal, offender",3.164856e-09,0.005272
+All terms,1820,27,"suspect, criminal, offender",1.078466e-09,0.001487
+All terms,1830,27,"suspect, criminal, offender",9.126110e-10,0.001013
+All terms,1840,27,"suspect, criminal, offender",1.286216e-10,0.000129
+All terms,1850,27,"suspect, criminal, offender",2.152425e-09,0.002248
+All terms,1860,27,"suspect, criminal, offender",2.085815e-09,0.001916
+All terms,1870,27,"suspect, criminal, offender",4.264823e-09,0.004411
+All terms,1880,27,"suspect, criminal, offender",3.007085e-09,0.003208
+All terms,1890,27,"suspect, criminal, offender",3.902346e-09,0.004001
+All terms,1900,27,"suspect, criminal, offender",7.455692e-09,0.007009
+All terms,1910,27,"suspect, criminal, offender",1.430674e-08,0.011211
+All terms,1920,27,"suspect, criminal, offender",1.022253e-08,0.007060
+All terms,1930,27,"suspect, criminal, offender",1.024152e-08,0.005341
+All terms,1940,27,"suspect, criminal, offender",7.865971e-09,0.004578
+All terms,1950,27,"suspect, criminal, offender",6.366961e-09,0.001558
+All terms,1960,27,"suspect, criminal, offender",1.908864e-09,0.000246
+All terms,1970,27,"suspect, criminal, offender",3.570024e-09,0.000397
+All terms,1980,27,"suspect, criminal, offender",5.175935e-09,0.000737
+All terms,1990,27,"suspect, criminal, offender",7.161575e-09,0.001426
+All terms,2000,27,"suspect, criminal, offender",1.289022e-08,0.002277
+All terms,2010,27,"suspect, criminal, offender",5.988836e-09,0.000924
+All terms,1800,29,"speaks, speech, speak",2.178431e-09,0.003828
+All terms,1810,29,"speaks, speech, speak",1.982857e-10,0.000330
+All terms,1820,29,"speaks, speech, speak",1.700912e-09,0.002345
+All terms,1830,29,"speaks, speech, speak",1.929396e-09,0.002142
+All terms,1840,29,"speaks, speech, speak",3.524209e-09,0.003547
+All terms,1850,29,"speaks, speech, speak",2.917182e-09,0.003046
+All terms,1860,29,"speaks, speech, speak",4.793340e-09,0.004403
+All terms,1870,29,"speaks, speech, speak",2.063739e-09,0.002135
+All terms,1880,29,"speaks, speech, speak",1.951014e-09,0.002081
+All terms,1890,29,"speaks, speech, speak",2.516698e-09,0.002580
+All terms,1900,29,"speaks, speech, speak",1.914047e-09,0.001799
+All terms,1910,29,"speaks, speech, speak",1.714772e-09,0.001344
+All terms,1920,29,"speaks, speech, speak",4.807469e-10,0.000332
+All terms,1930,29,"speaks, speech, speak",4.794003e-10,0.000250
+All terms,1940,29,"speaks, speech, speak",1.818012e-09,0.001058
+All terms,1950,29,"speaks, speech, speak",2.669201e-09,0.000653
+All terms,1960,29,"speaks, speech, speak",1.002989e-08,0.001293
+All terms,1970,29,"speaks, speech, speak",1.999065e-08,0.002221
+All terms,1980,29,"speaks, speech, speak",1.301029e-08,0.001853
+All terms,1990,29,"speaks, speech, speak",1.676218e-08,0.003337
+All terms,2000,29,"speaks, speech, speak",3.002132e-08,0.005304
+All terms,2010,29,"speaks, speech, speak",5.553817e-08,0.008567
+All terms,1800,23,"hebephrenia, imbecility, cerebral",6.966461e-09,0.012243
+All terms,1820,23,"hebephrenia, imbecility, cerebral",5.763649e-10,0.000795
+All terms,1830,23,"hebephrenia, imbecility, cerebral",1.800947e-08,0.019993
+All terms,1840,23,"hebephrenia, imbecility, cerebral",1.576611e-08,0.015868
+All terms,1850,23,"hebephrenia, imbecility, cerebral",2.691346e-08,0.028105
+All terms,1860,23,"hebephrenia, imbecility, cerebral",5.815596e-08,0.053418
+All terms,1870,23,"hebephrenia, imbecility, cerebral",9.727037e-08,0.100610
+All terms,1880,23,"hebephrenia, imbecility, cerebral",1.077966e-07,0.114992
+All terms,1890,23,"hebephrenia, imbecility, cerebral",1.397799e-07,0.143298
+All terms,1900,23,"hebephrenia, imbecility, cerebral",1.453828e-07,0.136680
+All terms,1910,23,"hebephrenia, imbecility, cerebral",9.145369e-08,0.071667
+All terms,1920,23,"hebephrenia, imbecility, cerebral",5.560254e-08,0.038401
+All terms,1930,23,"hebephrenia, imbecility, cerebral",4.471606e-08,0.023319
+All terms,1940,23,"hebephrenia, imbecility, cerebral",2.682361e-08,0.015612
+All terms,1950,23,"hebephrenia, imbecility, cerebral",2.396150e-08,0.005863
+All terms,1960,23,"hebephrenia, imbecility, cerebral",1.697646e-08,0.002189
+All terms,1970,23,"hebephrenia, imbecility, cerebral",2.216169e-08,0.002463
+All terms,1980,23,"hebephrenia, imbecility, cerebral",9.702248e-09,0.001382
+All terms,1990,23,"hebephrenia, imbecility, cerebral",6.956206e-08,0.013848
+All terms,2000,23,"hebephrenia, imbecility, cerebral",4.146128e-07,0.073253
+All terms,2010,23,"hebephrenia, imbecility, cerebral",1.159662e-06,0.178880
+All terms,1800,35,"intellect, mind, think",8.946520e-08,0.157222
+All terms,1810,35,"intellect, mind, think",8.740613e-08,0.145602
+All terms,1820,35,"intellect, mind, think",1.493841e-07,0.205994
+All terms,1830,35,"intellect, mind, think",1.912972e-07,0.212364
+All terms,1840,35,"intellect, mind, think",1.730173e-07,0.174141
+All terms,1850,35,"intellect, mind, think",1.418777e-07,0.148161
+All terms,1860,35,"intellect, mind, think",1.086223e-07,0.099773
+All terms,1870,35,"intellect, mind, think",7.189922e-08,0.074368
+All terms,1880,35,"intellect, mind, think",5.437424e-08,0.058004
+All terms,1890,35,"intellect, mind, think",4.079984e-08,0.041827
+All terms,1900,35,"intellect, mind, think",2.831521e-08,0.026620
+All terms,1910,35,"intellect, mind, think",4.500534e-08,0.035268
+All terms,1920,35,"intellect, mind, think",9.744894e-08,0.067302
+All terms,1930,35,"intellect, mind, think",3.982105e-07,0.207660
+All terms,1940,35,"intellect, mind, think",4.226087e-07,0.245973
+All terms,1950,35,"intellect, mind, think",1.650331e-06,0.403821
+All terms,1960,35,"intellect, mind, think",3.864950e-06,0.498329
+All terms,1970,35,"intellect, mind, think",4.170706e-06,0.463434
+All terms,1980,35,"intellect, mind, think",2.830021e-06,0.402980
+All terms,1990,35,"intellect, mind, think",1.506036e-06,0.299816
+All terms,2000,35,"intellect, mind, think",8.791791e-07,0.155332
+All terms,2010,35,"intellect, mind, think",3.901327e-07,0.060179
+All terms,1800,33,"teaching, educational, education",4.147365e-09,0.007288
+All terms,1810,33,"teaching, educational, education",1.824099e-10,0.000304
+All terms,1820,33,"teaching, educational, education",2.419690e-09,0.003337
+All terms,1830,33,"teaching, educational, education",5.420908e-09,0.006018
+All terms,1840,33,"teaching, educational, education",1.786354e-08,0.017980
+All terms,1850,33,"teaching, educational, education",4.066627e-08,0.042467
+All terms,1860,33,"teaching, educational, education",5.974386e-08,0.054876
+All terms,1870,33,"teaching, educational, education",4.794915e-08,0.049595
+All terms,1880,33,"teaching, educational, education",4.274342e-08,0.045597
+All terms,1890,33,"teaching, educational, education",2.165230e-08,0.022197
+All terms,1900,33,"teaching, educational, education",2.674655e-08,0.025145
+All terms,1910,33,"teaching, educational, education",3.812750e-08,0.029878
+All terms,1920,33,"teaching, educational, education",6.324441e-08,0.043679
+All terms,1930,33,"teaching, educational, education",6.121517e-08,0.031923
+All terms,1940,33,"teaching, educational, education",3.675502e-08,0.021393
+All terms,1950,33,"teaching, educational, education",8.639147e-08,0.021139
+All terms,1960,33,"teaching, educational, education",1.433002e-07,0.018476
+All terms,1970,33,"teaching, educational, education",2.015374e-07,0.022394
+All terms,1980,33,"teaching, educational, education",3.356993e-07,0.047802
+All terms,1990,33,"teaching, educational, education",4.486353e-07,0.089313
+All terms,2000,33,"teaching, educational, education",5.881625e-07,0.103916
+All terms,2010,33,"teaching, educational, education",5.587536e-07,0.086189
+All terms,1800,9,"teenager, childhood, teenage",1.115657e-08,0.019606
+All terms,1810,9,"teenager, childhood, teenage",1.676175e-08,0.027922
+All terms,1820,9,"teenager, childhood, teenage",2.862939e-08,0.039479
+All terms,1830,9,"teenager, childhood, teenage",8.804485e-08,0.097741
+All terms,1840,9,"teenager, childhood, teenage",7.909846e-08,0.079612
+All terms,1850,9,"teenager, childhood, teenage",1.068519e-07,0.111584
+All terms,1860,9,"teenager, childhood, teenage",1.660650e-07,0.152535
+All terms,1870,9,"teenager, childhood, teenage",2.097574e-07,0.216959
+All terms,1880,9,"teenager, childhood, teenage",1.807781e-07,0.192846
+All terms,1890,9,"teenager, childhood, teenage",1.728068e-07,0.177156
+All terms,1900,9,"teenager, childhood, teenage",2.397605e-07,0.225408
+All terms,1910,9,"teenager, childhood, teenage",4.944495e-07,0.387470
+All terms,1920,9,"teenager, childhood, teenage",5.711953e-07,0.394488
+All terms,1930,9,"teenager, childhood, teenage",6.960833e-07,0.362996
+All terms,1940,9,"teenager, childhood, teenage",5.411619e-07,0.314975
+All terms,1950,9,"teenager, childhood, teenage",1.564657e-06,0.382858
+All terms,1960,9,"teenager, childhood, teenage",2.757688e-06,0.355563
+All terms,1970,9,"teenager, childhood, teenage",3.460245e-06,0.384490
+All terms,1980,9,"teenager, childhood, teenage",2.586708e-06,0.368333
+All terms,1990,9,"teenager, childhood, teenage",1.910744e-06,0.380384
+All terms,2000,9,"teenager, childhood, teenage",2.315594e-06,0.409117
+All terms,2010,9,"teenager, childhood, teenage",2.586716e-06,0.399006
+All terms,1870,31,"psychoneurological, neurobiology, neurological",8.627921e-11,0.000089
+All terms,1900,31,"psychoneurological, neurobiology, neurological",4.899381e-11,0.000046
+All terms,1910,31,"psychoneurological, neurobiology, neurological",2.608144e-10,0.000204
+All terms,1920,31,"psychoneurological, neurobiology, neurological",5.815273e-09,0.004016
+All terms,1930,31,"psychoneurological, neurobiology, neurological",3.938082e-09,0.002054
+All terms,1940,31,"psychoneurological, neurobiology, neurological",1.943076e-09,0.001131
+All terms,1950,31,"psychoneurological, neurobiology, neurological",1.718787e-09,0.000421
+All terms,1960,31,"psychoneurological, neurobiology, neurological",1.996764e-09,0.000257
+All terms,1970,31,"psychoneurological, neurobiology, neurological",3.380012e-09,0.000376
+All terms,1980,31,"psychoneurological, neurobiology, neurological",1.794762e-09,0.000256
+All terms,1990,31,"psychoneurological, neurobiology, neurological",2.753826e-09,0.000548
+All terms,2000,31,"psychoneurological, neurobiology, neurological",4.440223e-09,0.000784
+All terms,2010,31,"psychoneurological, neurobiology, neurological",3.139639e-09,0.000484
+All terms,1800,16,"disease, medical, diagnose",1.710275e-09,0.003006
+All terms,1810,16,"disease, medical, diagnose",3.673208e-10,0.000612
+All terms,1820,16,"disease, medical, diagnose",4.631106e-10,0.000639
+All terms,1830,16,"disease, medical, diagnose",2.097092e-08,0.023280
+All terms,1840,16,"disease, medical, diagnose",6.091156e-09,0.006131
+All terms,1850,16,"disease, medical, diagnose",2.195347e-09,0.002293
+All terms,1860,16,"disease, medical, diagnose",1.093440e-08,0.010044
+All terms,1870,16,"disease, medical, diagnose",8.021460e-09,0.008297
+All terms,1880,16,"disease, medical, diagnose",7.733777e-09,0.008250
+All terms,1890,16,"disease, medical, diagnose",1.459975e-08,0.014967
+All terms,1900,16,"disease, medical, diagnose",1.493157e-08,0.014038
+All terms,1910,16,"disease, medical, diagnose",2.932969e-08,0.022984
+All terms,1920,16,"disease, medical, diagnose",4.167631e-08,0.028783
+All terms,1930,16,"disease, medical, diagnose",6.622612e-08,0.034536
+All terms,1940,16,"disease, medical, diagnose",5.938205e-08,0.034562
+All terms,1950,16,"disease, medical, diagnose",4.605106e-08,0.011268
+All terms,1960,16,"disease, medical, diagnose",1.757809e-07,0.022664
+All terms,1970,16,"disease, medical, diagnose",1.842784e-07,0.020476
+All terms,1980,16,"disease, medical, diagnose",1.762312e-07,0.025094
+All terms,1990,16,"disease, medical, diagnose",1.857923e-07,0.036987
+All terms,2000,16,"disease, medical, diagnose",5.570268e-07,0.098415
+All terms,2010,16,"disease, medical, diagnose",6.693296e-07,0.103245
+All terms,1810,30,"library, book, newspaper",1.798882e-10,0.000300
+All terms,1840,30,"library, book, newspaper",1.951735e-09,0.001964
+All terms,1850,30,"library, book, newspaper",2.138205e-09,0.002233
+All terms,1860,30,"library, book, newspaper",1.846661e-09,0.001696
+All terms,1870,30,"library, book, newspaper",7.024791e-10,0.000727
+All terms,1880,30,"library, book, newspaper",6.512853e-09,0.006948
+All terms,1890,30,"library, book, newspaper",1.488651e-09,0.001526
+All terms,1900,30,"library, book, newspaper",2.156346e-09,0.002027
+All terms,1910,30,"library, book, newspaper",1.453422e-09,0.001139
+All terms,1920,30,"library, book, newspaper",2.457330e-09,0.001697
+All terms,1930,30,"library, book, newspaper",3.406354e-08,0.017764
+All terms,1940,30,"library, book, newspaper",6.999036e-08,0.040737
+All terms,1950,30,"library, book, newspaper",1.257759e-07,0.030776
+All terms,1960,30,"library, book, newspaper",1.165496e-07,0.015027
+All terms,1970,30,"library, book, newspaper",5.850302e-08,0.006501
+All terms,1980,30,"library, book, newspaper",7.670862e-08,0.010923
+All terms,1990,30,"library, book, newspaper",8.414591e-08,0.016751
+All terms,2000,30,"library, book, newspaper",1.386867e-07,0.024503
+All terms,2010,30,"library, book, newspaper",2.497094e-07,0.038518
+asperger,1990,1,"damage, menace, defense",9.570056e-11,0.003624
+asperger,2000,1,"damage, menace, defense",4.091467e-10,0.001314
+asperger,2010,1,"damage, menace, defense",5.223524e-10,0.002108
+asperger,2000,36,"nation, district, town",1.978207e-10,0.000636
+asperger,2010,36,"nation, district, town",1.345788e-10,0.000543
+asperger,2000,8,"management, agency, serve",9.454722e-10,0.003038
+asperger,2010,8,"management, agency, serve",2.642982e-10,0.001067
+asperger,1970,23,"hebephrenia, imbecility, cerebral",6.439218e-12,0.009841
+asperger,1990,23,"hebephrenia, imbecility, cerebral",7.249137e-10,0.027452
+asperger,2000,23,"hebephrenia, imbecility, cerebral",1.993187e-08,0.064036
+asperger,2010,23,"hebephrenia, imbecility, cerebral",1.446248e-08,0.058370
+asperger,1990,33,"teaching, educational, education",4.304860e-10,0.016302
+asperger,2000,33,"teaching, educational, education",5.513743e-09,0.017714
+asperger,2010,33,"teaching, educational, education",3.026322e-09,0.012214
+asperger,1970,9,"teenager, childhood, teenage",6.473493e-12,0.009893
+asperger,1980,9,"teenager, childhood, teenage",4.482153e-11,0.062774
+asperger,1990,9,"teenager, childhood, teenage",1.676009e-09,0.063468
+asperger,2000,9,"teenager, childhood, teenage",2.806200e-08,0.090156
+asperger,2010,9,"teenager, childhood, teenage",2.785921e-08,0.112438
+asperger,1870,16,"disease, medical, diagnose",1.100785e-10,1.000000
+asperger,1900,16,"disease, medical, diagnose",9.098568e-11,1.000000
+asperger,1910,16,"disease, medical, diagnose",3.363699e-11,1.000000
+asperger,1930,16,"disease, medical, diagnose",1.883915e-10,1.000000
+asperger,1940,16,"disease, medical, diagnose",2.465615e-11,1.000000
+asperger,1950,16,"disease, medical, diagnose",1.089054e-10,1.000000
+asperger,1960,16,"disease, medical, diagnose",5.984764e-11,1.000000
+asperger,1970,16,"disease, medical, diagnose",6.414461e-10,0.980267
+asperger,1980,16,"disease, medical, diagnose",6.691899e-10,0.937226
+asperger,1990,16,"disease, medical, diagnose",2.328747e-08,0.881866
+asperger,2000,16,"disease, medical, diagnose",2.434384e-07,0.782108
+asperger,2010,16,"disease, medical, diagnose",1.948211e-07,0.786286
+asperger,1990,30,"library, book, newspaper",1.924515e-10,0.007288
+asperger,2000,30,"library, book, newspaper",1.276101e-08,0.040998
+asperger,2010,30,"library, book, newspaper",6.683572e-09,0.026974
+atypical autism,1970,13,"constitution, party, government",1.752254e-10,0.058990
+atypical autism,1990,13,"constitution, party, government",1.869602e-10,0.226991
+atypical autism,2000,13,"constitution, party, government",1.189357e-10,0.079176
+atypical autism,1970,11,"misery, insanity, depravity",1.130917e-10,0.038073
+atypical autism,1990,11,"misery, insanity, depravity",6.472780e-11,0.078587
+atypical autism,2010,1,"damage, menace, defense",3.331497e-10,0.218646
+atypical autism,1950,2,"crop, verge, air",2.077483e-11,1.000000
+atypical autism,1960,2,"crop, verge, air",3.611388e-10,0.479854
+atypical autism,1970,2,"crop, verge, air",8.030234e-10,0.270342
+atypical autism,1980,2,"crop, verge, air",1.426269e-10,0.191116
+atypical autism,2010,8,"management, agency, serve",1.398689e-10,0.091796
+atypical autism,1960,9,"teenager, childhood, teenage",9.112447e-12,0.012108
+atypical autism,1970,9,"teenager, childhood, teenage",2.599826e-10,0.087524
+atypical autism,1980,9,"teenager, childhood, teenage",1.015974e-10,0.136137
+atypical autism,1990,9,"teenager, childhood, teenage",1.174487e-10,0.142596
+atypical autism,2000,9,"teenager, childhood, teenage",1.750729e-10,0.116546
+atypical autism,2010,9,"teenager, childhood, teenage",1.289028e-10,0.084599
+atypical autism,1960,16,"disease, medical, diagnose",3.823504e-10,0.508038
+atypical autism,1970,16,"disease, medical, diagnose",1.619080e-09,0.545071
+atypical autism,1980,16,"disease, medical, diagnose",5.020618e-10,0.672747
+atypical autism,1990,16,"disease, medical, diagnose",4.545085e-10,0.551826
+atypical autism,2000,16,"disease, medical, diagnose",1.208166e-09,0.804278
+atypical autism,2010,16,"disease, medical, diagnose",9.217765e-10,0.604960
+autism/autistic,1930,13,"constitution, party, government",3.463917e-10,0.021591
+autism/autistic,1950,13,"constitution, party, government",8.212216e-12,0.000145
+autism/autistic,1960,13,"constitution, party, government",7.407764e-11,0.000322
+autism/autistic,1970,13,"constitution, party, government",4.899952e-10,0.000608
+autism/autistic,1980,13,"constitution, party, government",1.016936e-09,0.001114
+autism/autistic,1990,13,"constitution, party, government",1.313106e-09,0.001495
+autism/autistic,2000,13,"constitution, party, government",6.471073e-09,0.003705
+autism/autistic,2010,13,"constitution, party, government",8.780387e-09,0.003674
+autism/autistic,1930,22,"incompetence, incapable, incompetent",4.856622e-10,0.030272
+autism/autistic,1940,22,"incompetence, incapable, incompetent",1.176079e-11,0.000502
+autism/autistic,1950,22,"incompetence, incapable, incompetent",5.939676e-11,0.001046
+autism/autistic,1960,22,"incompetence, incapable, incompetent",1.016237e-09,0.004414
+autism/autistic,1970,22,"incompetence, incapable, incompetent",2.403865e-10,0.000298
+autism/autistic,1980,22,"incompetence, incapable, incompetent",7.465240e-10,0.000818
+autism/autistic,1990,22,"incompetence, incapable, incompetent",6.344368e-10,0.000722
+autism/autistic,2000,22,"incompetence, incapable, incompetent",1.588073e-10,0.000091
+autism/autistic,2010,22,"incompetence, incapable, incompetent",1.472607e-11,0.000006
+autism/autistic,1860,11,"misery, insanity, depravity",3.884907e-11,0.164163
+autism/autistic,1910,11,"misery, insanity, depravity",5.892765e-11,0.010866
+autism/autistic,1920,11,"misery, insanity, depravity",1.436308e-10,0.015449
+autism/autistic,1930,11,"misery, insanity, depravity",2.674358e-10,0.016670
+autism/autistic,1940,11,"misery, insanity, depravity",6.338626e-10,0.027066
+autism/autistic,1950,11,"misery, insanity, depravity",2.199068e-09,0.038734
+autism/autistic,1960,11,"misery, insanity, depravity",4.284149e-09,0.018606
+autism/autistic,1970,11,"misery, insanity, depravity",4.959642e-09,0.006150
+autism/autistic,1980,11,"misery, insanity, depravity",3.475459e-09,0.003808
+autism/autistic,1990,11,"misery, insanity, depravity",2.712547e-09,0.003087
+autism/autistic,2000,11,"misery, insanity, depravity",4.746882e-09,0.002718
+autism/autistic,2010,11,"misery, insanity, depravity",1.279781e-08,0.005355
+autism/autistic,1920,1,"damage, menace, defense",2.482656e-11,0.002670
+autism/autistic,1930,1,"damage, menace, defense",2.475276e-11,0.001543
+autism/autistic,1940,1,"damage, menace, defense",4.756390e-10,0.020310
+autism/autistic,1950,1,"damage, menace, defense",1.765824e-09,0.031103
+autism/autistic,1960,1,"damage, menace, defense",1.977206e-09,0.008587
+autism/autistic,1970,1,"damage, menace, defense",4.165716e-09,0.005165
+autism/autistic,1980,1,"damage, menace, defense",3.589059e-09,0.003933
+autism/autistic,1990,1,"damage, menace, defense",3.277748e-09,0.003731
+autism/autistic,2000,1,"damage, menace, defense",6.735507e-09,0.003857
+autism/autistic,2010,1,"damage, menace, defense",3.775951e-08,0.015801
+autism/autistic,1910,37,"motor, transportation, system",4.671992e-11,0.008615
+autism/autistic,1950,37,"motor, transportation, system",2.636583e-11,0.000464
+autism/autistic,1960,37,"motor, transportation, system",2.207097e-10,0.000959
+autism/autistic,1970,37,"motor, transportation, system",3.016307e-10,0.000374
+autism/autistic,1990,37,"motor, transportation, system",1.276871e-10,0.000145
+autism/autistic,2000,37,"motor, transportation, system",2.973172e-10,0.000170
+autism/autistic,2010,37,"motor, transportation, system",5.686181e-10,0.000238
+autism/autistic,1930,38,"joy, positive, successful",2.216879e-11,0.001382
+autism/autistic,1940,38,"joy, positive, successful",4.668942e-10,0.019937
+autism/autistic,1950,38,"joy, positive, successful",2.463665e-11,0.000434
+autism/autistic,1960,38,"joy, positive, successful",7.057316e-12,0.000031
+autism/autistic,1970,38,"joy, positive, successful",5.256445e-11,0.000065
+autism/autistic,1980,38,"joy, positive, successful",3.426879e-10,0.000376
+autism/autistic,1990,38,"joy, positive, successful",4.031789e-10,0.000459
+autism/autistic,2000,38,"joy, positive, successful",1.368413e-09,0.000784
+autism/autistic,2010,38,"joy, positive, successful",4.876851e-09,0.002041
+autism/autistic,1840,20,"house, home, housing",2.403272e-10,0.267862
+autism/autistic,1870,20,"house, home, housing",8.439353e-10,0.221460
+autism/autistic,1900,20,"house, home, housing",3.059768e-11,0.009681
+autism/autistic,1910,20,"house, home, housing",1.127272e-10,0.020787
+autism/autistic,1940,20,"house, home, housing",4.151024e-10,0.017725
+autism/autistic,1950,20,"house, home, housing",3.601542e-11,0.000634
+autism/autistic,1960,20,"house, home, housing",4.387797e-10,0.001906
+autism/autistic,1970,20,"house, home, housing",5.369311e-10,0.000666
+autism/autistic,1980,20,"house, home, housing",1.117706e-08,0.012248
+autism/autistic,1990,20,"house, home, housing",3.559151e-08,0.040510
+autism/autistic,2000,20,"house, home, housing",6.465766e-08,0.037025
+autism/autistic,2010,20,"house, home, housing",5.359238e-08,0.022426
+autism/autistic,1900,2,"crop, verge, air",1.489516e-11,0.004713
+autism/autistic,1910,2,"crop, verge, air",9.489678e-11,0.017499
+autism/autistic,1920,2,"crop, verge, air",1.182807e-10,0.012723
+autism/autistic,1940,2,"crop, verge, air",2.573696e-11,0.001099
+autism/autistic,1950,2,"crop, verge, air",6.522454e-11,0.001149
+autism/autistic,1960,2,"crop, verge, air",1.107368e-10,0.000481
+autism/autistic,1970,2,"crop, verge, air",6.798028e-11,0.000084
+autism/autistic,1980,2,"crop, verge, air",9.701679e-11,0.000106
+autism/autistic,1990,2,"crop, verge, air",5.363506e-11,0.000061
+autism/autistic,2000,2,"crop, verge, air",8.996627e-11,0.000052
+autism/autistic,2010,2,"crop, verge, air",2.849804e-10,0.000119
+autism/autistic,1840,36,"nation, district, town",1.802454e-10,0.200897
+autism/autistic,1870,36,"nation, district, town",8.439353e-10,0.221460
+autism/autistic,1900,36,"nation, district, town",9.675485e-11,0.030612
+autism/autistic,1910,36,"nation, district, town",7.848631e-11,0.014473
+autism/autistic,1940,36,"nation, district, town",1.107215e-09,0.047279
+autism/autistic,1970,36,"nation, district, town",4.142485e-09,0.005137
+autism/autistic,1980,36,"nation, district, town",2.235447e-09,0.002450
+autism/autistic,1990,36,"nation, district, town",6.820495e-09,0.007763
+autism/autistic,2000,36,"nation, district, town",2.493047e-08,0.014276
+autism/autistic,2010,36,"nation, district, town",2.375656e-08,0.009941
+autism/autistic,1840,8,"management, agency, serve",1.201636e-10,0.133931
+autism/autistic,1900,8,"management, agency, serve",1.570252e-11,0.004968
+autism/autistic,1910,8,"management, agency, serve",2.363238e-11,0.004358
+autism/autistic,1930,8,"management, agency, serve",2.706133e-11,0.001687
+autism/autistic,1940,8,"management, agency, serve",4.315166e-10,0.018426
+autism/autistic,1950,8,"management, agency, serve",3.472408e-10,0.006116
+autism/autistic,1960,8,"management, agency, serve",2.489245e-09,0.010811
+autism/autistic,1970,8,"management, agency, serve",2.426418e-09,0.003009
+autism/autistic,1980,8,"management, agency, serve",3.629234e-09,0.003977
+autism/autistic,1990,8,"management, agency, serve",5.048468e-09,0.005746
+autism/autistic,2000,8,"management, agency, serve",9.464021e-09,0.005419
+autism/autistic,2010,8,"management, agency, serve",1.304803e-08,0.005460
+autism/autistic,1930,28,"cretin, gene, cell",7.453779e-11,0.004646
+autism/autistic,1950,28,"cretin, gene, cell",2.829538e-11,0.000498
+autism/autistic,1970,28,"cretin, gene, cell",7.171835e-12,0.000009
+autism/autistic,1980,28,"cretin, gene, cell",9.962479e-11,0.000109
+autism/autistic,1990,28,"cretin, gene, cell",1.783339e-09,0.002030
+autism/autistic,2000,28,"cretin, gene, cell",2.876247e-09,0.001647
+autism/autistic,2010,28,"cretin, gene, cell",1.044434e-09,0.000437
+autism/autistic,1950,10,"mol, mold, absorption",2.125726e-10,0.003744
+autism/autistic,1960,10,"mol, mold, absorption",6.514615e-10,0.002829
+autism/autistic,1970,10,"mol, mold, absorption",7.808432e-10,0.000968
+autism/autistic,1980,10,"mol, mold, absorption",6.562996e-10,0.000719
+autism/autistic,2010,10,"mol, mold, absorption",7.827772e-09,0.003276
+autism/autistic,1810,24,"infancy, offspring, fecundation",1.673046e-10,0.484871
+autism/autistic,1870,24,"infancy, offspring, fecundation",1.100785e-10,0.028886
+autism/autistic,1880,24,"infancy, offspring, fecundation",3.108101e-11,0.348752
+autism/autistic,1900,24,"infancy, offspring, fecundation",4.710755e-11,0.014904
+autism/autistic,1910,24,"infancy, offspring, fecundation",1.297187e-10,0.023920
+autism/autistic,1920,24,"infancy, offspring, fecundation",2.773158e-10,0.029829
+autism/autistic,1930,24,"infancy, offspring, fecundation",7.165116e-10,0.044661
+autism/autistic,1940,24,"infancy, offspring, fecundation",2.370381e-09,0.101217
+autism/autistic,1950,24,"infancy, offspring, fecundation",1.431622e-08,0.252163
+autism/autistic,1960,24,"infancy, offspring, fecundation",4.465201e-08,0.193923
+autism/autistic,1970,24,"infancy, offspring, fecundation",1.172150e-07,0.145342
+autism/autistic,1980,24,"infancy, offspring, fecundation",1.042097e-07,0.114193
+autism/autistic,1990,24,"infancy, offspring, fecundation",5.824517e-08,0.066294
+autism/autistic,2000,24,"infancy, offspring, fecundation",4.502702e-08,0.025784
+autism/autistic,2010,24,"infancy, offspring, fecundation",4.573212e-08,0.019137
+autism/autistic,1840,18,"industry, business, employment",7.708438e-11,0.085916
+autism/autistic,1900,18,"industry, business, employment",3.215655e-11,0.010174
+autism/autistic,1910,18,"industry, business, employment",2.547477e-11,0.004698
+autism/autistic,1930,18,"industry, business, employment",1.203301e-11,0.000750
+autism/autistic,1940,18,"industry, business, employment",1.176079e-11,0.000502
+autism/autistic,1950,18,"industry, business, employment",8.195655e-11,0.001444
+autism/autistic,1960,18,"industry, business, employment",2.710838e-09,0.011773
+autism/autistic,1970,18,"industry, business, employment",3.929472e-09,0.004872
+autism/autistic,1980,18,"industry, business, employment",4.257043e-09,0.004665
+autism/autistic,1990,18,"industry, business, employment",3.336175e-09,0.003797
+autism/autistic,2000,18,"industry, business, employment",5.087361e-09,0.002913
+autism/autistic,2010,18,"industry, business, employment",7.850905e-09,0.003285
+autism/autistic,2000,27,"suspect, criminal, offender",1.217876e-09,0.000697
+autism/autistic,2010,27,"suspect, criminal, offender",1.316012e-09,0.000551
+autism/autistic,1900,29,"speaks, speech, speak",2.455888e-10,0.077700
+autism/autistic,1910,29,"speaks, speech, speak",1.213055e-11,0.002237
+autism/autistic,1920,29,"speaks, speech, speak",1.337854e-11,0.001439
+autism/autistic,1930,29,"speaks, speech, speak",1.108439e-11,0.000691
+autism/autistic,1940,29,"speaks, speech, speak",1.099255e-10,0.004694
+autism/autistic,1950,29,"speaks, speech, speak",7.851633e-11,0.001383
+autism/autistic,1960,29,"speaks, speech, speak",4.061512e-10,0.001764
+autism/autistic,1970,29,"speaks, speech, speak",7.159764e-09,0.008878
+autism/autistic,1980,29,"speaks, speech, speak",7.290715e-09,0.007989
+autism/autistic,1990,29,"speaks, speech, speak",3.525035e-09,0.004012
+autism/autistic,2000,29,"speaks, speech, speak",6.042432e-10,0.000346
+autism/autistic,2010,29,"speaks, speech, speak",3.067813e-08,0.012838
+autism/autistic,1870,23,"hebephrenia, imbecility, cerebral",1.467714e-10,0.038515
+autism/autistic,1900,23,"hebephrenia, imbecility, cerebral",3.348227e-11,0.010593
+autism/autistic,1920,23,"hebephrenia, imbecility, cerebral",1.039047e-10,0.011176
+autism/autistic,1930,23,"hebephrenia, imbecility, cerebral",1.478421e-10,0.009215
+autism/autistic,1940,23,"hebephrenia, imbecility, cerebral",5.689598e-11,0.002429
+autism/autistic,1950,23,"hebephrenia, imbecility, cerebral",9.946020e-11,0.001752
+autism/autistic,1960,23,"hebephrenia, imbecility, cerebral",1.057280e-10,0.000459
+autism/autistic,1970,23,"hebephrenia, imbecility, cerebral",1.827126e-09,0.002266
+autism/autistic,1980,23,"hebephrenia, imbecility, cerebral",8.238706e-10,0.000903
+autism/autistic,1990,23,"hebephrenia, imbecility, cerebral",5.017580e-08,0.057109
+autism/autistic,2000,23,"hebephrenia, imbecility, cerebral",1.239883e-07,0.070999
+autism/autistic,2010,23,"hebephrenia, imbecility, cerebral",9.425042e-08,0.039440
+autism/autistic,1830,35,"intellect, mind, think",7.182005e-11,0.500000
+autism/autistic,1870,35,"intellect, mind, think",3.295739e-11,0.008648
+autism/autistic,1900,35,"intellect, mind, think",1.053950e-10,0.033345
+autism/autistic,1910,35,"intellect, mind, think",4.258249e-09,0.785230
+autism/autistic,1920,35,"intellect, mind, think",8.320438e-09,0.894971
+autism/autistic,1930,35,"intellect, mind, think",1.125064e-08,0.701264
+autism/autistic,1940,35,"intellect, mind, think",1.050305e-08,0.448487
+autism/autistic,1950,35,"intellect, mind, think",1.309390e-08,0.230633
+autism/autistic,1960,35,"intellect, mind, think",1.138082e-08,0.049427
+autism/autistic,1970,35,"intellect, mind, think",9.582994e-09,0.011883
+autism/autistic,1980,35,"intellect, mind, think",1.137847e-09,0.001247
+autism/autistic,1990,35,"intellect, mind, think",4.968760e-12,0.000006
+autism/autistic,2000,35,"intellect, mind, think",2.557915e-10,0.000146
+autism/autistic,2010,35,"intellect, mind, think",5.120576e-10,0.000214
+autism/autistic,1900,33,"teaching, educational, education",9.533936e-11,0.030164
+autism/autistic,1910,33,"teaching, educational, education",4.771712e-11,0.008799
+autism/autistic,1930,33,"teaching, educational, education",1.213395e-11,0.000756
+autism/autistic,1940,33,"teaching, educational, education",1.177141e-10,0.005026
+autism/autistic,1950,33,"teaching, educational, education",9.522635e-11,0.001677
+autism/autistic,1960,33,"teaching, educational, education",1.488943e-09,0.006466
+autism/autistic,1970,33,"teaching, educational, education",5.134524e-09,0.006367
+autism/autistic,1980,33,"teaching, educational, education",2.209655e-08,0.024213
+autism/autistic,1990,33,"teaching, educational, education",2.984508e-08,0.033969
+autism/autistic,2000,33,"teaching, educational, education",5.717727e-08,0.032741
+autism/autistic,2010,33,"teaching, educational, education",8.459577e-08,0.035400
+autism/autistic,1830,9,"teenager, childhood, teenage",7.182005e-11,0.500000
+autism/autistic,1840,9,"teenager, childhood, teenage",1.371662e-10,0.152882
+autism/autistic,1860,9,"teenager, childhood, teenage",1.978003e-10,0.835837
+autism/autistic,1870,9,"teenager, childhood, teenage",1.794219e-09,0.470826
+autism/autistic,1880,9,"teenager, childhood, teenage",2.695858e-11,0.302495
+autism/autistic,1890,9,"teenager, childhood, teenage",1.813354e-11,1.000000
+autism/autistic,1900,9,"teenager, childhood, teenage",2.050393e-09,0.648709
+autism/autistic,1910,9,"teenager, childhood, teenage",4.506975e-10,0.083110
+autism/autistic,1920,9,"teenager, childhood, teenage",2.245347e-10,0.024152
+autism/autistic,1930,9,"teenager, childhood, teenage",1.989121e-09,0.123984
+autism/autistic,1940,9,"teenager, childhood, teenage",5.487334e-09,0.234313
+autism/autistic,1950,9,"teenager, childhood, teenage",2.172101e-08,0.382589
+autism/autistic,1960,9,"teenager, childhood, teenage",1.511971e-07,0.656648
+autism/autistic,1970,9,"teenager, childhood, teenage",5.891127e-07,0.730476
+autism/autistic,1980,9,"teenager, childhood, teenage",6.447300e-07,0.706497
+autism/autistic,1990,9,"teenager, childhood, teenage",5.464661e-07,0.621981
+autism/autistic,2000,9,"teenager, childhood, teenage",1.066350e-06,0.610619
+autism/autistic,2010,9,"teenager, childhood, teenage",1.406451e-06,0.588543
+autism/autistic,1920,31,"psychoneurological, neurobiology, neurological",5.618838e-11,0.006044
+autism/autistic,1930,31,"psychoneurological, neurobiology, neurological",1.318359e-11,0.000822
+autism/autistic,1940,31,"psychoneurological, neurobiology, neurological",5.440282e-11,0.002323
+autism/autistic,1960,31,"psychoneurological, neurobiology, neurological",5.478012e-11,0.000238
+autism/autistic,1970,31,"psychoneurological, neurobiology, neurological",7.116699e-12,0.000009
+autism/autistic,1990,31,"psychoneurological, neurobiology, neurological",6.966160e-10,0.000793
+autism/autistic,2000,31,"psychoneurological, neurobiology, neurological",1.630191e-09,0.000933
+autism/autistic,2010,31,"psychoneurological, neurobiology, neurological",8.142846e-10,0.000341
+autism/autistic,1810,16,"disease, medical, diagnose",1.777452e-10,0.515129
+autism/autistic,1840,16,"disease, medical, diagnose",1.422169e-10,0.158511
+autism/autistic,1850,16,"disease, medical, diagnose",4.993754e-11,1.000000
+autism/autistic,1870,16,"disease, medical, diagnose",3.889037e-11,0.010205
+autism/autistic,1880,16,"disease, medical, diagnose",3.108101e-11,0.348752
+autism/autistic,1900,16,"disease, medical, diagnose",3.761428e-10,0.119005
+autism/autistic,1910,16,"disease, medical, diagnose",8.355611e-11,0.015408
+autism/autistic,1920,16,"disease, medical, diagnose",1.438650e-11,0.001547
+autism/autistic,1930,16,"disease, medical, diagnose",5.636061e-10,0.035130
+autism/autistic,1940,16,"disease, medical, diagnose",1.075542e-09,0.045926
+autism/autistic,1950,16,"disease, medical, diagnose",1.542536e-09,0.027170
+autism/autistic,1960,16,"disease, medical, diagnose",6.456726e-09,0.028042
+autism/autistic,1970,16,"disease, medical, diagnose",2.455973e-08,0.030453
+autism/autistic,1980,16,"disease, medical, diagnose",3.365943e-08,0.036884
+autism/autistic,1990,16,"disease, medical, diagnose",4.938586e-08,0.056210
+autism/autistic,2000,16,"disease, medical, diagnose",2.056795e-07,0.117777
+autism/autistic,2010,16,"disease, medical, diagnose",3.194840e-07,0.133691
+autism/autistic,1900,30,"library, book, newspaper",1.717161e-11,0.005433
+autism/autistic,1930,30,"library, book, newspaper",7.921727e-11,0.004938
+autism/autistic,1940,30,"library, book, newspaper",6.412047e-11,0.002738
+autism/autistic,1950,30,"library, book, newspaper",9.721102e-10,0.017123
+autism/autistic,1960,30,"library, book, newspaper",5.331500e-10,0.002315
+autism/autistic,1970,30,"library, book, newspaper",2.977711e-08,0.036922
+autism/autistic,1980,30,"library, book, newspaper",6.730179e-08,0.073750
+autism/autistic,1990,30,"library, book, newspaper",7.914282e-08,0.090079
+autism/autistic,2000,30,"library, book, newspaper",1.175289e-07,0.067300
+autism/autistic,2010,30,"library, book, newspaper",2.336798e-07,0.097786
+autistic disorder,1980,13,"constitution, party, government",2.331929e-10,0.088220
+autistic disorder,1990,13,"constitution, party, government",5.303822e-10,0.034296
+autistic disorder,2000,13,"constitution, party, government",7.191719e-10,0.017878
+autistic disorder,2010,13,"constitution, party, government",4.256937e-10,0.011646
+autistic disorder,1990,2,"crop, verge, air",8.987619e-11,0.005812
+autistic disorder,2000,2,"crop, verge, air",9.971760e-11,0.002479
+autistic disorder,2010,2,"crop, verge, air",1.461732e-10,0.003999
+autistic disorder,1990,28,"cretin, gene, cell",5.977358e-12,0.000387
+autistic disorder,2000,28,"cretin, gene, cell",1.466971e-10,0.003647
+autistic disorder,2010,28,"cretin, gene, cell",4.561935e-10,0.012480
+autistic disorder,1950,24,"infancy, offspring, fecundation",1.517857e-10,0.779220
+autistic disorder,1960,24,"infancy, offspring, fecundation",4.070407e-11,0.218894
+autistic disorder,1970,24,"infancy, offspring, fecundation",1.250330e-10,0.768383
+autistic disorder,1980,24,"infancy, offspring, fecundation",4.753324e-11,0.017982
+autistic disorder,1990,24,"infancy, offspring, fecundation",7.512146e-11,0.004858
+autistic disorder,2000,24,"infancy, offspring, fecundation",3.171752e-11,0.000788
+autistic disorder,2010,24,"infancy, offspring, fecundation",5.291915e-11,0.001448
+autistic disorder,1980,33,"teaching, educational, education",6.777592e-12,0.002564
+autistic disorder,1990,33,"teaching, educational, education",1.254800e-10,0.008114
+autistic disorder,2000,33,"teaching, educational, education",2.803780e-10,0.006970
+autistic disorder,2010,33,"teaching, educational, education",1.490149e-10,0.004077
+autistic disorder,1940,9,"teenager, childhood, teenage",1.135007e-10,0.738358
+autistic disorder,1950,9,"teenager, childhood, teenage",3.227719e-11,0.165701
+autistic disorder,1960,9,"teenager, childhood, teenage",3.644979e-11,0.196016
+autistic disorder,1970,9,"teenager, childhood, teenage",1.500555e-11,0.092216
+autistic disorder,1980,9,"teenager, childhood, teenage",1.812746e-09,0.685783
+autistic disorder,1990,9,"teenager, childhood, teenage",1.001168e-08,0.647391
+autistic disorder,2000,9,"teenager, childhood, teenage",2.743155e-08,0.681938
+autistic disorder,2010,9,"teenager, childhood, teenage",2.349400e-08,0.642744
+autistic disorder,2000,31,"psychoneurological, neurobiology, neurological",1.713455e-10,0.004260
+autistic disorder,2010,31,"psychoneurological, neurobiology, neurological",5.526345e-11,0.001512
+autistic disorder,1940,16,"disease, medical, diagnose",4.021979e-11,0.261642
+autistic disorder,1950,16,"disease, medical, diagnose",1.072902e-11,0.055079
+autistic disorder,1960,16,"disease, medical, diagnose",1.087996e-10,0.585090
+autistic disorder,1970,16,"disease, medical, diagnose",2.268366e-11,0.139401
+autistic disorder,1980,16,"disease, medical, diagnose",5.430713e-10,0.205450
+autistic disorder,1990,16,"disease, medical, diagnose",4.626134e-09,0.299143
+autistic disorder,2000,16,"disease, medical, diagnose",1.134530e-08,0.282040
+autistic disorder,2010,16,"disease, medical, diagnose",1.177338e-08,0.322094
+childhood schizophrenia,1940,1,"damage, menace, defense",6.321437e-11,0.061441
+childhood schizophrenia,1950,1,"damage, menace, defense",1.921371e-10,0.063519
+childhood schizophrenia,1960,1,"damage, menace, defense",5.624211e-10,0.106081
+childhood schizophrenia,1970,1,"damage, menace, defense",4.233071e-10,0.063723
+childhood schizophrenia,1980,1,"damage, menace, defense",1.889917e-10,0.068512
+childhood schizophrenia,1990,1,"damage, menace, defense",5.859118e-11,0.043953
+childhood schizophrenia,2000,1,"damage, menace, defense",2.345821e-11,0.022294
+childhood schizophrenia,2010,1,"damage, menace, defense",6.489132e-11,0.053037
+childhood schizophrenia,1960,23,"hebephrenia, imbecility, cerebral",5.355646e-11,0.010102
+childhood schizophrenia,1970,23,"hebephrenia, imbecility, cerebral",1.653466e-10,0.024891
+childhood schizophrenia,1980,23,"hebephrenia, imbecility, cerebral",1.749161e-10,0.063410
+childhood schizophrenia,1990,23,"hebephrenia, imbecility, cerebral",7.054001e-11,0.052917
+childhood schizophrenia,2000,23,"hebephrenia, imbecility, cerebral",5.235398e-11,0.049757
+childhood schizophrenia,2010,23,"hebephrenia, imbecility, cerebral",1.406586e-10,0.114962
+childhood schizophrenia,1940,33,"teaching, educational, education",6.482861e-11,0.063009
+childhood schizophrenia,1960,33,"teaching, educational, education",4.535599e-10,0.085548
+childhood schizophrenia,1970,33,"teaching, educational, education",5.854422e-10,0.088131
+childhood schizophrenia,1980,33,"teaching, educational, education",2.108585e-10,0.076439
+childhood schizophrenia,1990,33,"teaching, educational, education",1.302287e-10,0.097694
+childhood schizophrenia,1950,9,"teenager, childhood, teenage",1.581183e-10,0.052273
+childhood schizophrenia,1960,9,"teenager, childhood, teenage",3.378979e-10,0.063733
+childhood schizophrenia,1970,9,"teenager, childhood, teenage",2.770897e-10,0.041712
+childhood schizophrenia,1980,9,"teenager, childhood, teenage",1.994443e-10,0.072302
+childhood schizophrenia,1990,9,"teenager, childhood, teenage",5.281497e-11,0.039620
+childhood schizophrenia,2000,9,"teenager, childhood, teenage",7.491326e-11,0.071197
+childhood schizophrenia,2010,9,"teenager, childhood, teenage",8.530331e-11,0.069720
+childhood schizophrenia,1920,16,"disease, medical, diagnose",4.254138e-11,1.000000
+childhood schizophrenia,1930,16,"disease, medical, diagnose",7.690056e-11,1.000000
+childhood schizophrenia,1940,16,"disease, medical, diagnose",9.008279e-10,0.875550
+childhood schizophrenia,1950,16,"disease, medical, diagnose",2.364405e-09,0.781652
+childhood schizophrenia,1960,16,"disease, medical, diagnose",3.894361e-09,0.734536
+childhood schizophrenia,1970,16,"disease, medical, diagnose",5.191704e-09,0.781543
+childhood schizophrenia,1980,16,"disease, medical, diagnose",1.984291e-09,0.719337
+childhood schizophrenia,1990,16,"disease, medical, diagnose",1.020855e-09,0.765815
+childhood schizophrenia,2000,16,"disease, medical, diagnose",9.014750e-10,0.856752
+childhood schizophrenia,2010,16,"disease, medical, diagnose",9.326658e-10,0.762281
+childhood schizophrenia,1950,30,"library, book, newspaper",3.102215e-10,0.102557
+dementia,1960,13,"constitution, party, government",3.847048e-11,0.005126
+dementia,1970,13,"constitution, party, government",5.653745e-11,0.007778
+dementia,1990,13,"constitution, party, government",1.070211e-11,0.002844
+dementia,1830,11,"misery, insanity, depravity",2.403426e-09,0.235824
+dementia,1890,11,"misery, insanity, depravity",1.928943e-10,0.402272
+dementia,1900,11,"misery, insanity, depravity",7.988062e-10,0.331202
+dementia,1910,11,"misery, insanity, depravity",4.727764e-09,0.166057
+dementia,1920,11,"misery, insanity, depravity",2.874534e-09,0.051997
+dementia,1930,11,"misery, insanity, depravity",5.251430e-09,0.094980
+dementia,1940,11,"misery, insanity, depravity",4.305389e-09,0.110899
+dementia,1950,11,"misery, insanity, depravity",1.303650e-09,0.078882
+dementia,1960,11,"misery, insanity, depravity",3.547857e-10,0.047272
+dementia,1970,11,"misery, insanity, depravity",4.982265e-10,0.068539
+dementia,1980,11,"misery, insanity, depravity",3.296526e-10,0.066356
+dementia,1990,11,"misery, insanity, depravity",1.546234e-10,0.041095
+dementia,2000,11,"misery, insanity, depravity",2.011769e-10,0.046777
+dementia,2010,11,"misery, insanity, depravity",2.189452e-10,0.041019
+dementia,1830,1,"damage, menace, defense",1.839393e-09,0.180481
+dementia,1900,1,"damage, menace, defense",4.311211e-10,0.178752
+dementia,1910,1,"damage, menace, defense",4.292408e-09,0.150766
+dementia,1920,1,"damage, menace, defense",8.141363e-09,0.147268
+dementia,1930,1,"damage, menace, defense",1.033198e-08,0.186869
+dementia,1940,1,"damage, menace, defense",7.577692e-09,0.195187
+dementia,1950,1,"damage, menace, defense",3.927989e-09,0.237678
+dementia,1960,1,"damage, menace, defense",1.836537e-09,0.244704
+dementia,1970,1,"damage, menace, defense",1.312327e-09,0.180533
+dementia,1980,1,"damage, menace, defense",8.106310e-10,0.163172
+dementia,1990,1,"damage, menace, defense",7.640010e-10,0.203052
+dementia,2000,1,"damage, menace, defense",9.101967e-10,0.211634
+dementia,2010,1,"damage, menace, defense",1.069989e-09,0.200459
+dementia,1830,38,"joy, positive, successful",7.657997e-11,0.007514
+dementia,1910,38,"joy, positive, successful",3.462072e-09,0.121601
+dementia,1920,38,"joy, positive, successful",1.416319e-08,0.256195
+dementia,1930,38,"joy, positive, successful",3.956573e-10,0.007156
+dementia,1940,38,"joy, positive, successful",1.366521e-10,0.003520
+dementia,1950,38,"joy, positive, successful",4.781537e-11,0.002893
+dementia,1960,38,"joy, positive, successful",8.222210e-12,0.001096
+dementia,1970,38,"joy, positive, successful",2.135010e-11,0.002937
+dementia,1990,38,"joy, positive, successful",1.592475e-11,0.004232
+dementia,2000,38,"joy, positive, successful",1.068301e-11,0.002484
+dementia,2010,38,"joy, positive, successful",8.434400e-12,0.001580
+dementia,1940,20,"house, home, housing",1.398040e-09,0.036011
+dementia,1950,20,"house, home, housing",8.744477e-10,0.052912
+dementia,1900,8,"management, agency, serve",1.599070e-11,0.006630
+dementia,1910,8,"management, agency, serve",1.131978e-10,0.003976
+dementia,1950,8,"management, agency, serve",8.376777e-11,0.005069
+dementia,1960,8,"management, agency, serve",7.763425e-11,0.010344
+dementia,1970,8,"management, agency, serve",5.389984e-11,0.007415
+dementia,1980,8,"management, agency, serve",1.324654e-11,0.002666
+dementia,2010,8,"management, agency, serve",2.027295e-11,0.003798
+dementia,1920,28,"cretin, gene, cell",1.547087e-09,0.027985
+dementia,1910,10,"mol, mold, absorption",4.033260e-10,0.014166
+dementia,1960,10,"mol, mold, absorption",2.026972e-10,0.027008
+dementia,1830,24,"infancy, offspring, fecundation",1.861478e-10,0.018265
+dementia,1910,24,"infancy, offspring, fecundation",1.852734e-10,0.006507
+dementia,1930,24,"infancy, offspring, fecundation",3.002820e-10,0.005431
+dementia,1970,18,"industry, business, employment",9.721191e-11,0.013373
+dementia,1990,18,"industry, business, employment",1.086652e-11,0.002888
+dementia,1960,27,"suspect, criminal, offender",7.023814e-11,0.009359
+dementia,1910,23,"hebephrenia, imbecility, cerebral",2.459775e-09,0.086397
+dementia,1920,23,"hebephrenia, imbecility, cerebral",3.981600e-09,0.072022
+dementia,1930,23,"hebephrenia, imbecility, cerebral",1.486057e-09,0.026878
+dementia,1940,23,"hebephrenia, imbecility, cerebral",9.044119e-10,0.023296
+dementia,1950,23,"hebephrenia, imbecility, cerebral",4.479966e-10,0.027108
+dementia,1960,23,"hebephrenia, imbecility, cerebral",7.364065e-11,0.009812
+dementia,1970,23,"hebephrenia, imbecility, cerebral",1.387273e-10,0.019084
+dementia,1980,23,"hebephrenia, imbecility, cerebral",9.864352e-10,0.198559
+dementia,1990,23,"hebephrenia, imbecility, cerebral",4.185169e-10,0.111231
+dementia,2000,23,"hebephrenia, imbecility, cerebral",1.443284e-10,0.033559
+dementia,2010,23,"hebephrenia, imbecility, cerebral",1.186801e-10,0.022234
+dementia,1910,9,"teenager, childhood, teenage",2.131952e-10,0.007488
+dementia,1990,9,"teenager, childhood, teenage",1.085985e-11,0.002886
+dementia,1960,31,"psychoneurological, neurobiology, neurological",4.111224e-10,0.054779
+dementia,1970,31,"psychoneurological, neurobiology, neurological",1.145442e-09,0.157575
+dementia,1980,31,"psychoneurological, neurobiology, neurological",3.180914e-10,0.064028
+dementia,1990,31,"psychoneurological, neurobiology, neurological",3.460932e-10,0.091983
+dementia,2000,31,"psychoneurological, neurobiology, neurological",3.373167e-10,0.078431
+dementia,2010,31,"psychoneurological, neurobiology, neurological",5.668435e-10,0.106197
+dementia,1830,16,"disease, medical, diagnose",5.686062e-09,0.557916
+dementia,1870,16,"disease, medical, diagnose",1.244299e-10,1.000000
+dementia,1880,16,"disease, medical, diagnose",1.577435e-10,1.000000
+dementia,1890,16,"disease, medical, diagnose",2.866175e-10,0.597728
+dementia,1900,16,"disease, medical, diagnose",1.165925e-09,0.483417
+dementia,1910,16,"disease, medical, diagnose",1.261374e-08,0.443042
+dementia,1920,16,"disease, medical, diagnose",2.457504e-08,0.444533
+dementia,1930,16,"disease, medical, diagnose",3.752445e-08,0.678686
+dementia,1940,16,"disease, medical, diagnose",2.450054e-08,0.631088
+dementia,1950,16,"disease, medical, diagnose",9.840824e-09,0.595458
+dementia,1960,16,"disease, medical, diagnose",4.431774e-09,0.590500
+dementia,1970,16,"disease, medical, diagnose",3.945466e-09,0.542766
+dementia,1980,16,"disease, medical, diagnose",2.509911e-09,0.505219
+dementia,1990,16,"disease, medical, diagnose",2.030993e-09,0.539787
+dementia,2000,16,"disease, medical, diagnose",2.697097e-09,0.627115
+dementia,2010,16,"disease, medical, diagnose",3.334519e-09,0.624713
+developmental disability,1880,13,"constitution, party, government",5.501197e-11,0.018297
+developmental disability,1890,13,"constitution, party, government",4.887782e-11,0.006908
+developmental disability,1920,13,"constitution, party, government",1.466728e-11,0.000361
+developmental disability,1930,13,"constitution, party, government",7.066331e-10,0.011092
+developmental disability,1940,13,"constitution, party, government",6.706980e-10,0.006455
+developmental disability,1950,13,"constitution, party, government",5.069895e-10,0.004195
+developmental disability,1960,13,"constitution, party, government",1.659919e-10,0.000874
+developmental disability,1970,13,"constitution, party, government",3.637601e-09,0.006771
+developmental disability,1980,13,"constitution, party, government",1.912529e-09,0.002213
+developmental disability,1990,13,"constitution, party, government",1.175273e-09,0.000952
+developmental disability,2000,13,"constitution, party, government",3.821310e-09,0.002760
+developmental disability,2010,13,"constitution, party, government",4.552791e-09,0.004448
+developmental disability,1890,22,"incompetence, incapable, incompetent",1.044178e-10,0.014758
+developmental disability,1930,22,"incompetence, incapable, incompetent",1.698753e-10,0.002667
+developmental disability,1940,22,"incompetence, incapable, incompetent",1.466965e-10,0.001412
+developmental disability,1950,22,"incompetence, incapable, incompetent",4.729462e-11,0.000391
+developmental disability,1970,22,"incompetence, incapable, incompetent",4.629381e-10,0.000862
+developmental disability,1990,22,"incompetence, incapable, incompetent",9.059837e-11,0.000073
+developmental disability,2000,22,"incompetence, incapable, incompetent",1.514070e-10,0.000109
+developmental disability,2010,22,"incompetence, incapable, incompetent",1.157784e-10,0.000113
+developmental disability,1940,11,"misery, insanity, depravity",1.181833e-10,0.001137
+developmental disability,1950,11,"misery, insanity, depravity",1.044517e-10,0.000864
+developmental disability,2010,11,"misery, insanity, depravity",9.303323e-11,0.000091
+developmental disability,1880,1,"damage, menace, defense",2.842856e-11,0.009456
+developmental disability,1940,1,"damage, menace, defense",4.504744e-11,0.000434
+developmental disability,1950,1,"damage, menace, defense",8.269862e-11,0.000684
+developmental disability,1960,1,"damage, menace, defense",6.204629e-10,0.003268
+developmental disability,1970,1,"damage, menace, defense",2.757778e-09,0.005133
+developmental disability,1980,1,"damage, menace, defense",2.623980e-09,0.003036
+developmental disability,1990,1,"damage, menace, defense",3.250235e-09,0.002634
+developmental disability,2000,1,"damage, menace, defense",4.307505e-09,0.003111
+developmental disability,2010,1,"damage, menace, defense",2.448763e-09,0.002392
+developmental disability,1920,37,"motor, transportation, system",1.232393e-11,0.000303
+developmental disability,1940,37,"motor, transportation, system",9.877317e-11,0.000951
+developmental disability,1980,37,"motor, transportation, system",3.438357e-10,0.000398
+developmental disability,1990,37,"motor, transportation, system",2.038372e-09,0.001652
+developmental disability,2000,37,"motor, transportation, system",2.661617e-09,0.001922
+developmental disability,2010,37,"motor, transportation, system",1.344369e-10,0.000131
+developmental disability,1850,38,"joy, positive, successful",5.079857e-10,0.384569
+developmental disability,1910,38,"joy, positive, successful",1.845876e-10,0.008641
+developmental disability,1920,38,"joy, positive, successful",1.077302e-10,0.002649
+developmental disability,1930,38,"joy, positive, successful",2.281326e-10,0.003581
+developmental disability,1940,38,"joy, positive, successful",1.877100e-10,0.001807
+developmental disability,1950,38,"joy, positive, successful",3.280816e-10,0.002715
+developmental disability,1960,38,"joy, positive, successful",8.136112e-10,0.004285
+developmental disability,1970,38,"joy, positive, successful",5.746656e-09,0.010697
+developmental disability,1980,38,"joy, positive, successful",4.437694e-09,0.005135
+developmental disability,1990,38,"joy, positive, successful",1.045001e-09,0.000847
+developmental disability,2000,38,"joy, positive, successful",1.381812e-09,0.000998
+developmental disability,2010,38,"joy, positive, successful",4.361117e-10,0.000426
+developmental disability,1810,20,"house, home, housing",1.066471e-09,0.217821
+developmental disability,1830,20,"house, home, housing",8.201561e-11,0.041753
+developmental disability,1870,20,"house, home, housing",2.746718e-10,0.073086
+developmental disability,1890,20,"house, home, housing",2.245887e-11,0.003174
+developmental disability,1900,20,"house, home, housing",3.434323e-11,0.002601
+developmental disability,1910,20,"house, home, housing",2.499025e-11,0.001170
+developmental disability,1920,20,"house, home, housing",1.514013e-11,0.000372
+developmental disability,1930,20,"house, home, housing",9.502366e-10,0.014916
+developmental disability,1940,20,"house, home, housing",1.799751e-09,0.017321
+developmental disability,1950,20,"house, home, housing",3.285811e-09,0.027188
+developmental disability,1960,20,"house, home, housing",6.041152e-10,0.003182
+developmental disability,1970,20,"house, home, housing",1.562254e-08,0.029080
+developmental disability,1980,20,"house, home, housing",4.354739e-08,0.050390
+developmental disability,1990,20,"house, home, housing",4.949165e-08,0.040101
+developmental disability,2000,20,"house, home, housing",3.884945e-08,0.028061
+developmental disability,2010,20,"house, home, housing",1.307862e-08,0.012778
+developmental disability,1880,2,"crop, verge, air",7.983808e-11,0.026555
+developmental disability,1890,2,"crop, verge, air",6.122788e-11,0.008654
+developmental disability,1900,2,"crop, verge, air",2.983717e-10,0.022598
+developmental disability,1920,2,"crop, verge, air",1.799559e-10,0.004425
+developmental disability,1930,2,"crop, verge, air",7.693800e-10,0.012077
+developmental disability,1940,2,"crop, verge, air",1.262530e-09,0.012151
+developmental disability,1950,2,"crop, verge, air",1.256119e-09,0.010394
+developmental disability,1960,2,"crop, verge, air",3.657881e-09,0.019266
+developmental disability,1970,2,"crop, verge, air",9.533191e-09,0.017745
+developmental disability,1980,2,"crop, verge, air",9.055040e-09,0.010478
+developmental disability,1990,2,"crop, verge, air",6.774336e-09,0.005489
+developmental disability,2000,2,"crop, verge, air",3.951867e-09,0.002854
+developmental disability,2010,2,"crop, verge, air",2.780079e-09,0.002716
+developmental disability,1880,36,"nation, district, town",4.844654e-11,0.016114
+developmental disability,1890,36,"nation, district, town",1.391497e-10,0.019667
+developmental disability,1900,36,"nation, district, town",1.954317e-10,0.014802
+developmental disability,1910,36,"nation, district, town",7.794983e-11,0.003649
+developmental disability,1930,36,"nation, district, town",2.765202e-11,0.000434
+developmental disability,1940,36,"nation, district, town",6.932138e-10,0.006672
+developmental disability,1950,36,"nation, district, town",3.649215e-09,0.030195
+developmental disability,1960,36,"nation, district, town",6.787505e-11,0.000357
+developmental disability,1970,36,"nation, district, town",1.216517e-09,0.002264
+developmental disability,1980,36,"nation, district, town",1.872544e-09,0.002167
+developmental disability,1990,36,"nation, district, town",9.602548e-09,0.007781
+developmental disability,2000,36,"nation, district, town",2.110179e-10,0.000152
+developmental disability,2010,36,"nation, district, town",3.389336e-10,0.000331
+developmental disability,1800,8,"management, agency, serve",8.497649e-10,1.000000
+developmental disability,1810,8,"management, agency, serve",2.929051e-09,0.598244
+developmental disability,1830,8,"management, agency, serve",7.057137e-10,0.359265
+developmental disability,1840,8,"management, agency, serve",8.338576e-11,0.220215
+developmental disability,1850,8,"management, agency, serve",1.051962e-10,0.079638
+developmental disability,1860,8,"management, agency, serve",1.088606e-09,0.851541
+developmental disability,1870,8,"management, agency, serve",1.907082e-09,0.507445
+developmental disability,1880,8,"management, agency, serve",2.461730e-09,0.818793
+developmental disability,1890,8,"management, agency, serve",5.616507e-09,0.793823
+developmental disability,1900,8,"management, agency, serve",9.899888e-09,0.749793
+developmental disability,1910,8,"management, agency, serve",1.809924e-08,0.847224
+developmental disability,1920,8,"management, agency, serve",3.713990e-08,0.913294
+developmental disability,1930,8,"management, agency, serve",4.235380e-08,0.664837
+developmental disability,1940,8,"management, agency, serve",6.696712e-08,0.644517
+developmental disability,1950,8,"management, agency, serve",7.387203e-08,0.611253
+developmental disability,1960,8,"management, agency, serve",7.372207e-08,0.388292
+developmental disability,1970,8,"management, agency, serve",8.675946e-08,0.161494
+developmental disability,1980,8,"management, agency, serve",1.004888e-07,0.116279
+developmental disability,1990,8,"management, agency, serve",5.792922e-08,0.046938
+developmental disability,2000,8,"management, agency, serve",5.118781e-08,0.036973
+developmental disability,2010,8,"management, agency, serve",2.981743e-08,0.029131
+developmental disability,1950,10,"mol, mold, absorption",7.471703e-11,0.000618
+developmental disability,1970,10,"mol, mold, absorption",7.411573e-10,0.001380
+developmental disability,1900,24,"infancy, offspring, fecundation",1.894398e-11,0.001435
+developmental disability,1940,24,"infancy, offspring, fecundation",4.144463e-10,0.003989
+developmental disability,1950,24,"infancy, offspring, fecundation",5.085073e-10,0.004208
+developmental disability,1960,24,"infancy, offspring, fecundation",4.271246e-11,0.000225
+developmental disability,2010,24,"infancy, offspring, fecundation",1.937417e-10,0.000189
+developmental disability,1880,18,"industry, business, employment",3.171841e-11,0.010550
+developmental disability,1900,18,"industry, business, employment",8.523905e-11,0.006456
+developmental disability,1910,18,"industry, business, employment",3.525460e-10,0.016503
+developmental disability,1920,18,"industry, business, employment",3.241774e-10,0.007972
+developmental disability,1930,18,"industry, business, employment",1.983022e-10,0.003113
+developmental disability,1940,18,"industry, business, employment",6.799699e-10,0.006544
+developmental disability,1950,18,"industry, business, employment",8.290260e-10,0.006860
+developmental disability,1960,18,"industry, business, employment",1.487125e-09,0.007833
+developmental disability,1970,18,"industry, business, employment",3.900997e-09,0.007261
+developmental disability,1980,18,"industry, business, employment",1.384076e-08,0.016016
+developmental disability,1990,18,"industry, business, employment",6.778360e-09,0.005492
+developmental disability,2000,18,"industry, business, employment",2.951419e-09,0.002132
+developmental disability,2010,18,"industry, business, employment",1.103337e-09,0.001078
+developmental disability,1850,27,"suspect, criminal, offender",5.399639e-10,0.408778
+developmental disability,1930,27,"suspect, criminal, offender",1.160950e-10,0.001822
+developmental disability,1940,27,"suspect, criminal, offender",1.158704e-10,0.001115
+developmental disability,1950,27,"suspect, criminal, offender",1.804729e-09,0.014933
+developmental disability,1960,27,"suspect, criminal, offender",1.469574e-10,0.000774
+developmental disability,1970,27,"suspect, criminal, offender",8.376707e-10,0.001559
+developmental disability,1980,27,"suspect, criminal, offender",6.437201e-10,0.000745
+developmental disability,1990,27,"suspect, criminal, offender",1.293187e-09,0.001048
+developmental disability,2000,27,"suspect, criminal, offender",3.654943e-09,0.002640
+developmental disability,2010,27,"suspect, criminal, offender",6.468486e-10,0.000632
+developmental disability,1940,29,"speaks, speech, speak",2.234551e-10,0.002151
+developmental disability,1950,29,"speaks, speech, speak",4.614417e-11,0.000382
+developmental disability,1960,29,"speaks, speech, speak",2.712623e-10,0.001429
+developmental disability,1970,29,"speaks, speech, speak",9.146710e-10,0.001703
+developmental disability,1980,29,"speaks, speech, speak",3.829261e-09,0.004431
+developmental disability,1990,29,"speaks, speech, speak",1.265395e-08,0.010253
+developmental disability,2000,29,"speaks, speech, speak",2.886118e-08,0.020846
+developmental disability,2010,29,"speaks, speech, speak",2.329666e-08,0.022761
+developmental disability,1900,35,"intellect, mind, think",1.631065e-11,0.001235
+developmental disability,1960,35,"intellect, mind, think",1.644442e-11,0.000087
+developmental disability,1970,35,"intellect, mind, think",6.199590e-10,0.001154
+developmental disability,1980,35,"intellect, mind, think",2.299154e-10,0.000266
+developmental disability,1990,35,"intellect, mind, think",7.500450e-11,0.000061
+developmental disability,2000,35,"intellect, mind, think",5.554595e-10,0.000401
+developmental disability,2010,35,"intellect, mind, think",1.645924e-09,0.001608
+developmental disability,1830,33,"teaching, educational, education",4.594798e-10,0.233912
+developmental disability,1840,33,"teaching, educational, education",6.912558e-11,0.182555
+developmental disability,1850,33,"teaching, educational, education",1.677775e-10,0.127015
+developmental disability,1870,33,"teaching, educational, education",1.431319e-10,0.038085
+developmental disability,1880,33,"teaching, educational, education",5.083596e-11,0.016908
+developmental disability,1890,33,"teaching, educational, education",1.377712e-10,0.019472
+developmental disability,1900,33,"teaching, educational, education",2.202906e-10,0.016684
+developmental disability,1910,33,"teaching, educational, education",5.073776e-10,0.023750
+developmental disability,1920,33,"teaching, educational, education",1.246335e-09,0.030648
+developmental disability,1930,33,"teaching, educational, education",2.025492e-09,0.031795
+developmental disability,1940,33,"teaching, educational, education",3.216842e-09,0.030960
+developmental disability,1950,33,"teaching, educational, education",4.094322e-09,0.033878
+developmental disability,1960,33,"teaching, educational, education",1.927141e-08,0.101502
+developmental disability,1970,33,"teaching, educational, education",6.884870e-08,0.128155
+developmental disability,1980,33,"teaching, educational, education",1.717892e-07,0.198784
+developmental disability,1990,33,"teaching, educational, education",3.558454e-07,0.288328
+developmental disability,2000,33,"teaching, educational, education",4.773042e-07,0.344758
+developmental disability,2010,33,"teaching, educational, education",3.853213e-07,0.376456
+developmental disability,1810,9,"teenager, childhood, teenage",9.005563e-10,0.183934
+developmental disability,1830,9,"teenager, childhood, teenage",7.171190e-10,0.365071
+developmental disability,1840,9,"teenager, childhood, teenage",2.261453e-10,0.597231
+developmental disability,1870,9,"teenager, childhood, teenage",1.433318e-09,0.381384
+developmental disability,1880,9,"teenager, childhood, teenage",2.505263e-10,0.083327
+developmental disability,1890,9,"teenager, childhood, teenage",7.645703e-10,0.108063
+developmental disability,1900,9,"teenager, childhood, teenage",1.610709e-09,0.121991
+developmental disability,1910,9,"teenager, childhood, teenage",1.572300e-09,0.073599
+developmental disability,1920,9,"teenager, childhood, teenage",1.417189e-09,0.034850
+developmental disability,1930,9,"teenager, childhood, teenage",1.524770e-08,0.239347
+developmental disability,1940,9,"teenager, childhood, teenage",2.626788e-08,0.252812
+developmental disability,1950,9,"teenager, childhood, teenage",2.903942e-08,0.240286
+developmental disability,1960,9,"teenager, childhood, teenage",8.429334e-08,0.443971
+developmental disability,1970,9,"teenager, childhood, teenage",3.188566e-07,0.593521
+developmental disability,1980,9,"teenager, childhood, teenage",4.905121e-07,0.567590
+developmental disability,1990,9,"teenager, childhood, teenage",7.038223e-07,0.570281
+developmental disability,2000,9,"teenager, childhood, teenage",7.347046e-07,0.530679
+developmental disability,2010,9,"teenager, childhood, teenage",5.259016e-07,0.513802
+developmental disability,1910,31,"psychoneurological, neurobiology, neurological",3.967176e-11,0.001857
+developmental disability,1930,31,"psychoneurological, neurobiology, neurological",9.066758e-11,0.001423
+developmental disability,1960,31,"psychoneurological, neurobiology, neurological",1.527000e-10,0.000804
+developmental disability,1970,31,"psychoneurological, neurobiology, neurological",8.949635e-10,0.001666
+developmental disability,1860,16,"disease, medical, diagnose",1.897885e-10,0.148459
+developmental disability,1890,16,"disease, medical, diagnose",6.124595e-11,0.008656
+developmental disability,1900,16,"disease, medical, diagnose",2.343670e-10,0.017750
+developmental disability,1910,16,"disease, medical, diagnose",3.451964e-10,0.016159
+developmental disability,1920,16,"disease, medical, diagnose",2.084700e-10,0.005126
+developmental disability,1930,16,"disease, medical, diagnose",7.913391e-10,0.012422
+developmental disability,1940,16,"disease, medical, diagnose",9.945591e-10,0.009572
+developmental disability,1950,16,"disease, medical, diagnose",1.323911e-09,0.010955
+developmental disability,1960,16,"disease, medical, diagnose",4.505243e-09,0.023729
+developmental disability,1970,16,"disease, medical, diagnose",1.474464e-08,0.027446
+developmental disability,1980,16,"disease, medical, diagnose",1.710563e-08,0.019794
+developmental disability,1990,16,"disease, medical, diagnose",2.097917e-08,0.016999
+developmental disability,2000,16,"disease, medical, diagnose",2.620290e-08,0.018926
+developmental disability,2010,16,"disease, medical, diagnose",2.616561e-08,0.025564
+developmental disability,1890,30,"library, book, newspaper",1.190339e-10,0.016824
+developmental disability,1900,30,"library, book, newspaper",5.895974e-10,0.044655
+developmental disability,1910,30,"library, book, newspaper",1.591390e-10,0.007449
+developmental disability,1930,30,"library, book, newspaper",3.022253e-11,0.000474
+developmental disability,1960,30,"library, book, newspaper",2.320419e-11,0.000122
+developmental disability,1970,30,"library, book, newspaper",1.133114e-09,0.002109
+developmental disability,1980,30,"library, book, newspaper",1.969084e-09,0.002279
+developmental disability,1990,30,"library, book, newspaper",1.322576e-09,0.001072
+developmental disability,2000,30,"library, book, newspaper",3.703662e-09,0.002675
+developmental disability,2010,30,"library, book, newspaper",5.478073e-09,0.005352
+early infantile autism,1950,9,"teenager, childhood, teenage",7.004978e-11,0.108796
+early infantile autism,1960,9,"teenager, childhood, teenage",8.423848e-10,0.338978
+early infantile autism,1970,9,"teenager, childhood, teenage",9.171473e-10,0.192772
+early infantile autism,1980,9,"teenager, childhood, teenage",3.807002e-10,0.191432
+early infantile autism,1990,9,"teenager, childhood, teenage",1.351393e-10,0.196460
+early infantile autism,2000,9,"teenager, childhood, teenage",1.538176e-10,0.308097
+early infantile autism,2010,9,"teenager, childhood, teenage",1.446048e-10,0.167871
+early infantile autism,1940,31,"psychoneurological, neurobiology, neurological",1.263232e-11,0.195194
+early infantile autism,1950,31,"psychoneurological, neurobiology, neurological",3.796585e-10,0.589657
+early infantile autism,1960,31,"psychoneurological, neurobiology, neurological",3.140128e-10,0.126360
+early infantile autism,1970,31,"psychoneurological, neurobiology, neurological",6.889446e-10,0.144807
+early infantile autism,1980,31,"psychoneurological, neurobiology, neurological",4.024156e-10,0.202351
+early infantile autism,1990,31,"psychoneurological, neurobiology, neurological",1.412808e-10,0.205388
+early infantile autism,2000,31,"psychoneurological, neurobiology, neurological",1.419763e-10,0.284379
+early infantile autism,2010,31,"psychoneurological, neurobiology, neurological",4.643772e-10,0.539094
+early infantile autism,1920,16,"disease, medical, diagnose",1.506504e-11,1.000000
+early infantile autism,1940,16,"disease, medical, diagnose",5.208456e-11,0.804806
+early infantile autism,1950,16,"disease, medical, diagnose",1.941545e-10,0.301546
+early infantile autism,1960,16,"disease, medical, diagnose",1.328676e-09,0.534663
+early infantile autism,1970,16,"disease, medical, diagnose",3.151578e-09,0.662420
+early infantile autism,1980,16,"disease, medical, diagnose",1.205581e-09,0.606217
+early infantile autism,1990,16,"disease, medical, diagnose",4.114511e-10,0.598151
+early infantile autism,2000,16,"disease, medical, diagnose",2.034562e-10,0.407524
+early infantile autism,2010,16,"disease, medical, diagnose",2.524203e-10,0.293034
+infantile autism,1960,13,"constitution, party, government",5.191300e-11,0.025643
+infantile autism,1970,13,"constitution, party, government",2.664582e-10,0.037794
+infantile autism,1980,13,"constitution, party, government",7.325694e-11,0.010317
+infantile autism,1990,13,"constitution, party, government",8.497551e-11,0.017615
+infantile autism,2000,13,"constitution, party, government",2.503649e-10,0.053813
+infantile autism,2010,13,"constitution, party, government",8.301347e-11,0.024344
+infantile autism,1960,1,"damage, menace, defense",2.787729e-11,0.013770
+infantile autism,1970,1,"damage, menace, defense",2.428554e-10,0.034447
+infantile autism,1990,28,"cretin, gene, cell",2.691719e-10,0.055797
+infantile autism,2000,23,"hebephrenia, imbecility, cerebral",2.133960e-10,0.045867
+infantile autism,1950,9,"teenager, childhood, teenage",8.497119e-11,0.436012
+infantile autism,1960,9,"teenager, childhood, teenage",3.785613e-10,0.186992
+infantile autism,1970,9,"teenager, childhood, teenage",1.711799e-09,0.242802
+infantile autism,1980,9,"teenager, childhood, teenage",1.501521e-09,0.211460
+infantile autism,1990,9,"teenager, childhood, teenage",9.073748e-10,0.188092
+infantile autism,2000,9,"teenager, childhood, teenage",8.196044e-10,0.176163
+infantile autism,2010,9,"teenager, childhood, teenage",7.180837e-10,0.210585
+infantile autism,1980,31,"psychoneurological, neurobiology, neurological",3.316306e-10,0.046704
+infantile autism,1990,31,"psychoneurological, neurobiology, neurological",4.825587e-10,0.100031
+infantile autism,2000,31,"psychoneurological, neurobiology, neurological",8.652684e-10,0.185978
+infantile autism,2010,31,"psychoneurological, neurobiology, neurological",3.482504e-10,0.102128
+infantile autism,1930,16,"disease, medical, diagnose",5.075489e-11,1.000000
+infantile autism,1940,16,"disease, medical, diagnose",4.920691e-11,1.000000
+infantile autism,1950,16,"disease, medical, diagnose",1.099115e-10,0.563988
+infantile autism,1960,16,"disease, medical, diagnose",1.566127e-09,0.773595
+infantile autism,1970,16,"disease, medical, diagnose",4.829077e-09,0.684957
+infantile autism,1980,16,"disease, medical, diagnose",5.194334e-09,0.731520
+infantile autism,1990,16,"disease, medical, diagnose",3.080026e-09,0.638466
+infantile autism,2000,16,"disease, medical, diagnose",2.503898e-09,0.538180
+infantile autism,2010,16,"disease, medical, diagnose",2.260603e-09,0.662943
+intellectual disability,1800,13,"constitution, party, government",1.819004e-08,0.032014
+intellectual disability,1810,13,"constitution, party, government",2.415885e-08,0.040598
+intellectual disability,1820,13,"constitution, party, government",2.192769e-08,0.030237
+intellectual disability,1830,13,"constitution, party, government",3.671251e-08,0.041320
+intellectual disability,1840,13,"constitution, party, government",3.311603e-08,0.033461
+intellectual disability,1850,13,"constitution, party, government",2.359662e-08,0.024717
+intellectual disability,1860,13,"constitution, party, government",1.171874e-08,0.010809
+intellectual disability,1870,13,"constitution, party, government",2.640491e-09,0.002762
+intellectual disability,1880,13,"constitution, party, government",1.833648e-09,0.001973
+intellectual disability,1890,13,"constitution, party, government",1.628117e-09,0.001689
+intellectual disability,1900,13,"constitution, party, government",1.428491e-09,0.001373
+intellectual disability,1910,13,"constitution, party, government",6.826609e-10,0.000561
+intellectual disability,1920,13,"constitution, party, government",1.354297e-10,0.000101
+intellectual disability,1930,13,"constitution, party, government",9.163997e-10,0.000515
+intellectual disability,1940,13,"constitution, party, government",1.805478e-09,0.001167
+intellectual disability,1950,13,"constitution, party, government",1.130818e-09,0.000292
+intellectual disability,1960,13,"constitution, party, government",2.456291e-09,0.000337
+intellectual disability,1970,13,"constitution, party, government",3.388731e-09,0.000449
+intellectual disability,1980,13,"constitution, party, government",1.770656e-09,0.000342
+intellectual disability,1990,13,"constitution, party, government",4.832061e-09,0.001715
+intellectual disability,2000,13,"constitution, party, government",1.089390e-08,0.006034
+intellectual disability,2010,13,"constitution, party, government",1.452579e-08,0.010628
+intellectual disability,1800,22,"incompetence, incapable, incompetent",5.932453e-09,0.010441
+intellectual disability,1810,22,"incompetence, incapable, incompetent",1.066017e-08,0.017914
+intellectual disability,1820,22,"incompetence, incapable, incompetent",2.221546e-08,0.030634
+intellectual disability,1830,22,"incompetence, incapable, incompetent",1.837381e-08,0.020680
+intellectual disability,1840,22,"incompetence, incapable, incompetent",3.505151e-08,0.035417
+intellectual disability,1850,22,"incompetence, incapable, incompetent",3.615850e-08,0.037876
+intellectual disability,1860,22,"incompetence, incapable, incompetent",3.978395e-08,0.036697
+intellectual disability,1870,22,"incompetence, incapable, incompetent",2.458657e-08,0.025721
+intellectual disability,1880,22,"incompetence, incapable, incompetent",2.890282e-08,0.031099
+intellectual disability,1890,22,"incompetence, incapable, incompetent",1.250249e-08,0.012973
+intellectual disability,1900,22,"incompetence, incapable, incompetent",4.391743e-09,0.004222
+intellectual disability,1910,22,"incompetence, incapable, incompetent",5.283349e-09,0.004342
+intellectual disability,1920,22,"incompetence, incapable, incompetent",3.378133e-09,0.002526
+intellectual disability,1930,22,"incompetence, incapable, incompetent",4.121851e-09,0.002318
+intellectual disability,1940,22,"incompetence, incapable, incompetent",2.266099e-09,0.001465
+intellectual disability,1950,22,"incompetence, incapable, incompetent",1.463384e-09,0.000377
+intellectual disability,1960,22,"incompetence, incapable, incompetent",4.205024e-09,0.000577
+intellectual disability,1970,22,"incompetence, incapable, incompetent",1.489920e-09,0.000197
+intellectual disability,1980,22,"incompetence, incapable, incompetent",1.605597e-09,0.000310
+intellectual disability,1990,22,"incompetence, incapable, incompetent",1.392634e-09,0.000494
+intellectual disability,2000,22,"incompetence, incapable, incompetent",3.920439e-09,0.002171
+intellectual disability,2010,22,"incompetence, incapable, incompetent",3.289732e-09,0.002407
+intellectual disability,1800,11,"misery, insanity, depravity",1.554200e-07,0.273536
+intellectual disability,1810,11,"misery, insanity, depravity",1.894004e-07,0.318283
+intellectual disability,1820,11,"misery, insanity, depravity",2.017096e-07,0.278149
+intellectual disability,1830,11,"misery, insanity, depravity",2.153895e-07,0.242419
+intellectual disability,1840,11,"misery, insanity, depravity",2.207143e-07,0.223015
+intellectual disability,1850,11,"misery, insanity, depravity",1.602946e-07,0.167909
+intellectual disability,1860,11,"misery, insanity, depravity",1.516704e-07,0.139902
+intellectual disability,1870,11,"misery, insanity, depravity",1.459039e-07,0.152638
+intellectual disability,1880,11,"misery, insanity, depravity",1.301842e-07,0.140074
+intellectual disability,1890,11,"misery, insanity, depravity",1.299914e-07,0.134885
+intellectual disability,1900,11,"misery, insanity, depravity",1.267229e-07,0.121828
+intellectual disability,1910,11,"misery, insanity, depravity",1.360105e-07,0.111767
+intellectual disability,1920,11,"misery, insanity, depravity",1.156763e-07,0.086491
+intellectual disability,1930,11,"misery, insanity, depravity",8.135657e-08,0.045759
+intellectual disability,1940,11,"misery, insanity, depravity",6.548698e-08,0.042344
+intellectual disability,1950,11,"misery, insanity, depravity",6.324857e-08,0.016313
+intellectual disability,1960,11,"misery, insanity, depravity",6.510737e-08,0.008937
+intellectual disability,1970,11,"misery, insanity, depravity",5.573327e-08,0.007380
+intellectual disability,1980,11,"misery, insanity, depravity",3.011733e-08,0.005812
+intellectual disability,1990,11,"misery, insanity, depravity",2.969547e-08,0.010538
+intellectual disability,2000,11,"misery, insanity, depravity",5.781729e-08,0.032023
+intellectual disability,2010,11,"misery, insanity, depravity",1.073683e-07,0.078557
+intellectual disability,1800,1,"damage, menace, defense",4.880248e-08,0.085891
+intellectual disability,1810,1,"damage, menace, defense",3.539135e-08,0.059474
+intellectual disability,1820,1,"damage, menace, defense",4.535851e-08,0.062547
+intellectual disability,1830,1,"damage, menace, defense",6.645720e-08,0.074797
+intellectual disability,1840,1,"damage, menace, defense",4.365604e-08,0.044111
+intellectual disability,1850,1,"damage, menace, defense",2.025434e-08,0.021216
+intellectual disability,1860,1,"damage, menace, defense",3.099587e-08,0.028591
+intellectual disability,1870,1,"damage, menace, defense",1.189749e-08,0.012447
+intellectual disability,1880,1,"damage, menace, defense",8.859583e-09,0.009533
+intellectual disability,1890,1,"damage, menace, defense",8.927013e-09,0.009263
+intellectual disability,1900,1,"damage, menace, defense",9.821656e-09,0.009442
+intellectual disability,1910,1,"damage, menace, defense",1.350694e-08,0.011099
+intellectual disability,1920,1,"damage, menace, defense",1.966694e-08,0.014705
+intellectual disability,1930,1,"damage, menace, defense",2.235285e-08,0.012572
+intellectual disability,1940,1,"damage, menace, defense",3.881279e-08,0.025096
+intellectual disability,1950,1,"damage, menace, defense",2.358394e-08,0.006083
+intellectual disability,1960,1,"damage, menace, defense",5.649332e-08,0.007754
+intellectual disability,1970,1,"damage, menace, defense",2.622232e-08,0.003472
+intellectual disability,1980,1,"damage, menace, defense",2.846244e-08,0.005493
+intellectual disability,1990,1,"damage, menace, defense",2.589822e-08,0.009191
+intellectual disability,2000,1,"damage, menace, defense",1.787800e-08,0.009902
+intellectual disability,2010,1,"damage, menace, defense",2.351109e-08,0.017202
+intellectual disability,1800,37,"motor, transportation, system",1.409298e-08,0.024803
+intellectual disability,1810,37,"motor, transportation, system",1.594612e-08,0.026797
+intellectual disability,1820,37,"motor, transportation, system",1.210605e-08,0.016694
+intellectual disability,1830,37,"motor, transportation, system",1.944814e-08,0.021889
+intellectual disability,1840,37,"motor, transportation, system",1.624156e-08,0.016411
+intellectual disability,1850,37,"motor, transportation, system",1.805481e-08,0.018912
+intellectual disability,1860,37,"motor, transportation, system",2.290244e-08,0.021125
+intellectual disability,1870,37,"motor, transportation, system",1.870450e-08,0.019568
+intellectual disability,1880,37,"motor, transportation, system",1.946750e-08,0.020946
+intellectual disability,1890,37,"motor, transportation, system",1.776726e-08,0.018436
+intellectual disability,1900,37,"motor, transportation, system",1.601492e-08,0.015396
+intellectual disability,1910,37,"motor, transportation, system",1.382757e-08,0.011363
+intellectual disability,1920,37,"motor, transportation, system",1.047276e-08,0.007831
+intellectual disability,1930,37,"motor, transportation, system",9.305562e-09,0.005234
+intellectual disability,1940,37,"motor, transportation, system",9.960442e-09,0.006440
+intellectual disability,1950,37,"motor, transportation, system",9.568817e-09,0.002468
+intellectual disability,1960,37,"motor, transportation, system",8.981207e-09,0.001233
+intellectual disability,1970,37,"motor, transportation, system",8.161935e-09,0.001081
+intellectual disability,1980,37,"motor, transportation, system",9.796033e-09,0.001891
+intellectual disability,1990,37,"motor, transportation, system",3.325055e-09,0.001180
+intellectual disability,2000,37,"motor, transportation, system",2.188140e-09,0.001212
+intellectual disability,2010,37,"motor, transportation, system",1.036476e-09,0.000758
+intellectual disability,1800,38,"joy, positive, successful",1.637616e-08,0.028822
+intellectual disability,1810,38,"joy, positive, successful",2.366179e-08,0.039763
+intellectual disability,1820,38,"joy, positive, successful",1.760352e-08,0.024274
+intellectual disability,1830,38,"joy, positive, successful",1.960330e-09,0.002206
+intellectual disability,1840,38,"joy, positive, successful",1.129066e-08,0.011408
+intellectual disability,1850,38,"joy, positive, successful",5.767455e-09,0.006041
+intellectual disability,1860,38,"joy, positive, successful",3.579462e-09,0.003302
+intellectual disability,1870,38,"joy, positive, successful",2.846966e-09,0.002978
+intellectual disability,1880,38,"joy, positive, successful",1.537847e-09,0.001655
+intellectual disability,1890,38,"joy, positive, successful",7.400184e-09,0.007679
+intellectual disability,1900,38,"joy, positive, successful",3.679534e-09,0.003537
+intellectual disability,1910,38,"joy, positive, successful",2.268805e-08,0.018644
+intellectual disability,1920,38,"joy, positive, successful",1.103810e-08,0.008253
+intellectual disability,1930,38,"joy, positive, successful",7.754293e-09,0.004361
+intellectual disability,1940,38,"joy, positive, successful",3.848997e-09,0.002489
+intellectual disability,1950,38,"joy, positive, successful",3.639095e-09,0.000939
+intellectual disability,1960,38,"joy, positive, successful",3.601213e-09,0.000494
+intellectual disability,1970,38,"joy, positive, successful",9.311038e-09,0.001233
+intellectual disability,1980,38,"joy, positive, successful",9.683028e-09,0.001869
+intellectual disability,1990,38,"joy, positive, successful",2.995728e-09,0.001063
+intellectual disability,2000,38,"joy, positive, successful",6.527753e-09,0.003615
+intellectual disability,2010,38,"joy, positive, successful",6.964580e-09,0.005096
+intellectual disability,1800,20,"house, home, housing",2.079870e-08,0.036605
+intellectual disability,1810,20,"house, home, housing",2.760654e-08,0.046392
+intellectual disability,1820,20,"house, home, housing",6.241652e-08,0.086070
+intellectual disability,1830,20,"house, home, housing",6.524605e-08,0.073434
+intellectual disability,1840,20,"house, home, housing",1.003425e-07,0.101389
+intellectual disability,1850,20,"house, home, housing",1.249242e-07,0.130858
+intellectual disability,1860,20,"house, home, housing",1.797167e-07,0.165772
+intellectual disability,1870,20,"house, home, housing",1.620650e-07,0.169545
+intellectual disability,1880,20,"house, home, housing",1.390143e-07,0.149575
+intellectual disability,1890,20,"house, home, housing",7.928663e-08,0.082271
+intellectual disability,1900,20,"house, home, housing",8.019589e-08,0.077098
+intellectual disability,1910,20,"house, home, housing",2.769098e-08,0.022755
+intellectual disability,1920,20,"house, home, housing",1.093503e-08,0.008176
+intellectual disability,1930,20,"house, home, housing",8.565686e-09,0.004818
+intellectual disability,1940,20,"house, home, housing",5.251328e-09,0.003395
+intellectual disability,1950,20,"house, home, housing",6.919699e-09,0.001785
+intellectual disability,1960,20,"house, home, housing",1.838389e-08,0.002523
+intellectual disability,1970,20,"house, home, housing",1.391119e-07,0.018421
+intellectual disability,1980,20,"house, home, housing",2.680041e-07,0.051722
+intellectual disability,1990,20,"house, home, housing",2.112541e-07,0.074970
+intellectual disability,2000,20,"house, home, housing",7.811839e-08,0.043267
+intellectual disability,2010,20,"house, home, housing",1.451239e-08,0.010618
+intellectual disability,1800,2,"crop, verge, air",9.047420e-08,0.159233
+intellectual disability,1810,2,"crop, verge, air",7.020355e-08,0.117976
+intellectual disability,1820,2,"crop, verge, air",7.741179e-08,0.106747
+intellectual disability,1830,2,"crop, verge, air",5.934098e-08,0.066788
+intellectual disability,1840,2,"crop, verge, air",5.657589e-08,0.057166
+intellectual disability,1850,2,"crop, verge, air",5.116074e-08,0.053591
+intellectual disability,1860,2,"crop, verge, air",3.938904e-08,0.036333
+intellectual disability,1870,2,"crop, verge, air",3.229744e-08,0.033788
+intellectual disability,1880,2,"crop, verge, air",6.917432e-08,0.074429
+intellectual disability,1890,2,"crop, verge, air",1.684272e-07,0.174767
+intellectual disability,1900,2,"crop, verge, air",1.728659e-07,0.166189
+intellectual disability,1910,2,"crop, verge, air",1.570378e-07,0.129047
+intellectual disability,1920,2,"crop, verge, air",1.761564e-07,0.131712
+intellectual disability,1930,2,"crop, verge, air",1.802074e-07,0.101357
+intellectual disability,1940,2,"crop, verge, air",1.674483e-07,0.108272
+intellectual disability,1950,2,"crop, verge, air",1.444919e-07,0.037266
+intellectual disability,1960,2,"crop, verge, air",1.054798e-07,0.014479
+intellectual disability,1970,2,"crop, verge, air",6.528170e-08,0.008644
+intellectual disability,1980,2,"crop, verge, air",3.448724e-08,0.006656
+intellectual disability,1990,2,"crop, verge, air",3.388872e-08,0.012026
+intellectual disability,2000,2,"crop, verge, air",2.220599e-08,0.012299
+intellectual disability,2010,2,"crop, verge, air",1.913516e-08,0.014000
+intellectual disability,1800,36,"nation, district, town",2.342296e-08,0.041224
+intellectual disability,1810,36,"nation, district, town",3.076906e-08,0.051707
+intellectual disability,1820,36,"nation, district, town",7.628976e-09,0.010520
+intellectual disability,1830,36,"nation, district, town",5.787088e-09,0.006513
+intellectual disability,1840,36,"nation, district, town",5.841785e-09,0.005903
+intellectual disability,1850,36,"nation, district, town",4.211298e-09,0.004411
+intellectual disability,1860,36,"nation, district, town",7.525038e-09,0.006941
+intellectual disability,1870,36,"nation, district, town",1.055972e-08,0.011047
+intellectual disability,1880,36,"nation, district, town",1.037789e-08,0.011166
+intellectual disability,1890,36,"nation, district, town",1.170505e-08,0.012146
+intellectual disability,1900,36,"nation, district, town",1.506293e-08,0.014481
+intellectual disability,1910,36,"nation, district, town",1.478181e-08,0.012147
+intellectual disability,1920,36,"nation, district, town",1.989821e-08,0.014878
+intellectual disability,1930,36,"nation, district, town",2.158685e-08,0.012141
+intellectual disability,1940,36,"nation, district, town",1.972072e-08,0.012751
+intellectual disability,1950,36,"nation, district, town",2.256255e-08,0.005819
+intellectual disability,1960,36,"nation, district, town",2.170807e-08,0.002980
+intellectual disability,1970,36,"nation, district, town",2.631086e-08,0.003484
+intellectual disability,1980,36,"nation, district, town",2.539892e-08,0.004902
+intellectual disability,1990,36,"nation, district, town",2.954888e-08,0.010486
+intellectual disability,2000,36,"nation, district, town",4.725430e-08,0.026172
+intellectual disability,2010,36,"nation, district, town",5.896903e-08,0.043145
+intellectual disability,1800,8,"management, agency, serve",2.419966e-08,0.042591
+intellectual disability,1810,8,"management, agency, serve",3.072294e-08,0.051629
+intellectual disability,1820,8,"management, agency, serve",2.399832e-08,0.033093
+intellectual disability,1830,8,"management, agency, serve",3.757338e-08,0.042289
+intellectual disability,1840,8,"management, agency, serve",1.202848e-07,0.121539
+intellectual disability,1850,8,"management, agency, serve",1.304255e-07,0.136621
+intellectual disability,1860,8,"management, agency, serve",1.328369e-07,0.122530
+intellectual disability,1870,8,"management, agency, serve",2.629566e-08,0.027509
+intellectual disability,1880,8,"management, agency, serve",1.369106e-08,0.014731
+intellectual disability,1890,8,"management, agency, serve",1.370825e-08,0.014224
+intellectual disability,1900,8,"management, agency, serve",2.464833e-08,0.023696
+intellectual disability,1910,8,"management, agency, serve",3.320940e-08,0.027290
+intellectual disability,1920,8,"management, agency, serve",3.412575e-08,0.025516
+intellectual disability,1930,8,"management, agency, serve",3.936011e-08,0.022138
+intellectual disability,1940,8,"management, agency, serve",2.526637e-08,0.016337
+intellectual disability,1950,8,"management, agency, serve",7.533634e-08,0.019430
+intellectual disability,1960,8,"management, agency, serve",1.070459e-07,0.014694
+intellectual disability,1970,8,"management, agency, serve",1.245307e-07,0.016490
+intellectual disability,1980,8,"management, agency, serve",1.440445e-07,0.027799
+intellectual disability,1990,8,"management, agency, serve",8.174166e-08,0.029008
+intellectual disability,2000,8,"management, agency, serve",5.530835e-08,0.030633
+intellectual disability,2010,8,"management, agency, serve",1.674460e-08,0.012251
+intellectual disability,1820,28,"cretin, gene, cell",2.465352e-09,0.003400
+intellectual disability,1830,28,"cretin, gene, cell",3.520670e-09,0.003962
+intellectual disability,1840,28,"cretin, gene, cell",5.030552e-09,0.005083
+intellectual disability,1850,28,"cretin, gene, cell",1.481323e-08,0.015517
+intellectual disability,1860,28,"cretin, gene, cell",7.494571e-09,0.006913
+intellectual disability,1870,28,"cretin, gene, cell",7.684255e-09,0.008039
+intellectual disability,1880,28,"cretin, gene, cell",6.411117e-09,0.006898
+intellectual disability,1890,28,"cretin, gene, cell",1.153513e-08,0.011969
+intellectual disability,1900,28,"cretin, gene, cell",4.963604e-09,0.004772
+intellectual disability,1910,28,"cretin, gene, cell",4.145070e-09,0.003406
+intellectual disability,1920,28,"cretin, gene, cell",6.449001e-09,0.004822
+intellectual disability,1930,28,"cretin, gene, cell",4.311487e-09,0.002425
+intellectual disability,1940,28,"cretin, gene, cell",1.850311e-09,0.001196
+intellectual disability,1950,28,"cretin, gene, cell",2.973331e-09,0.000767
+intellectual disability,1960,28,"cretin, gene, cell",2.429024e-09,0.000333
+intellectual disability,1970,28,"cretin, gene, cell",9.282554e-09,0.001229
+intellectual disability,1980,28,"cretin, gene, cell",3.802204e-09,0.000734
+intellectual disability,1990,28,"cretin, gene, cell",1.016923e-08,0.003609
+intellectual disability,2000,28,"cretin, gene, cell",7.729994e-09,0.004281
+intellectual disability,2010,28,"cretin, gene, cell",8.170777e-09,0.005978
+intellectual disability,1800,10,"mol, mold, absorption",8.532725e-09,0.015017
+intellectual disability,1810,10,"mol, mold, absorption",9.659663e-09,0.016233
+intellectual disability,1820,10,"mol, mold, absorption",1.995941e-08,0.027523
+intellectual disability,1830,10,"mol, mold, absorption",1.719370e-08,0.019351
+intellectual disability,1840,10,"mol, mold, absorption",1.206835e-08,0.012194
+intellectual disability,1850,10,"mol, mold, absorption",1.435230e-08,0.015034
+intellectual disability,1860,10,"mol, mold, absorption",2.008466e-08,0.018526
+intellectual disability,1870,10,"mol, mold, absorption",2.415495e-08,0.025270
+intellectual disability,1880,10,"mol, mold, absorption",4.610562e-08,0.049608
+intellectual disability,1890,10,"mol, mold, absorption",4.955824e-08,0.051424
+intellectual disability,1900,10,"mol, mold, absorption",6.295759e-08,0.060526
+intellectual disability,1910,10,"mol, mold, absorption",5.091680e-08,0.041841
+intellectual disability,1920,10,"mol, mold, absorption",5.325277e-08,0.039817
+intellectual disability,1930,10,"mol, mold, absorption",6.948681e-08,0.039083
+intellectual disability,1940,10,"mol, mold, absorption",6.876828e-08,0.044465
+intellectual disability,1950,10,"mol, mold, absorption",5.404886e-08,0.013940
+intellectual disability,1960,10,"mol, mold, absorption",4.480454e-08,0.006150
+intellectual disability,1970,10,"mol, mold, absorption",5.017107e-08,0.006644
+intellectual disability,1980,10,"mol, mold, absorption",4.921215e-08,0.009498
+intellectual disability,1990,10,"mol, mold, absorption",3.748023e-08,0.013301
+intellectual disability,2000,10,"mol, mold, absorption",4.384787e-08,0.024286
+intellectual disability,2010,10,"mol, mold, absorption",5.463673e-08,0.039976
+intellectual disability,1800,24,"infancy, offspring, fecundation",1.667936e-08,0.029355
+intellectual disability,1810,24,"infancy, offspring, fecundation",1.407051e-08,0.023645
+intellectual disability,1820,24,"infancy, offspring, fecundation",1.338749e-08,0.018461
+intellectual disability,1830,24,"infancy, offspring, fecundation",1.314251e-08,0.014792
+intellectual disability,1840,24,"infancy, offspring, fecundation",3.044736e-08,0.030765
+intellectual disability,1850,24,"infancy, offspring, fecundation",1.840573e-08,0.019280
+intellectual disability,1860,24,"infancy, offspring, fecundation",2.367603e-08,0.021839
+intellectual disability,1870,24,"infancy, offspring, fecundation",3.032267e-08,0.031722
+intellectual disability,1880,24,"infancy, offspring, fecundation",2.905311e-08,0.031260
+intellectual disability,1890,24,"infancy, offspring, fecundation",3.444628e-08,0.035743
+intellectual disability,1900,24,"infancy, offspring, fecundation",3.759489e-08,0.036143
+intellectual disability,1910,24,"infancy, offspring, fecundation",2.631155e-08,0.021622
+intellectual disability,1920,24,"infancy, offspring, fecundation",2.326577e-08,0.017396
+intellectual disability,1930,24,"infancy, offspring, fecundation",3.224407e-08,0.018136
+intellectual disability,1940,24,"infancy, offspring, fecundation",2.050094e-08,0.013256
+intellectual disability,1950,24,"infancy, offspring, fecundation",1.643462e-08,0.004239
+intellectual disability,1960,24,"infancy, offspring, fecundation",1.596313e-08,0.002191
+intellectual disability,1970,24,"infancy, offspring, fecundation",1.912062e-08,0.002532
+intellectual disability,1980,24,"infancy, offspring, fecundation",1.820484e-08,0.003513
+intellectual disability,1990,24,"infancy, offspring, fecundation",2.212995e-08,0.007853
+intellectual disability,2000,24,"infancy, offspring, fecundation",4.811945e-08,0.026652
+intellectual disability,2010,24,"infancy, offspring, fecundation",1.654060e-07,0.121021
+intellectual disability,1800,18,"industry, business, employment",9.393437e-09,0.016532
+intellectual disability,1810,18,"industry, business, employment",5.635131e-09,0.009470
+intellectual disability,1820,18,"industry, business, employment",1.274593e-08,0.017576
+intellectual disability,1830,18,"industry, business, employment",8.775426e-09,0.009877
+intellectual disability,1840,18,"industry, business, employment",2.153888e-09,0.002176
+intellectual disability,1850,18,"industry, business, employment",7.280307e-09,0.007626
+intellectual disability,1860,18,"industry, business, employment",2.413988e-09,0.002227
+intellectual disability,1870,18,"industry, business, employment",1.773363e-08,0.018552
+intellectual disability,1880,18,"industry, business, employment",2.213269e-08,0.023814
+intellectual disability,1890,18,"industry, business, employment",2.205008e-08,0.022880
+intellectual disability,1900,18,"industry, business, employment",2.180631e-08,0.020964
+intellectual disability,1910,18,"industry, business, employment",1.873024e-08,0.015392
+intellectual disability,1920,18,"industry, business, employment",4.566953e-08,0.034147
+intellectual disability,1930,18,"industry, business, employment",5.433695e-08,0.030562
+intellectual disability,1940,18,"industry, business, employment",2.292205e-08,0.014821
+intellectual disability,1950,18,"industry, business, employment",3.390605e-08,0.008745
+intellectual disability,1960,18,"industry, business, employment",4.940570e-08,0.006782
+intellectual disability,1970,18,"industry, business, employment",4.373004e-08,0.005791
+intellectual disability,1980,18,"industry, business, employment",3.316258e-08,0.006400
+intellectual disability,1990,18,"industry, business, employment",2.629644e-08,0.009332
+intellectual disability,2000,18,"industry, business, employment",1.792698e-08,0.009929
+intellectual disability,2010,18,"industry, business, employment",1.388798e-08,0.010161
+intellectual disability,1800,27,"suspect, criminal, offender",2.482884e-10,0.000437
+intellectual disability,1810,27,"suspect, criminal, offender",3.164856e-09,0.005318
+intellectual disability,1820,27,"suspect, criminal, offender",1.078466e-09,0.001487
+intellectual disability,1830,27,"suspect, criminal, offender",9.126110e-10,0.001027
+intellectual disability,1840,27,"suspect, criminal, offender",1.286216e-10,0.000130
+intellectual disability,1850,27,"suspect, criminal, offender",1.612461e-09,0.001689
+intellectual disability,1860,27,"suspect, criminal, offender",2.085815e-09,0.001924
+intellectual disability,1870,27,"suspect, criminal, offender",4.264823e-09,0.004462
+intellectual disability,1880,27,"suspect, criminal, offender",3.007085e-09,0.003236
+intellectual disability,1890,27,"suspect, criminal, offender",3.902346e-09,0.004049
+intellectual disability,1900,27,"suspect, criminal, offender",7.455692e-09,0.007168
+intellectual disability,1910,27,"suspect, criminal, offender",1.390838e-08,0.011429
+intellectual disability,1920,27,"suspect, criminal, offender",1.022253e-08,0.007643
+intellectual disability,1930,27,"suspect, criminal, offender",1.012542e-08,0.005695
+intellectual disability,1940,27,"suspect, criminal, offender",7.750101e-09,0.005011
+intellectual disability,1950,27,"suspect, criminal, offender",4.504338e-09,0.001162
+intellectual disability,1960,27,"suspect, criminal, offender",1.691669e-09,0.000232
+intellectual disability,1970,27,"suspect, criminal, offender",2.732354e-09,0.000362
+intellectual disability,1980,27,"suspect, criminal, offender",4.497794e-09,0.000868
+intellectual disability,1990,27,"suspect, criminal, offender",5.844470e-09,0.002074
+intellectual disability,2000,27,"suspect, criminal, offender",7.954604e-09,0.004406
+intellectual disability,2010,27,"suspect, criminal, offender",3.966534e-09,0.002902
+intellectual disability,1800,29,"speaks, speech, speak",2.178431e-09,0.003834
+intellectual disability,1810,29,"speaks, speech, speak",1.982857e-10,0.000333
+intellectual disability,1820,29,"speaks, speech, speak",1.700912e-09,0.002345
+intellectual disability,1830,29,"speaks, speech, speak",1.929396e-09,0.002172
+intellectual disability,1840,29,"speaks, speech, speak",3.524209e-09,0.003561
+intellectual disability,1850,29,"speaks, speech, speak",2.917182e-09,0.003056
+intellectual disability,1860,29,"speaks, speech, speak",4.793340e-09,0.004421
+intellectual disability,1870,29,"speaks, speech, speak",2.063739e-09,0.002159
+intellectual disability,1880,29,"speaks, speech, speak",1.951014e-09,0.002099
+intellectual disability,1890,29,"speaks, speech, speak",2.516698e-09,0.002611
+intellectual disability,1900,29,"speaks, speech, speak",1.668459e-09,0.001604
+intellectual disability,1910,29,"speaks, speech, speak",1.702641e-09,0.001399
+intellectual disability,1920,29,"speaks, speech, speak",4.673683e-10,0.000349
+intellectual disability,1930,29,"speaks, speech, speak",4.683159e-10,0.000263
+intellectual disability,1940,29,"speaks, speech, speak",1.484632e-09,0.000960
+intellectual disability,1950,29,"speaks, speech, speak",2.544540e-09,0.000656
+intellectual disability,1960,29,"speaks, speech, speak",9.352475e-09,0.001284
+intellectual disability,1970,29,"speaks, speech, speak",1.191621e-08,0.001578
+intellectual disability,1980,29,"speaks, speech, speak",1.890312e-09,0.000365
+intellectual disability,1990,29,"speaks, speech, speak",5.832026e-10,0.000207
+intellectual disability,2000,29,"speaks, speech, speak",5.558973e-10,0.000308
+intellectual disability,2010,29,"speaks, speech, speak",1.563372e-09,0.001144
+intellectual disability,1800,23,"hebephrenia, imbecility, cerebral",6.966461e-09,0.012261
+intellectual disability,1820,23,"hebephrenia, imbecility, cerebral",5.763649e-10,0.000795
+intellectual disability,1830,23,"hebephrenia, imbecility, cerebral",1.800947e-08,0.020270
+intellectual disability,1840,23,"hebephrenia, imbecility, cerebral",1.576611e-08,0.015930
+intellectual disability,1850,23,"hebephrenia, imbecility, cerebral",2.691346e-08,0.028192
+intellectual disability,1860,23,"hebephrenia, imbecility, cerebral",5.815596e-08,0.053644
+intellectual disability,1870,23,"hebephrenia, imbecility, cerebral",9.712360e-08,0.101606
+intellectual disability,1880,23,"hebephrenia, imbecility, cerebral",1.077966e-07,0.115986
+intellectual disability,1890,23,"hebephrenia, imbecility, cerebral",1.397799e-07,0.145042
+intellectual disability,1900,23,"hebephrenia, imbecility, cerebral",1.450668e-07,0.139464
+intellectual disability,1910,23,"hebephrenia, imbecility, cerebral",8.899392e-08,0.073131
+intellectual disability,1920,23,"hebephrenia, imbecility, cerebral",5.151704e-08,0.038519
+intellectual disability,1930,23,"hebephrenia, imbecility, cerebral",4.258304e-08,0.023951
+intellectual disability,1940,23,"hebephrenia, imbecility, cerebral",2.537277e-08,0.016406
+intellectual disability,1950,23,"hebephrenia, imbecility, cerebral",2.260815e-08,0.005831
+intellectual disability,1960,23,"hebephrenia, imbecility, cerebral",1.577982e-08,0.002166
+intellectual disability,1970,23,"hebephrenia, imbecility, cerebral",1.950909e-08,0.002583
+intellectual disability,1980,23,"hebephrenia, imbecility, cerebral",6.539119e-09,0.001262
+intellectual disability,1990,23,"hebephrenia, imbecility, cerebral",6.098074e-09,0.002164
+intellectual disability,2000,23,"hebephrenia, imbecility, cerebral",1.061283e-08,0.005878
+intellectual disability,2010,23,"hebephrenia, imbecility, cerebral",9.886142e-09,0.007233
+intellectual disability,1800,35,"intellect, mind, think",8.946520e-08,0.157457
+intellectual disability,1810,35,"intellect, mind, think",8.740613e-08,0.146884
+intellectual disability,1820,35,"intellect, mind, think",1.493841e-07,0.205994
+intellectual disability,1830,35,"intellect, mind, think",1.912254e-07,0.215223
+intellectual disability,1840,35,"intellect, mind, think",1.730173e-07,0.174821
+intellectual disability,1850,35,"intellect, mind, think",1.418777e-07,0.148617
+intellectual disability,1860,35,"intellect, mind, think",1.086223e-07,0.100194
+intellectual disability,1870,35,"intellect, mind, think",7.186627e-08,0.075183
+intellectual disability,1880,35,"intellect, mind, think",5.437424e-08,0.058505
+intellectual disability,1890,35,"intellect, mind, think",4.079984e-08,0.042336
+intellectual disability,1900,35,"intellect, mind, think",2.819350e-08,0.027105
+intellectual disability,1910,35,"intellect, mind, think",4.074709e-08,0.033484
+intellectual disability,1920,35,"intellect, mind, think",8.912850e-08,0.066642
+intellectual disability,1930,35,"intellect, mind, think",3.869598e-07,0.217644
+intellectual disability,1940,35,"intellect, mind, think",4.121057e-07,0.266467
+intellectual disability,1950,35,"intellect, mind, think",1.637237e-06,0.422261
+intellectual disability,1960,35,"intellect, mind, think",3.853553e-06,0.528953
+intellectual disability,1970,35,"intellect, mind, think",4.160503e-06,0.550924
+intellectual disability,1980,35,"intellect, mind, think",2.828653e-06,0.545905
+intellectual disability,1990,35,"intellect, mind, think",1.505956e-06,0.534432
+intellectual disability,2000,35,"intellect, mind, think",8.783678e-07,0.486496
+intellectual disability,2010,35,"intellect, mind, think",3.874835e-07,0.283507
+intellectual disability,1800,33,"teaching, educational, education",4.147365e-09,0.007299
+intellectual disability,1810,33,"teaching, educational, education",1.824099e-10,0.000307
+intellectual disability,1820,33,"teaching, educational, education",2.419690e-09,0.003337
+intellectual disability,1830,33,"teaching, educational, education",4.961428e-09,0.005584
+intellectual disability,1840,33,"teaching, educational, education",1.779441e-08,0.017980
+intellectual disability,1850,33,"teaching, educational, education",4.049850e-08,0.042422
+intellectual disability,1860,33,"teaching, educational, education",5.974386e-08,0.055108
+intellectual disability,1870,33,"teaching, educational, education",4.780602e-08,0.050012
+intellectual disability,1880,33,"teaching, educational, education",4.269258e-08,0.045936
+intellectual disability,1890,33,"teaching, educational, education",2.151453e-08,0.022324
+intellectual disability,1900,33,"teaching, educational, education",2.641289e-08,0.025393
+intellectual disability,1910,33,"teaching, educational, education",3.757241e-08,0.030875
+intellectual disability,1920,33,"teaching, educational, education",6.199807e-08,0.046356
+intellectual disability,1930,33,"teaching, educational, education",5.916414e-08,0.033277
+intellectual disability,1940,33,"teaching, educational, education",3.335563e-08,0.021568
+intellectual disability,1950,33,"teaching, educational, education",8.220192e-08,0.021201
+intellectual disability,1960,33,"teaching, educational, education",1.220863e-07,0.016758
+intellectual disability,1970,33,"teaching, educational, education",1.269617e-07,0.016812
+intellectual disability,1980,33,"teaching, educational, education",1.415893e-07,0.027326
+intellectual disability,1990,33,"teaching, educational, education",6.198125e-08,0.021996
+intellectual disability,2000,33,"teaching, educational, education",4.331830e-08,0.023992
+intellectual disability,2010,33,"teaching, educational, education",5.678628e-08,0.041548
+intellectual disability,1800,9,"teenager, childhood, teenage",1.115657e-08,0.019635
+intellectual disability,1810,9,"teenager, childhood, teenage",1.586120e-08,0.026654
+intellectual disability,1820,9,"teenager, childhood, teenage",2.862939e-08,0.039479
+intellectual disability,1830,9,"teenager, childhood, teenage",8.725591e-08,0.098206
+intellectual disability,1840,9,"teenager, childhood, teenage",7.873515e-08,0.079556
+intellectual disability,1850,9,"teenager, childhood, teenage",1.068519e-07,0.111927
+intellectual disability,1860,9,"teenager, childhood, teenage",1.658672e-07,0.152997
+intellectual disability,1870,9,"teenager, childhood, teenage",2.065298e-07,0.216062
+intellectual disability,1880,9,"teenager, childhood, teenage",1.805006e-07,0.194213
+intellectual disability,1890,9,"teenager, childhood, teenage",1.720241e-07,0.178500
+intellectual disability,1900,9,"teenager, childhood, teenage",2.360805e-07,0.226962
+intellectual disability,1910,9,"teenager, childhood, teenage",4.922133e-07,0.404479
+intellectual disability,1920,9,"teenager, childhood, teenage",5.695536e-07,0.425856
+intellectual disability,1930,9,"teenager, childhood, teenage",6.787236e-07,0.381746
+intellectual disability,1940,9,"teenager, childhood, teenage",5.090956e-07,0.329180
+intellectual disability,1950,9,"teenager, childhood, teenage",1.513160e-06,0.390261
+intellectual disability,1960,9,"teenager, childhood, teenage",2.511022e-06,0.344672
+intellectual disability,1970,9,"teenager, childhood, teenage",2.517419e-06,0.333351
+intellectual disability,1980,9,"teenager, childhood, teenage",1.433699e-06,0.276691
+intellectual disability,1990,9,"teenager, childhood, teenage",6.392295e-07,0.226849
+intellectual disability,2000,9,"teenager, childhood, teenage",4.005135e-07,0.221830
+intellectual disability,2010,9,"teenager, childhood, teenage",3.561818e-07,0.260605
+intellectual disability,1870,31,"psychoneurological, neurobiology, neurological",8.627921e-11,0.000090
+intellectual disability,1900,31,"psychoneurological, neurobiology, neurological",4.899381e-11,0.000047
+intellectual disability,1910,31,"psychoneurological, neurobiology, neurological",2.211426e-10,0.000182
+intellectual disability,1920,31,"psychoneurological, neurobiology, neurological",5.759085e-09,0.004306
+intellectual disability,1930,31,"psychoneurological, neurobiology, neurological",3.834231e-09,0.002157
+intellectual disability,1940,31,"psychoneurological, neurobiology, neurological",1.876040e-09,0.001213
+intellectual disability,1950,31,"psychoneurological, neurobiology, neurological",1.339128e-09,0.000345
+intellectual disability,1960,31,"psychoneurological, neurobiology, neurological",1.064149e-09,0.000146
+intellectual disability,1970,31,"psychoneurological, neurobiology, neurological",6.435451e-10,0.000085
+intellectual disability,1980,31,"psychoneurological, neurobiology, neurological",5.030169e-10,0.000097
+intellectual disability,1990,31,"psychoneurological, neurobiology, neurological",5.474120e-10,0.000194
+intellectual disability,2000,31,"psychoneurological, neurobiology, neurological",2.379202e-10,0.000132
+intellectual disability,2010,31,"psychoneurological, neurobiology, neurological",1.847899e-10,0.000135
+intellectual disability,1800,16,"disease, medical, diagnose",1.710275e-09,0.003010
+intellectual disability,1810,16,"disease, medical, diagnose",1.895756e-10,0.000319
+intellectual disability,1820,16,"disease, medical, diagnose",4.631106e-10,0.000639
+intellectual disability,1830,16,"disease, medical, diagnose",1.528486e-08,0.017203
+intellectual disability,1840,16,"disease, medical, diagnose",5.948939e-09,0.006011
+intellectual disability,1850,16,"disease, medical, diagnose",2.145409e-09,0.002247
+intellectual disability,1860,16,"disease, medical, diagnose",1.074462e-08,0.009911
+intellectual disability,1870,16,"disease, medical, diagnose",7.748061e-09,0.008106
+intellectual disability,1880,16,"disease, medical, diagnose",7.544952e-09,0.008118
+intellectual disability,1890,16,"disease, medical, diagnose",1.425189e-08,0.014788
+intellectual disability,1900,16,"disease, medical, diagnose",1.306415e-08,0.012560
+intellectual disability,1910,16,"disease, medical, diagnose",1.623903e-08,0.013345
+intellectual disability,1920,16,"disease, medical, diagnose",1.682081e-08,0.012577
+intellectual disability,1930,16,"disease, medical, diagnose",2.687598e-08,0.015116
+intellectual disability,1940,16,"disease, medical, diagnose",3.168050e-08,0.020485
+intellectual disability,1950,16,"disease, medical, diagnose",2.991035e-08,0.007714
+intellectual disability,1960,16,"disease, medical, diagnose",1.486464e-07,0.020404
+intellectual disability,1970,16,"disease, medical, diagnose",1.027376e-07,0.013604
+intellectual disability,1980,16,"disease, medical, diagnose",9.901917e-08,0.019110
+intellectual disability,1990,16,"disease, medical, diagnose",7.363333e-08,0.026131
+intellectual disability,2000,16,"disease, medical, diagnose",3.955520e-08,0.021908
+intellectual disability,2010,16,"disease, medical, diagnose",3.945450e-08,0.028867
+intellectual disability,1810,30,"library, book, newspaper",1.798882e-10,0.000302
+intellectual disability,1840,30,"library, book, newspaper",1.951735e-09,0.001972
+intellectual disability,1850,30,"library, book, newspaper",2.138205e-09,0.002240
+intellectual disability,1860,30,"library, book, newspaper",3.179602e-10,0.000293
+intellectual disability,1870,30,"library, book, newspaper",7.024791e-10,0.000735
+intellectual disability,1880,30,"library, book, newspaper",4.782170e-09,0.005145
+intellectual disability,1900,30,"library, book, newspaper",3.109071e-11,0.000030
+intellectual disability,1910,30,"library, book, newspaper",4.868581e-10,0.000400
+intellectual disability,1920,30,"library, book, newspaper",1.843773e-09,0.001379
+intellectual disability,1930,30,"library, book, newspaper",3.330628e-08,0.018733
+intellectual disability,1940,30,"library, book, newspaper",6.992624e-08,0.045214
+intellectual disability,1950,30,"library, book, newspaper",1.244936e-07,0.032108
+intellectual disability,1960,30,"library, book, newspaper",1.159932e-07,0.015922
+intellectual disability,1970,30,"library, book, newspaper",2.759280e-08,0.003654
+intellectual disability,1980,30,"library, book, newspaper",7.437745e-09,0.001435
+intellectual disability,1990,30,"library, book, newspaper",3.340262e-09,0.001185
+intellectual disability,2000,30,"library, book, newspaper",4.644997e-09,0.002573
+intellectual disability,2010,30,"library, book, newspaper",3.084024e-09,0.002256
+minimal brain dysfunction,1980,13,"constitution, party, government",8.373189e-10,0.032621
+minimal brain dysfunction,1990,13,"constitution, party, government",3.148293e-10,0.041267
+minimal brain dysfunction,2000,13,"constitution, party, government",8.621753e-11,0.028869
+minimal brain dysfunction,2010,13,"constitution, party, government",8.758523e-11,0.025893
+minimal brain dysfunction,1950,1,"damage, menace, defense",2.193210e-11,0.035440
+minimal brain dysfunction,1960,1,"damage, menace, defense",1.382925e-10,0.010019
+minimal brain dysfunction,1970,1,"damage, menace, defense",8.477275e-10,0.015592
+minimal brain dysfunction,1980,1,"damage, menace, defense",5.195305e-10,0.020240
+minimal brain dysfunction,1990,1,"damage, menace, defense",1.221409e-10,0.016010
+minimal brain dysfunction,2000,1,"damage, menace, defense",2.449946e-11,0.008203
+minimal brain dysfunction,2010,1,"damage, menace, defense",5.264204e-11,0.015563
+minimal brain dysfunction,1950,2,"crop, verge, air",2.512790e-11,0.040604
+minimal brain dysfunction,1960,2,"crop, verge, air",1.797796e-10,0.013025
+minimal brain dysfunction,1970,8,"management, agency, serve",1.046206e-09,0.019243
+minimal brain dysfunction,1950,24,"infancy, offspring, fecundation",1.256395e-11,0.020302
+minimal brain dysfunction,1960,24,"infancy, offspring, fecundation",2.116313e-10,0.015333
+minimal brain dysfunction,1970,24,"infancy, offspring, fecundation",4.710522e-10,0.008664
+minimal brain dysfunction,1980,24,"infancy, offspring, fecundation",2.371915e-10,0.009241
+minimal brain dysfunction,1990,24,"infancy, offspring, fecundation",5.748619e-11,0.007535
+minimal brain dysfunction,2000,24,"infancy, offspring, fecundation",2.445174e-11,0.008187
+minimal brain dysfunction,2010,24,"infancy, offspring, fecundation",4.577149e-11,0.013532
+minimal brain dysfunction,1950,27,"suspect, criminal, offender",1.172242e-11,0.018942
+minimal brain dysfunction,1930,9,"teenager, childhood, teenage",1.340305e-11,0.079731
+minimal brain dysfunction,1940,9,"teenager, childhood, teenage",3.789697e-11,0.727605
+minimal brain dysfunction,1950,9,"teenager, childhood, teenage",3.803141e-10,0.614543
+minimal brain dysfunction,1960,9,"teenager, childhood, teenage",9.494471e-09,0.687875
+minimal brain dysfunction,1970,9,"teenager, childhood, teenage",3.109268e-08,0.571896
+minimal brain dysfunction,1980,9,"teenager, childhood, teenage",1.278951e-08,0.498259
+minimal brain dysfunction,1990,9,"teenager, childhood, teenage",4.045593e-09,0.530284
+minimal brain dysfunction,2000,9,"teenager, childhood, teenage",1.418306e-09,0.474899
+minimal brain dysfunction,2010,9,"teenager, childhood, teenage",1.593046e-09,0.470964
+minimal brain dysfunction,1910,16,"disease, medical, diagnose",1.453335e-11,1.000000
+minimal brain dysfunction,1930,16,"disease, medical, diagnose",1.547004e-10,0.920269
+minimal brain dysfunction,1940,16,"disease, medical, diagnose",1.418759e-11,0.272395
+minimal brain dysfunction,1950,16,"disease, medical, diagnose",1.671959e-10,0.270169
+minimal brain dysfunction,1960,16,"disease, medical, diagnose",3.778440e-09,0.273748
+minimal brain dysfunction,1970,16,"disease, medical, diagnose",2.091008e-08,0.384604
+minimal brain dysfunction,1980,16,"disease, medical, diagnose",1.128486e-08,0.439640
+minimal brain dysfunction,1990,16,"disease, medical, diagnose",2.941270e-09,0.385532
+minimal brain dysfunction,2000,16,"disease, medical, diagnose",1.433065e-09,0.479841
+minimal brain dysfunction,2010,16,"disease, medical, diagnose",1.508987e-09,0.446113
+minimal brain dysfunction,1990,30,"library, book, newspaper",1.477930e-10,0.019372
+minimal brain dysfunction,2010,30,"library, book, newspaper",9.448700e-11,0.027934
+refrigerator mother,1940,13,"constitution, party, government",2.538890e-11,0.041461
+refrigerator mother,1960,13,"constitution, party, government",2.327048e-10,0.141078
+refrigerator mother,1970,13,"constitution, party, government",4.218059e-10,0.189869
+refrigerator mother,1980,13,"constitution, party, government",4.780632e-10,0.315559
+refrigerator mother,1990,13,"constitution, party, government",2.761829e-10,0.300323
+refrigerator mother,2000,13,"constitution, party, government",2.390728e-10,0.254438
+refrigerator mother,2010,13,"constitution, party, government",2.442893e-10,0.254202
+refrigerator mother,1930,1,"damage, menace, defense",7.534230e-11,1.000000
+refrigerator mother,1940,1,"damage, menace, defense",3.774358e-10,0.616365
+refrigerator mother,1950,1,"damage, menace, defense",6.070192e-10,0.448541
+refrigerator mother,1960,1,"damage, menace, defense",8.298246e-10,0.503085
+refrigerator mother,1970,1,"damage, menace, defense",4.415444e-10,0.198754
+refrigerator mother,1980,1,"damage, menace, defense",5.958963e-10,0.393338
+refrigerator mother,1990,1,"damage, menace, defense",3.411574e-10,0.370976
+refrigerator mother,2000,1,"damage, menace, defense",4.480629e-10,0.476860
+refrigerator mother,2010,1,"damage, menace, defense",3.557257e-10,0.370161
+refrigerator mother,1920,38,"joy, positive, successful",1.569650e-11,1.000000
+refrigerator mother,1940,38,"joy, positive, successful",2.095333e-10,0.342175
+refrigerator mother,1950,38,"joy, positive, successful",7.188761e-10,0.531194
+refrigerator mother,1960,38,"joy, positive, successful",5.098288e-10,0.309086
+refrigerator mother,1970,38,"joy, positive, successful",7.454741e-10,0.335562
+refrigerator mother,1980,38,"joy, positive, successful",2.419631e-10,0.159715
+refrigerator mother,1990,38,"joy, positive, successful",1.118101e-10,0.121583
+refrigerator mother,2000,38,"joy, positive, successful",1.207074e-10,0.128465
+refrigerator mother,2010,38,"joy, positive, successful",2.484802e-10,0.258563
+refrigerator mother,1960,9,"teenager, childhood, teenage",7.711253e-11,0.046750
+refrigerator mother,1970,9,"teenager, childhood, teenage",5.029210e-10,0.226381
+refrigerator mother,1980,9,"teenager, childhood, teenage",1.434123e-10,0.094663
+refrigerator mother,1990,9,"teenager, childhood, teenage",1.001506e-10,0.108904
+refrigerator mother,2000,9,"teenager, childhood, teenage",5.710050e-11,0.060770
+refrigerator mother,2010,9,"teenager, childhood, teenage",6.194087e-11,0.064454
+refrigerator mother,1950,16,"disease, medical, diagnose",2.742459e-11,0.020265
+refrigerator mother,1970,16,"disease, medical, diagnose",1.098220e-10,0.049434
+refrigerator mother,1980,16,"disease, medical, diagnose",5.563649e-11,0.036724
+refrigerator mother,1990,16,"disease, medical, diagnose",9.031896e-11,0.098213
+refrigerator mother,2000,16,"disease, medical, diagnose",7.466719e-11,0.079466
+refrigerator mother,2010,16,"disease, medical, diagnose",5.056752e-11,0.052619
+rett's disorder,1950,13,"constitution, party, government",1.027316e-11,0.310808
+rett's disorder,1980,13,"constitution, party, government",5.354517e-11,0.018454
+rett's disorder,1990,13,"constitution, party, government",2.404820e-10,0.041497
+rett's disorder,2000,13,"constitution, party, government",1.630540e-09,0.160358
+rett's disorder,2010,13,"constitution, party, government",1.089367e-09,0.107413
+rett's disorder,2010,37,"motor, transportation, system",2.371814e-10,0.023386
+rett's disorder,1980,8,"management, agency, serve",9.121998e-11,0.031439
+rett's disorder,2000,8,"management, agency, serve",1.031236e-10,0.010142
+rett's disorder,2010,8,"management, agency, serve",7.466027e-11,0.007362
+rett's disorder,1980,28,"cretin, gene, cell",2.178202e-10,0.075071
+rett's disorder,1990,28,"cretin, gene, cell",3.453323e-10,0.059590
+rett's disorder,2000,28,"cretin, gene, cell",8.527153e-10,0.083862
+rett's disorder,1990,23,"hebephrenia, imbecility, cerebral",1.048337e-10,0.018090
+rett's disorder,2000,23,"hebephrenia, imbecility, cerebral",5.409095e-10,0.053197
+rett's disorder,2010,23,"hebephrenia, imbecility, cerebral",6.051256e-10,0.059666
+rett's disorder,1950,9,"teenager, childhood, teenage",1.138998e-11,0.344596
+rett's disorder,1980,9,"teenager, childhood, teenage",5.813829e-10,0.200371
+rett's disorder,1990,9,"teenager, childhood, teenage",1.598157e-09,0.275776
+rett's disorder,2000,9,"teenager, childhood, teenage",1.725814e-09,0.169728
+rett's disorder,2010,9,"teenager, childhood, teenage",1.459535e-09,0.143912
+rett's disorder,1980,31,"psychoneurological, neurobiology, neurological",2.396074e-10,0.082580
+rett's disorder,1990,31,"psychoneurological, neurobiology, neurological",4.514018e-10,0.077893
+rett's disorder,2000,31,"psychoneurological, neurobiology, neurological",1.056205e-09,0.103874
+rett's disorder,2010,31,"psychoneurological, neurobiology, neurological",7.058305e-10,0.069596
+rett's disorder,1950,16,"disease, medical, diagnose",1.138998e-11,0.344596
+rett's disorder,1960,16,"disease, medical, diagnose",2.736880e-11,1.000000
+rett's disorder,1980,16,"disease, medical, diagnose",1.717949e-09,0.592085
+rett's disorder,1990,16,"disease, medical, diagnose",3.054925e-09,0.527154
+rett's disorder,2000,16,"disease, medical, diagnose",4.258821e-09,0.418840
+rett's disorder,2010,16,"disease, medical, diagnose",5.280616e-09,0.520676
+rett's disorder,2010,30,"library, book, newspaper",6.895300e-10,0.067989
+spectrum disorder,1920,1,"damage, menace, defense",6.228639e-10,0.119988
+spectrum disorder,1960,1,"damage, menace, defense",8.505960e-12,0.000587
+spectrum disorder,2000,1,"damage, menace, defense",3.226922e-10,0.000934
+spectrum disorder,2010,1,"damage, menace, defense",8.583651e-09,0.006172
+spectrum disorder,1840,38,"joy, positive, successful",8.979007e-10,0.346386
+spectrum disorder,1850,38,"joy, positive, successful",1.564252e-09,1.000000
+spectrum disorder,1860,38,"joy, positive, successful",1.535476e-09,0.501106
+spectrum disorder,1870,38,"joy, positive, successful",1.461672e-09,0.468419
+spectrum disorder,1880,38,"joy, positive, successful",1.073969e-09,0.224871
+spectrum disorder,1890,38,"joy, positive, successful",1.273724e-09,0.306521
+spectrum disorder,1900,38,"joy, positive, successful",1.227370e-09,0.265040
+spectrum disorder,1910,38,"joy, positive, successful",1.962425e-09,0.505124
+spectrum disorder,1920,38,"joy, positive, successful",1.767737e-09,0.340537
+spectrum disorder,1930,38,"joy, positive, successful",1.440878e-09,0.354776
+spectrum disorder,1940,38,"joy, positive, successful",1.942533e-09,0.579622
+spectrum disorder,1950,38,"joy, positive, successful",6.186437e-09,0.735782
+spectrum disorder,1960,38,"joy, positive, successful",1.367177e-08,0.943520
+spectrum disorder,1970,38,"joy, positive, successful",1.306400e-08,0.972511
+spectrum disorder,1980,38,"joy, positive, successful",9.762190e-09,0.862825
+spectrum disorder,1990,38,"joy, positive, successful",7.007051e-09,0.290345
+spectrum disorder,2000,38,"joy, positive, successful",4.372307e-09,0.012659
+spectrum disorder,1870,20,"house, home, housing",1.658764e-09,0.531581
+spectrum disorder,1950,2,"crop, verge, air",1.096500e-11,0.001304
+spectrum disorder,1990,36,"nation, district, town",1.593493e-09,0.066028
+spectrum disorder,2000,36,"nation, district, town",4.585920e-09,0.013278
+spectrum disorder,2010,36,"nation, district, town",6.153009e-09,0.004424
+spectrum disorder,2000,8,"management, agency, serve",8.661463e-10,0.002508
+spectrum disorder,2010,8,"management, agency, serve",6.429979e-10,0.000462
+spectrum disorder,1980,28,"cretin, gene, cell",6.617793e-12,0.000585
+spectrum disorder,1840,10,"mol, mold, absorption",1.694293e-09,0.653614
+spectrum disorder,2010,10,"mol, mold, absorption",2.139788e-10,0.000154
+spectrum disorder,2010,24,"infancy, offspring, fecundation",7.440214e-11,0.000053
+spectrum disorder,1880,18,"industry, business, employment",1.971274e-09,0.412752
+spectrum disorder,1890,18,"industry, business, employment",1.512074e-09,0.363880
+spectrum disorder,1900,18,"industry, business, employment",1.565609e-09,0.338080
+spectrum disorder,1910,18,"industry, business, employment",7.168297e-10,0.184510
+spectrum disorder,1920,18,"industry, business, employment",2.186876e-09,0.421279
+spectrum disorder,1930,18,"industry, business, employment",1.350702e-09,0.332572
+spectrum disorder,1940,18,"industry, business, employment",7.346862e-10,0.219219
+spectrum disorder,1950,18,"industry, business, employment",1.131223e-09,0.134542
+spectrum disorder,1910,27,"suspect, criminal, offender",3.983589e-10,0.102537
+spectrum disorder,1900,23,"hebephrenia, imbecility, cerebral",2.824469e-10,0.060992
+spectrum disorder,1930,23,"hebephrenia, imbecility, cerebral",4.991190e-10,0.122894
+spectrum disorder,1940,23,"hebephrenia, imbecility, cerebral",4.777682e-10,0.142559
+spectrum disorder,1950,23,"hebephrenia, imbecility, cerebral",7.955309e-10,0.094616
+spectrum disorder,1960,23,"hebephrenia, imbecility, cerebral",7.916667e-10,0.054635
+spectrum disorder,1970,23,"hebephrenia, imbecility, cerebral",2.704806e-10,0.020135
+spectrum disorder,1980,23,"hebephrenia, imbecility, cerebral",1.123897e-09,0.099335
+spectrum disorder,1990,23,"hebephrenia, imbecility, cerebral",1.196397e-08,0.495741
+spectrum disorder,2000,23,"hebephrenia, imbecility, cerebral",2.591288e-07,0.750266
+spectrum disorder,2010,23,"hebephrenia, imbecility, cerebral",1.040181e-06,0.747933
+spectrum disorder,2010,35,"intellect, mind, think",4.911892e-10,0.000353
+spectrum disorder,1900,33,"teaching, educational, education",1.802342e-11,0.003892
+spectrum disorder,1930,33,"teaching, educational, education",1.340305e-11,0.003300
+spectrum disorder,1970,33,"teaching, educational, education",7.029078e-12,0.000523
+spectrum disorder,1980,33,"teaching, educational, education",6.609102e-12,0.000584
+spectrum disorder,1990,33,"teaching, educational, education",2.773826e-10,0.011494
+spectrum disorder,2000,33,"teaching, educational, education",4.568686e-09,0.013228
+spectrum disorder,2010,33,"teaching, educational, education",2.887484e-08,0.020762
+spectrum disorder,1900,9,"teenager, childhood, teenage",1.894398e-11,0.004091
+spectrum disorder,1930,9,"teenager, childhood, teenage",1.094514e-10,0.026949
+spectrum disorder,1940,9,"teenager, childhood, teenage",1.596830e-10,0.047647
+spectrum disorder,1970,9,"teenager, childhood, teenage",7.364937e-11,0.005483
+spectrum disorder,1980,9,"teenager, childhood, teenage",2.115191e-10,0.018695
+spectrum disorder,1990,9,"teenager, childhood, teenage",2.571296e-09,0.106545
+spectrum disorder,2000,9,"teenager, childhood, teenage",5.410777e-08,0.156660
+spectrum disorder,2010,9,"teenager, childhood, teenage",2.426371e-07,0.174466
+spectrum disorder,1990,31,"psychoneurological, neurobiology, neurological",8.846305e-11,0.003666
+spectrum disorder,1940,16,"disease, medical, diagnose",3.671104e-11,0.010954
+spectrum disorder,1950,16,"disease, medical, diagnose",2.838213e-10,0.033756
+spectrum disorder,1960,16,"disease, medical, diagnose",1.822489e-11,0.001258
+spectrum disorder,1970,16,"disease, medical, diagnose",1.811145e-11,0.001348
+spectrum disorder,1980,16,"disease, medical, diagnose",2.033895e-10,0.017976
+spectrum disorder,1990,16,"disease, medical, diagnose",6.318507e-10,0.026181
+spectrum disorder,2000,16,"disease, medical, diagnose",1.738213e-08,0.050327
+spectrum disorder,2010,16,"disease, medical, diagnose",6.288927e-08,0.045220
+spectrum disorder,1860,30,"library, book, newspaper",1.528701e-09,0.498894
+spectrum disorder,1880,30,"library, book, newspaper",1.730683e-09,0.362376
+spectrum disorder,1890,30,"library, book, newspaper",1.369617e-09,0.329598
+spectrum disorder,1900,30,"library, book, newspaper",1.518486e-09,0.327904
+spectrum disorder,1910,30,"library, book, newspaper",8.074250e-10,0.207829
+spectrum disorder,1920,30,"library, book, newspaper",6.135571e-10,0.118196
+spectrum disorder,1930,30,"library, book, newspaper",6.478235e-10,0.159508
+spectrum disorder,2000,30,"library, book, newspaper",4.808757e-11,0.000139
+symbiotic infantile psychosis,1940,13,"constitution, party, government",2.317471e-11,0.324243
+symbiotic infantile psychosis,1960,13,"constitution, party, government",9.979326e-11,0.046009
+symbiotic infantile psychosis,1970,13,"constitution, party, government",5.862826e-10,0.130895
+symbiotic infantile psychosis,1980,13,"constitution, party, government",2.749456e-10,0.133412
+symbiotic infantile psychosis,1990,13,"constitution, party, government",7.097738e-11,0.088340
+symbiotic infantile psychosis,2010,13,"constitution, party, government",6.665743e-11,0.068714
+symbiotic infantile psychosis,2010,2,"crop, verge, air",3.736741e-11,0.038520
+symbiotic infantile psychosis,1940,10,"mol, mold, absorption",2.352158e-11,0.329097
+symbiotic infantile psychosis,1950,10,"mol, mold, absorption",5.116196e-10,0.706987
+symbiotic infantile psychosis,1960,10,"mol, mold, absorption",1.320512e-09,0.608814
+symbiotic infantile psychosis,1970,10,"mol, mold, absorption",1.850827e-09,0.413222
+symbiotic infantile psychosis,1980,10,"mol, mold, absorption",1.120814e-09,0.543853
+symbiotic infantile psychosis,1990,10,"mol, mold, absorption",5.390514e-10,0.670915
+symbiotic infantile psychosis,2000,10,"mol, mold, absorption",5.040910e-10,0.710364
+symbiotic infantile psychosis,2010,10,"mol, mold, absorption",5.893813e-10,0.607562
+symbiotic infantile psychosis,1950,27,"suspect, criminal, offender",4.617231e-11,0.063804
+symbiotic infantile psychosis,1980,27,"suspect, criminal, offender",3.442068e-11,0.016702
+symbiotic infantile psychosis,1990,27,"suspect, criminal, offender",2.391896e-11,0.029770
+symbiotic infantile psychosis,2000,27,"suspect, criminal, offender",6.279439e-11,0.088490
+symbiotic infantile psychosis,2010,27,"suspect, criminal, offender",5.944111e-11,0.061275
+symbiotic infantile psychosis,1940,23,"hebephrenia, imbecility, cerebral",1.176079e-11,0.164548
+symbiotic infantile psychosis,1950,23,"hebephrenia, imbecility, cerebral",1.036666e-11,0.014325
+symbiotic infantile psychosis,1960,23,"hebephrenia, imbecility, cerebral",1.720491e-10,0.079322
+symbiotic infantile psychosis,1970,23,"hebephrenia, imbecility, cerebral",2.444808e-10,0.054584
+symbiotic infantile psychosis,1980,23,"hebephrenia, imbecility, cerebral",5.401099e-11,0.026208
+symbiotic infantile psychosis,1990,23,"hebephrenia, imbecility, cerebral",5.410272e-12,0.006734
+symbiotic infantile psychosis,2010,23,"hebephrenia, imbecility, cerebral",1.761418e-11,0.018158
+symbiotic infantile psychosis,1940,16,"disease, medical, diagnose",1.301610e-11,0.182112
+symbiotic infantile psychosis,1950,16,"disease, medical, diagnose",1.555035e-10,0.214884
+symbiotic infantile psychosis,1960,16,"disease, medical, diagnose",5.766374e-10,0.265855
+symbiotic infantile psychosis,1970,16,"disease, medical, diagnose",1.797423e-09,0.401299
+symbiotic infantile psychosis,1980,16,"disease, medical, diagnose",5.766867e-10,0.279826
+symbiotic infantile psychosis,1990,16,"disease, medical, diagnose",1.640996e-10,0.204242
+symbiotic infantile psychosis,2000,16,"disease, medical, diagnose",1.427381e-10,0.201146
+symbiotic infantile psychosis,2010,16,"disease, medical, diagnose",1.996138e-10,0.205771
