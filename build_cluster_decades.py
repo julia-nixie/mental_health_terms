@@ -89,12 +89,12 @@ def main():
                 if lems:
                     top[str(d)] = [[w, round(x / total[i], 6)] for w, x in
                                    sorted(lems.items(), key=lambda x: -x[1])[:TOP]]
-            cells[str(c)] = {"mass": [round(x, 12) for x in m], "top": top}
+            cells[str(c)] = {"mass": [float(f"{x:.7g}") for x in m], "top": top}
             for i, d in enumerate(decades):
                 if m[i]:
                     rows.append([g, d, c, ", ".join(labels[c]["words"][:3]), f"{m[i]:.6e}",
                                  f"{m[i] / total[i]:.6f}"])
-        out_groups.append({"name": g, "total": [round(x, 12) for x in total], "cells": cells})
+        out_groups.append({"name": g, "total": [float(f"{x:.7g}") for x in total], "cells": cells})
 
     with open(HERE / "autism_cluster_by_decade.csv", "w", newline="", encoding="utf-8") as f:
         wr = csv.writer(f)

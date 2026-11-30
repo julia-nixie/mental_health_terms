@@ -320,6 +320,13 @@ footer { color: var(--fg2); font-size: .8rem; max-width: 80ch; }
       body.appendChild(row);
     });
     tb.appendChild(body);
+    var foot = document.createElement('tfoot'), fr = document.createElement('tr');
+    var f0 = document.createElement('th'); f0.textContent = 'Total (' + D.clusters.length + ' clusters)'; fr.appendChild(f0);
+    D.decades.forEach(function (d, i) {
+      var sum = 0; r.rows.forEach(function (row) { sum += row[i]; });
+      var td = document.createElement('th'); td.textContent = sum ? (sum * 100).toFixed(1) + '%' : '–'; fr.appendChild(td);
+    });
+    foot.appendChild(fr); tb.appendChild(foot);
   }
 
   function init(data) {
