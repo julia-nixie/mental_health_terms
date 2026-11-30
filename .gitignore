@@ -3,3 +3,5 @@ __pycache__/
 autism_cache.json
 collocate_cache.json
 collocate_run.log
+cluster_run.log
+autism_collocate_embeddings.npy
