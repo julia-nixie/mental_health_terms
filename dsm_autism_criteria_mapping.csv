@@ -1,114 +1,102 @@
-concept,edition,condition,criterion,paraphrase,official_text,note,dsm5_status
-social_reciprocity,DSM-I,"Schizophrenic reaction, childhood type",description,"psychotic reactions in children marked mainly by autism, i.e. withdrawal into the self",,"'autism' here in Bleuler's sense: withdrawal, not today's diagnosis",separated from autism in DSM-III
-social_reciprocity,DSM-II,"Schizophrenia, childhood type",description,"autistic, atypical and withdrawn behaviour",,,separated from autism in DSM-III
-social_reciprocity,DSM-III,Infantile autism,B,pervasive lack of responsiveness to other people,,,"core autism; became autistic disorder, then ASD"
-social_reciprocity,DSM-III,Childhood onset pervasive developmental disorder,A,"gross, lasting impairment in social relationships: lack of fitting emotional response, inappropriate clinging, asociality, lack of empathy",,,dropped in DSM-III-R
-social_reciprocity,DSM-III,Schizoid disorder of childhood or adolescence,D,"general avoidance of social contact outside the family, especially with peers",,check the items against the text,dropped in DSM-III-R; related to later descriptions of Asperger's
-social_reciprocity,DSM-III-R,Autistic disorder,A1,marked lack of awareness that others exist or have feelings,,,core autism; became ASD
-social_reciprocity,DSM-III-R,Autistic disorder,A2,"does not seek comfort, or seeks it in odd ways, when distressed",,,core autism; became ASD
-social_reciprocity,DSM-IV,Autistic disorder,A1c,"does not spontaneously seek to share enjoyment, interests or achievements with others",,,core autism; became ASD
-social_reciprocity,DSM-IV,Autistic disorder,A1d,lack of social or emotional reciprocity,,,core autism; became ASD
-social_reciprocity,DSM-IV,Asperger's disorder,A,"qualitative impairment in social interaction: nonverbal behaviour, peer relationships, sharing enjoyment, social or emotional reciprocity",,"items identical to autistic disorder A1a-d, summarised in one row so DSM-IV wording is not counted twice",merged into ASD
-social_reciprocity,DSM-IV,Childhood disintegrative disorder,C,"abnormal functioning in at least two of: social interaction, communication, restricted repetitive behaviour",,C lists the three autism domains,merged into ASD
-social_reciprocity,DSM-5,Autism spectrum disorder,A1,"deficits in social-emotional reciprocity: abnormal social approach, reduced sharing of interests and emotions, failure to initiate or respond to social interaction",,,core autism
-social_reciprocity,DSM-5,Social (pragmatic) communication disorder,A1,"deficits in using communication for social purposes, such as greeting and sharing information, in a way that fits the context",,,"separate diagnosis, carved out of the autism criteria"
-nonverbal_communication,DSM-III-R,Autistic disorder,B2,"markedly abnormal nonverbal communication such as eye gaze, facial expression, posture and gesture",,,core autism; became ASD
-nonverbal_communication,DSM-IV,Autistic disorder,A1a,"marked impairment in nonverbal behaviours that regulate interaction: eye contact, facial expression, body posture, gestures",,,core autism; became ASD
-nonverbal_communication,DSM-5,Autism spectrum disorder,A2,"deficits in nonverbal communication used in social interaction: poor eye contact and body language, little understanding or use of gestures and facial expression",,,core autism
-relationships,DSM-III,Schizoid disorder of childhood or adolescence,A,"no close friend of similar age, other than a relative or another socially isolated child",,check the items against the text,dropped in DSM-III-R; related to later descriptions of Asperger's
-relationships,DSM-III,Schizoid disorder of childhood or adolescence,B,no apparent interest in making friends,,check the items against the text,dropped in DSM-III-R; related to later descriptions of Asperger's
-relationships,DSM-III,Schizoid disorder of childhood or adolescence,C,no apparent pleasure in the usual interactions with peers,,check the items against the text,dropped in DSM-III-R; related to later descriptions of Asperger's
-relationships,DSM-III-R,Autistic disorder,A4,absent or abnormal social play,,could also go under play_imagination,core autism; became ASD
-relationships,DSM-III-R,Autistic disorder,A5,gross impairment in the ability to make friends with peers,,,core autism; became ASD
-relationships,DSM-IV,Autistic disorder,A1b,failure to develop peer relationships appropriate to developmental level,,,core autism; became ASD
-relationships,DSM-5,Autism spectrum disorder,A3,"deficits in developing, maintaining and understanding relationships, including adjusting behaviour to social contexts and interest in peers",,,core autism
-relationships,DSM-5,Social (pragmatic) communication disorder,A2,"difficulty adapting communication to the context or listener, such as speaking differently in a classroom and a playground, or to a child and an adult",,,"separate diagnosis, carved out of the autism criteria"
-language_development,DSM-III,Infantile autism,C,gross deficits in language development,,,"core autism; became autistic disorder, then ASD"
-language_development,DSM-III-R,Autistic disorder,B1,"no means of communication at all: no babbling, facial expression, gesture, mime or spoken language",,,core autism; became ASD
-language_development,DSM-IV,Autistic disorder,A2a,"delayed or absent spoken language, not compensated by gesture or mime",,dropped as a criterion in DSM-5 (became a specifier),core autism; became ASD
-language_development,DSM-IV,Asperger's disorder,D,"no clinically significant general delay in language: single words by age 2, communicative phrases by age 3",,negated: requires the absence of delay,merged into ASD
-language_development,DSM-IV,Rett's disorder,B5,"severely impaired expressive and receptive language, with severe psychomotor retardation",,,"removed from DSM-5; when autism is also present, coded with the 'known genetic condition' specifier"
-language_development,DSM-5,Autism spectrum disorder,specifier,specify with or without accompanying language impairment,,,core autism
-conversation,DSM-III-R,Autistic disorder,B6,marked inability to start or keep up a conversation despite adequate speech,,,core autism; became ASD
-conversation,DSM-IV,Autistic disorder,A2b,"in people with adequate speech, marked inability to start or sustain a conversation",,,core autism; became ASD
-conversation,DSM-5,Autism spectrum disorder,A1,failure of normal back-and-forth conversation,,given as an example within A1; same criterion also under social_reciprocity,core autism
-conversation,DSM-5,Social (pragmatic) communication disorder,A3,"difficulty following the rules of conversation and storytelling: taking turns, rephrasing when misunderstood, signals that regulate interaction",,,"separate diagnosis, carved out of the autism criteria"
-atypical_speech,DSM-III,Infantile autism,D,"where speech exists, peculiar patterns such as echolalia, metaphorical language, pronoun reversal",,,"core autism; became autistic disorder, then ASD"
-atypical_speech,DSM-III,Childhood onset pervasive developmental disorder,B5,speech abnormalities such as a question-like melody or a monotonous voice,,,dropped in DSM-III-R
-atypical_speech,DSM-III-R,Autistic disorder,B4,"marked abnormalities in how speech is produced: volume, pitch, stress, rate, rhythm, intonation",,prosody; only edition with a separate prosody item,core autism; became ASD
-atypical_speech,DSM-III-R,Autistic disorder,B5,"marked abnormalities in form or content of speech, including echolalia, pronoun reversal, idiosyncratic words",,,core autism; became ASD
-atypical_speech,DSM-IV,Autistic disorder,A2c,stereotyped and repetitive or idiosyncratic use of language,,,core autism; became ASD
-atypical_speech,DSM-5,Autism spectrum disorder,B1,stereotyped or repetitive speech such as echolalia and idiosyncratic phrases,,speech part of B1; B1 also under motor_stereotypies and object_preoccupation,core autism
-play_imagination,DSM-III-R,Autistic disorder,A3,"no imitation, or impaired imitation",,,core autism; became ASD
-play_imagination,DSM-III-R,Autistic disorder,B3,"no imaginative activity: no role play, fantasy characters or interest in stories",,,core autism; became ASD
-play_imagination,DSM-IV,Autistic disorder,A2d,"lack of varied, spontaneous make-believe or social imitative play",,,core autism; became ASD
-play_imagination,DSM-5,Autism spectrum disorder,A3,difficulty sharing imaginative play,,example within A3; same criterion also under relationships,core autism
-motor_stereotypies,DSM-III,Childhood onset pervasive developmental disorder,B4,"odd motor movements such as peculiar posture, peculiar hand or finger movements, walking on tiptoe",,,dropped in DSM-III-R
-motor_stereotypies,DSM-III-R,Autistic disorder,C1,"stereotyped body movements such as hand-flicking, spinning, head-banging",,,core autism; became ASD
-motor_stereotypies,DSM-IV,Autistic disorder,A3c,"stereotyped and repetitive motor mannerisms such as hand or finger flapping, whole-body movements",,,core autism; became ASD
-motor_stereotypies,DSM-IV,Rett's disorder,B2,stereotyped hand movements such as hand-wringing or hand-washing after the loss of hand skills,,second part of B2,"removed from DSM-5; when autism is also present, coded with the 'known genetic condition' specifier"
-motor_stereotypies,DSM-5,Autism spectrum disorder,B1,stereotyped or repetitive motor movements,,motor part of B1,core autism
-object_preoccupation,DSM-III,Infantile autism,E,"peculiar interest in, or attachment to, animate or inanimate objects",,E is one criterion with two parts; the other part is under sameness_routines,"core autism; became autistic disorder, then ASD"
-object_preoccupation,DSM-III-R,Autistic disorder,C2,"persistent preoccupation with parts of objects, or attachment to unusual objects",,"examples include sniffing and feeling textures, which are sensory",core autism; became ASD
-object_preoccupation,DSM-IV,Autistic disorder,A3d,persistent preoccupation with parts of objects,,,core autism; became ASD
-object_preoccupation,DSM-5,Autism spectrum disorder,B1,repetitive use of objects such as lining up toys or flipping objects,,object part of B1,core autism
-sameness_routines,DSM-III,Infantile autism,E,"resistance to change, as one of the bizarre responses to the environment",,,"core autism; became autistic disorder, then ASD"
-sameness_routines,DSM-III,Childhood onset pervasive developmental disorder,B3,"resistance to change in the surroundings, or insistence on doing things the same way every time",,,dropped in DSM-III-R
-sameness_routines,DSM-III-R,Autistic disorder,C3,marked distress over changes in trivial aspects of the surroundings,,,core autism; became ASD
-sameness_routines,DSM-III-R,Autistic disorder,C4,unreasonable insistence on following routines in precise detail,,,core autism; became ASD
-sameness_routines,DSM-IV,Autistic disorder,A3b,inflexible adherence to specific nonfunctional routines or rituals,,,core autism; became ASD
-sameness_routines,DSM-5,Autism spectrum disorder,B2,"insistence on sameness, inflexible routines, ritualised patterns of verbal or nonverbal behaviour",,,core autism
-restricted_interests,DSM-III-R,Autistic disorder,C5,markedly restricted range of interests and preoccupation with one narrow interest,,,core autism; became ASD
-restricted_interests,DSM-IV,Autistic disorder,A3a,"preoccupation with one or more stereotyped, restricted interests abnormal in intensity or focus",,,core autism; became ASD
-restricted_interests,DSM-IV,Asperger's disorder,B,"restricted, repetitive and stereotyped behaviour, interests and activities: narrow intense interests, rigid routines, motor mannerisms, preoccupation with parts of objects",,"items identical to autistic disorder A3a-d, summarised in one row",merged into ASD
-restricted_interests,DSM-5,Autism spectrum disorder,B3,"highly restricted, fixated interests abnormal in intensity or focus",,,core autism
-sensory,DSM-III,Childhood onset pervasive developmental disorder,B6,"over- or under-sensitivity to sensory stimuli, such as hyperacusis",,,dropped in DSM-III-R
-sensory,DSM-5,Autism spectrum disorder,B4,"over- or under-reactivity to sensory input, or unusual interest in sensory aspects of the environment",,only edition with sensory as a criterion,core autism
-early_onset,DSM-I,"Schizophrenic reaction, childhood type",description,schizophrenic reactions occurring before puberty,,,separated from autism in DSM-III
-early_onset,DSM-II,"Schizophrenia, childhood type",description,schizophrenic symptoms appearing before puberty,,,separated from autism in DSM-III
-early_onset,DSM-III,Infantile autism,A,onset before 30 months of age,,,"core autism; became autistic disorder, then ASD"
-early_onset,DSM-III,Childhood onset pervasive developmental disorder,C,full syndrome begins after 30 months and before 12 years of age,,later onset than infantile autism,dropped in DSM-III-R
-early_onset,DSM-III-R,Autistic disorder,D,onset during infancy or childhood,,specify childhood onset after 36 months,core autism; became ASD
-early_onset,DSM-IV,Autistic disorder,B,"delays or abnormal functioning in social interaction, social language or imaginative play, starting before age 3",,,core autism; became ASD
-early_onset,DSM-5,Autism spectrum disorder,C,symptoms present in the early developmental period,,,core autism
-early_onset,DSM-5,Social (pragmatic) communication disorder,C,onset in the early developmental period,,,"separate diagnosis, carved out of the autism criteria"
-developmental_unevenness,DSM-I,"Schizophrenic reaction, childhood type",description,clinical picture shaped by the child's immaturity and plasticity,,DSM-I and DSM-II only,separated from autism in DSM-III
-developmental_unevenness,DSM-II,"Schizophrenia, childhood type",description,"general unevenness, gross immaturity and inadequacy in development",,DSM-I and DSM-II only,separated from autism in DSM-III
-separation_from_mother,DSM-II,"Schizophrenia, childhood type",description,failure to develop an identity separate from the mother's,,DSM-II only; psychoanalytic framing,separated from autism in DSM-III
-schizophrenia_relation,DSM-I,"Schizophrenic reaction, childhood type",description,classified as a schizophrenic (psychotic) reaction of childhood,,"opposite claims in one concept: included in I and II, excluded in III",separated from autism in DSM-III
-schizophrenia_relation,DSM-II,"Schizophrenia, childhood type",description,classified as schizophrenia with onset in childhood,,,separated from autism in DSM-III
-schizophrenia_relation,DSM-III,Infantile autism,F,"no delusions, hallucinations, loosening of associations or incoherence as in schizophrenia",,,"core autism; became autistic disorder, then ASD"
-schizophrenia_relation,DSM-III,Childhood onset pervasive developmental disorder,D,"no delusions, hallucinations, incoherence or marked loosening of associations",,,dropped in DSM-III-R
-intellectual_disability,DSM-II,"Schizophrenia, childhood type",description,"the developmental defects may lead to mental retardation, which is diagnosed as well",,,separated from autism in DSM-III
-intellectual_disability,DSM-IV,Asperger's disorder,E,"no clinically significant delay in cognitive development, self-help skills, adaptive behaviour other than social, or curiosity about the environment",,negated: requires the absence of delay,merged into ASD
-intellectual_disability,DSM-5,Autism spectrum disorder,E,not better explained by intellectual disability; the two often co-occur,,,core autism
-intellectual_disability,DSM-5,Autism spectrum disorder,specifier,specify with or without accompanying intellectual impairment,,,core autism
-differential_diagnosis,DSM-IV,Autistic disorder,C,not better accounted for by Rett's disorder or childhood disintegrative disorder,,,core autism; became ASD
-differential_diagnosis,DSM-IV,Asperger's disorder,F,criteria not met for another pervasive developmental disorder or schizophrenia,,,merged into ASD
-differential_diagnosis,DSM-IV,Childhood disintegrative disorder,D,not better accounted for by another pervasive developmental disorder or schizophrenia,,,merged into ASD
-differential_diagnosis,DSM-5,Social (pragmatic) communication disorder,D,"not explained by another medical or neurological condition, low grammar or vocabulary abilities, autism spectrum disorder, intellectual disability or global developmental delay",,explicitly excludes ASD,"separate diagnosis, carved out of the autism criteria"
-functional_impairment,DSM-IV,Asperger's disorder,C,"clinically significant impairment in social, occupational or other important areas",,,merged into ASD
-functional_impairment,DSM-5,Autism spectrum disorder,D,"symptoms cause clinically significant impairment in social, occupational or other important areas",,DSM-5 only,core autism
-functional_impairment,DSM-5,Social (pragmatic) communication disorder,B,"the deficits limit effective communication, social participation, relationships, school or work",,,"separate diagnosis, carved out of the autism criteria"
-later_life_presentation,DSM-III,"Infantile autism, residual state",description,once met the criteria for infantile autism; the full picture is gone but signs such as odd communication and social awkwardness remain,,,dropped in DSM-III-R
-later_life_presentation,DSM-5,Autism spectrum disorder,C,"symptoms may not show fully until social demands exceed capacity, and may be masked by learned strategies later in life",,second part of C,core autism
-anxiety_affect,DSM-III,Childhood onset pervasive developmental disorder,B1,"sudden excessive anxiety: free-floating anxiety, catastrophic reactions to everyday events, inability to be consoled, unexplained panic",,,dropped in DSM-III-R
-anxiety_affect,DSM-III,Childhood onset pervasive developmental disorder,B2,"constricted or inappropriate affect: lack of fitting fear, unexplained rage, extreme mood swings",,,dropped in DSM-III-R
-self_injury,DSM-III,Childhood onset pervasive developmental disorder,B7,"self-injury such as biting or hitting oneself, head-banging",,,dropped in DSM-III-R
-subthreshold_atypical,DSM-III,Atypical pervasive developmental disorder,description,distorted development of several basic functions involved in social skills and language that cannot be classed as infantile autism or childhood onset PDD,,,became PDD-NOS in DSM-III-R; ASD in DSM-5
-subthreshold_atypical,DSM-III-R,Pervasive developmental disorder not otherwise specified,description,"qualitative impairment in reciprocal social interaction and in verbal and nonverbal communication, without meeting the criteria for autistic disorder, schizophrenia, or schizotypal or schizoid personality disorder",,,became ASD in DSM-5
-subthreshold_atypical,DSM-IV,Pervasive developmental disorder not otherwise specified (including atypical autism),description,"severe, pervasive impairment in reciprocal social interaction together with impaired communication or stereotyped behaviour, interests and activities, without meeting the criteria for a specific PDD, schizophrenia, or schizotypal or avoidant personality disorder; includes atypical autism (late onset, atypical or subthreshold symptoms)",,DSM-IV-TR (2000) changed the wording to require social impairment plus one of the other two,merged into ASD
-spectrum_inclusion,DSM-III,Pervasive developmental disorders (class),class,"a new class of pervasive developmental disorders groups infantile autism, childhood onset PDD and atypical PDD, separate from childhood schizophrenia",,"classification text, not a criterion",class renamed ASD in DSM-5
-spectrum_inclusion,DSM-III-R,Pervasive developmental disorders (class),class,the class is reduced to autistic disorder and PDD not otherwise specified; childhood onset PDD is dropped,,"classification text, not a criterion",class renamed ASD in DSM-5
-spectrum_inclusion,DSM-IV,Pervasive developmental disorders (class),class,"the class holds autistic disorder, Rett's disorder, childhood disintegrative disorder, Asperger's disorder and PDD not otherwise specified",,"classification text, not a criterion",class renamed ASD in DSM-5
-spectrum_inclusion,DSM-5,Autism spectrum disorder,note,"people with a well-established DSM-IV diagnosis of autistic disorder, Asperger's disorder or PDD not otherwise specified should be given the diagnosis of autism spectrum disorder",,"classification text, not a criterion",core autism
-spectrum_inclusion,DSM-5,Autism spectrum disorder,specifier,"specify if associated with a known medical or genetic condition, such as Rett syndrome, or an environmental factor",,,core autism
-regression,DSM-IV,Childhood disintegrative disorder,A,"apparently normal development for at least the first 2 years: communication, relationships, play, adaptive behaviour",,,merged into ASD
-regression,DSM-IV,Childhood disintegrative disorder,B,"clinically significant loss, before age 10, of earlier skills in at least two areas: language, social or adaptive skills, bowel or bladder control, play, motor skills",,,merged into ASD
-regression,DSM-IV,Rett's disorder,A,"apparently normal prenatal, perinatal and early psychomotor development through the first 5 months, and normal head size at birth",,,"removed from DSM-5; when autism is also present, coded with the 'known genetic condition' specifier"
-regression,DSM-IV,Rett's disorder,B3,"loss of social engagement early in the course, though interaction often develops later",,,"removed from DSM-5; when autism is also present, coded with the 'known genetic condition' specifier"
-head_growth,DSM-IV,Rett's disorder,B1,slowing of head growth between 5 and 48 months,,,"removed from DSM-5; when autism is also present, coded with the 'known genetic condition' specifier"
-motor_decline,DSM-IV,Rett's disorder,B2,loss of purposeful hand skills between 5 and 30 months,,,"removed from DSM-5; when autism is also present, coded with the 'known genetic condition' specifier"
-motor_decline,DSM-IV,Rett's disorder,B4,poorly coordinated gait or trunk movements,,,"removed from DSM-5; when autism is also present, coded with the 'known genetic condition' specifier"
-support_needs,DSM-5,Autism spectrum disorder,severity,"severity rated separately for social communication and for restricted repetitive behaviour, from requiring support to requiring very substantial support",,DSM-5 only,core autism
-nonliteral_language,DSM-5,Social (pragmatic) communication disorder,A4,"difficulty understanding what is not said explicitly, and non-literal or ambiguous meaning such as idioms, humour and metaphor",,,"separate diagnosis, carved out of the autism criteria"
+concept,edition,condition,criterion,paraphrase,official_text,note
+social_reciprocity,DSM-I,"Schizophrenic reaction, childhood type",description,"psychotic reactions in children marked mainly by autism, i.e. withdrawal into the self",,"'autism' here in Bleuler's sense: withdrawal, not today's diagnosis"
+social_reciprocity,DSM-II,"Schizophrenia, childhood type",description,"autistic, atypical and withdrawn behaviour",,
+social_reciprocity,DSM-III,Infantile autism,B,pervasive lack of responsiveness to other people,,
+social_reciprocity,DSM-III,Childhood onset pervasive developmental disorder,A,"gross, lasting impairment in social relationships: lack of fitting emotional response, inappropriate clinging, asociality, lack of empathy",,
+social_reciprocity,DSM-III,Schizoid disorder of childhood or adolescence,D,"general avoidance of social contact outside the family, especially with peers",,check the items against the text
+social_reciprocity,DSM-III-R,Autistic disorder,A1,marked lack of awareness that others exist or have feelings,,
+social_reciprocity,DSM-III-R,Autistic disorder,A2,"lack of comfort-seeking, or odd comfort-seeking, when distressed",,
+social_reciprocity,DSM-IV,Autistic disorder,A1c,"lack of spontaneous sharing of enjoyment, interests or achievements with others",,
+social_reciprocity,DSM-IV,Autistic disorder,A1d,lack of social or emotional reciprocity,,
+social_reciprocity,DSM-IV,Asperger's disorder,A,"qualitative impairment in social interaction: nonverbal behaviour, peer relationships, sharing enjoyment, social or emotional reciprocity",,"items identical to autistic disorder A1a-d, summarised in one row so DSM-IV wording is not counted twice"
+social_reciprocity,DSM-IV,Childhood disintegrative disorder,C,abnormal social interaction,,C lists all three autism domains; only the social part kept here
+social_reciprocity,DSM-5,Autism spectrum disorder,A1,"deficits in social-emotional reciprocity: abnormal social approach, reduced sharing of interests and emotions, failure to initiate or respond to social interaction",,
+social_reciprocity,DSM-5,Social (pragmatic) communication disorder,A1,"deficits in using communication for social purposes, such as greeting and sharing information, in a way that fits the context",,
+nonverbal_communication,DSM-III-R,Autistic disorder,B2,"markedly abnormal nonverbal communication such as eye gaze, facial expression, posture and gesture",,
+nonverbal_communication,DSM-IV,Autistic disorder,A1a,"marked impairment in nonverbal behaviours that regulate interaction: eye contact, facial expression, body posture, gestures",,
+nonverbal_communication,DSM-5,Autism spectrum disorder,A2,"deficits in nonverbal communication used in social interaction: poor eye contact and body language, little understanding or use of gestures and facial expression",,
+relationships,DSM-III,Schizoid disorder of childhood or adolescence,A,"lack of close friends of similar age, other than a relative or another socially isolated child",,check the items against the text
+relationships,DSM-III,Schizoid disorder of childhood or adolescence,B,lack of interest in making friends,,check the items against the text
+relationships,DSM-III,Schizoid disorder of childhood or adolescence,C,lack of pleasure in the usual interactions with peers,,check the items against the text
+relationships,DSM-III-R,Autistic disorder,A4,absent or abnormal social play,,could also go under play_imagination
+relationships,DSM-III-R,Autistic disorder,A5,gross impairment in the ability to make friends with peers,,
+relationships,DSM-IV,Autistic disorder,A1b,failure to develop peer relationships appropriate to developmental level,,
+relationships,DSM-5,Autism spectrum disorder,A3,"deficits in developing, maintaining and understanding relationships, including adjusting behaviour to social contexts and interest in peers",,
+relationships,DSM-5,Social (pragmatic) communication disorder,A2,"difficulty adapting communication to the context or listener, such as speaking differently in a classroom and a playground, or to a child and an adult",,
+language_delay,DSM-III,Infantile autism,C,gross deficits in language development,,
+language_delay,DSM-III-R,Autistic disorder,B1,"absence of any means of communication: babbling, facial expression, gesture, mime or spoken language",,
+language_delay,DSM-IV,Autistic disorder,A2a,"delayed or absent spoken language, not compensated by gesture or mime",,dropped as a criterion in DSM-5 (became a specifier)
+language_delay,DSM-IV,Asperger's disorder,D,"general delay in language: no single words by age 2, no communicative phrases by age 3",,
+language_delay,DSM-IV,Rett's disorder,B5,"severely impaired expressive and receptive language, with severe psychomotor retardation",,
+language_delay,DSM-5,Autism spectrum disorder,specifier,accompanying language impairment,,
+conversation,DSM-III-R,Autistic disorder,B6,marked inability to start or keep up a conversation despite adequate speech,,
+conversation,DSM-IV,Autistic disorder,A2b,"in people with adequate speech, marked inability to start or sustain a conversation",,
+conversation,DSM-5,Autism spectrum disorder,A1,failure of normal back-and-forth conversation,,given as an example within A1; same criterion also under social_reciprocity
+conversation,DSM-5,Social (pragmatic) communication disorder,A3,"difficulty following the rules of conversation and storytelling: taking turns, rephrasing when misunderstood, signals that regulate interaction",,
+atypical_speech,DSM-III,Infantile autism,D,"where speech exists, peculiar patterns such as echolalia, metaphorical language, pronoun reversal",,
+atypical_speech,DSM-III,Childhood onset pervasive developmental disorder,B5,speech abnormalities such as a question-like melody or a monotonous voice,,
+atypical_speech,DSM-III-R,Autistic disorder,B4,"marked abnormalities in how speech is produced: volume, pitch, stress, rate, rhythm, intonation",,prosody; only edition with a separate prosody item
+atypical_speech,DSM-III-R,Autistic disorder,B5,"marked abnormalities in form or content of speech, including echolalia, pronoun reversal, idiosyncratic words",,
+atypical_speech,DSM-IV,Autistic disorder,A2c,stereotyped and repetitive or idiosyncratic use of language,,
+atypical_speech,DSM-5,Autism spectrum disorder,B1,stereotyped or repetitive speech such as echolalia and idiosyncratic phrases,,speech part of B1; B1 also under motor_stereotypies and object_preoccupation
+play_imagination,DSM-III-R,Autistic disorder,A3,absent or impaired imitation,,
+play_imagination,DSM-III-R,Autistic disorder,B3,"absence of imaginative activity such as role play, fantasy characters or interest in stories",,
+play_imagination,DSM-IV,Autistic disorder,A2d,"lack of varied, spontaneous make-believe or social imitative play",,
+play_imagination,DSM-5,Autism spectrum disorder,A3,difficulty sharing imaginative play,,example within A3; same criterion also under relationships
+motor_stereotypies,DSM-III,Childhood onset pervasive developmental disorder,B4,"odd motor movements such as peculiar posture, peculiar hand or finger movements, walking on tiptoe",,
+motor_stereotypies,DSM-III-R,Autistic disorder,C1,"stereotyped body movements such as hand-flicking, spinning, head-banging",,
+motor_stereotypies,DSM-IV,Autistic disorder,A3c,"stereotyped and repetitive motor mannerisms such as hand or finger flapping, whole-body movements",,
+motor_stereotypies,DSM-IV,Rett's disorder,B2,stereotyped hand movements such as hand-wringing or hand-washing after the loss of hand skills,,second part of B2
+motor_stereotypies,DSM-5,Autism spectrum disorder,B1,stereotyped or repetitive motor movements,,motor part of B1
+object_preoccupation,DSM-III,Infantile autism,E,"peculiar interest in, or attachment to, animate or inanimate objects",,E is one criterion with two parts; the other part is under sameness_routines
+object_preoccupation,DSM-III-R,Autistic disorder,C2,"persistent preoccupation with parts of objects, or attachment to unusual objects",,"examples include sniffing and feeling textures, which are sensory"
+object_preoccupation,DSM-IV,Autistic disorder,A3d,persistent preoccupation with parts of objects,,
+object_preoccupation,DSM-5,Autism spectrum disorder,B1,repetitive use of objects such as lining up toys or flipping objects,,object part of B1
+sameness_routines,DSM-III,Infantile autism,E,"resistance to change, as one of the bizarre responses to the environment",,
+sameness_routines,DSM-III,Childhood onset pervasive developmental disorder,B3,"resistance to change in the surroundings, or insistence on doing things the same way every time",,
+sameness_routines,DSM-III-R,Autistic disorder,C3,marked distress over changes in trivial aspects of the surroundings,,
+sameness_routines,DSM-III-R,Autistic disorder,C4,unreasonable insistence on following routines in precise detail,,
+sameness_routines,DSM-IV,Autistic disorder,A3b,inflexible adherence to specific nonfunctional routines or rituals,,
+sameness_routines,DSM-5,Autism spectrum disorder,B2,"insistence on sameness, inflexible routines, ritualised patterns of verbal or nonverbal behaviour",,
+restricted_interests,DSM-III-R,Autistic disorder,C5,markedly restricted range of interests and preoccupation with one narrow interest,,
+restricted_interests,DSM-IV,Autistic disorder,A3a,"preoccupation with one or more stereotyped, restricted interests abnormal in intensity or focus",,
+restricted_interests,DSM-IV,Asperger's disorder,B,"restricted, repetitive and stereotyped behaviour, interests and activities: narrow intense interests, rigid routines, motor mannerisms, preoccupation with parts of objects",,"items identical to autistic disorder A3a-d, summarised in one row"
+restricted_interests,DSM-5,Autism spectrum disorder,B3,"highly restricted, fixated interests abnormal in intensity or focus",,
+sensory,DSM-III,Childhood onset pervasive developmental disorder,B6,"over- or under-sensitivity to sensory stimuli, such as hyperacusis",,
+sensory,DSM-5,Autism spectrum disorder,B4,"over- or under-reactivity to sensory input, or unusual interest in sensory aspects of the environment",,only edition with sensory as a criterion
+early_onset,DSM-I,"Schizophrenic reaction, childhood type",description,schizophrenic reactions occurring before puberty,,
+early_onset,DSM-II,"Schizophrenia, childhood type",description,schizophrenic symptoms appearing before puberty,,
+early_onset,DSM-III,Infantile autism,A,onset before 30 months of age,,
+early_onset,DSM-III,Childhood onset pervasive developmental disorder,C,full syndrome begins after 30 months and before 12 years of age,,later onset than infantile autism
+early_onset,DSM-III-R,Autistic disorder,D,onset during infancy or childhood,,specify childhood onset after 36 months
+early_onset,DSM-IV,Autistic disorder,B,"delays or abnormal functioning in social interaction, social language or imaginative play, starting before age 3",,
+early_onset,DSM-5,Autism spectrum disorder,C,symptoms present in the early developmental period,,
+early_onset,DSM-5,Social (pragmatic) communication disorder,C,onset in the early developmental period,,
+developmental_unevenness,DSM-I,"Schizophrenic reaction, childhood type",description,clinical picture shaped by the child's immaturity and plasticity,,DSM-I and DSM-II only
+developmental_unevenness,DSM-II,"Schizophrenia, childhood type",description,"general unevenness, gross immaturity and inadequacy in development",,DSM-I and DSM-II only
+separation_from_mother,DSM-II,"Schizophrenia, childhood type",description,failure to develop an identity separate from the mother's,,DSM-II only; psychoanalytic framing
+psychotic_symptoms,DSM-I,"Schizophrenic reaction, childhood type",description,"a schizophrenic, psychotic reaction in childhood",,
+psychotic_symptoms,DSM-II,"Schizophrenia, childhood type",description,schizophrenia beginning in childhood,,
+psychotic_symptoms,DSM-III,Infantile autism,F,"delusions, hallucinations, loosening of associations and incoherence, as in schizophrenia",,
+psychotic_symptoms,DSM-III,Childhood onset pervasive developmental disorder,D,"delusions, hallucinations, incoherence or marked loosening of associations",,
+intellectual_impairment,DSM-II,"Schizophrenia, childhood type",description,"the developmental defects may lead to mental retardation, which is diagnosed as well",,
+intellectual_impairment,DSM-IV,Asperger's disorder,E,"delay in cognitive development, self-help skills, adaptive behaviour or curiosity about the environment",,
+intellectual_impairment,DSM-5,Autism spectrum disorder,E,intellectual disability occurring together with autism,,
+intellectual_impairment,DSM-5,Autism spectrum disorder,specifier,accompanying intellectual impairment,,
+functional_impairment,DSM-IV,Asperger's disorder,C,"clinically significant impairment in social, occupational or other important areas",,
+functional_impairment,DSM-5,Autism spectrum disorder,D,"symptoms cause clinically significant impairment in social, occupational or other important areas",,DSM-5 only
+functional_impairment,DSM-5,Social (pragmatic) communication disorder,B,"the deficits limit effective communication, social participation, relationships, school or work",,
+later_life_presentation,DSM-III,"Infantile autism, residual state",description,"residual signs of autism later in life, such as odd communication and social awkwardness",,
+later_life_presentation,DSM-5,Autism spectrum disorder,C,"symptoms may not show fully until social demands exceed capacity, and may be masked by learned strategies later in life",,second part of C
+anxiety_affect,DSM-III,Childhood onset pervasive developmental disorder,B1,"sudden excessive anxiety: free-floating anxiety, catastrophic reactions to everyday events, inability to be consoled, unexplained panic",,
+anxiety_affect,DSM-III,Childhood onset pervasive developmental disorder,B2,"constricted or inappropriate affect: lack of fitting fear, unexplained rage, extreme mood swings",,
+self_injury,DSM-III,Childhood onset pervasive developmental disorder,B7,"self-injury such as biting or hitting oneself, head-banging",,
+regression,DSM-IV,Childhood disintegrative disorder,A,"apparently normal development for at least the first 2 years: communication, relationships, play, adaptive behaviour",,
+regression,DSM-IV,Childhood disintegrative disorder,B,"clinically significant loss, before age 10, of earlier skills in at least two areas: language, social or adaptive skills, bowel or bladder control, play, motor skills",,
+regression,DSM-IV,Rett's disorder,A,"apparently normal prenatal, perinatal and early psychomotor development through the first 5 months, and normal head size at birth",,
+regression,DSM-IV,Rett's disorder,B3,"loss of social engagement early in the course, though interaction often develops later",,
+head_growth,DSM-IV,Rett's disorder,B1,slowing of head growth between 5 and 48 months,,
+motor_decline,DSM-IV,Rett's disorder,B2,loss of purposeful hand skills between 5 and 30 months,,
+motor_decline,DSM-IV,Rett's disorder,B4,poorly coordinated gait or trunk movements,,
+support_needs,DSM-5,Autism spectrum disorder,severity,"severity rated separately for social communication and for restricted repetitive behaviour, from requiring support to requiring very substantial support",,DSM-5 only
+nonliteral_language,DSM-5,Social (pragmatic) communication disorder,A4,"difficulty understanding what is not said explicitly, and non-literal or ambiguous meaning such as idioms, humour and metaphor",,
