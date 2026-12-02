@@ -77,8 +77,8 @@ developmental_unevenness,DSM-II,"Schizophrenia, childhood type",description,"gen
 separation_from_mother,DSM-II,"Schizophrenia, childhood type",description,failure to develop an identity separate from the mother's,,DSM-II only; psychoanalytic framing
 psychotic_symptoms,DSM-I,"Schizophrenic reaction, childhood type",description,"a schizophrenic, psychotic reaction in childhood",,
 psychotic_symptoms,DSM-II,"Schizophrenia, childhood type",description,schizophrenia beginning in childhood,,
-psychotic_symptoms,DSM-III,Infantile autism,F,"delusions, hallucinations, loosening of associations and incoherence, as in schizophrenia",,
-psychotic_symptoms,DSM-III,Childhood onset pervasive developmental disorder,D,"delusions, hallucinations, incoherence or marked loosening of associations",,
+absence_of_psychosis,DSM-III,Infantile autism,F,"no delusions, hallucinations, loosening of associations or incoherence as in schizophrenia",,"autism defined as distinct from schizophrenia; opposite of psychotic_symptoms (DSM-I, DSM-II), so kept apart"
+absence_of_psychosis,DSM-III,Childhood onset pervasive developmental disorder,D,"no delusions, hallucinations, incoherence or marked loosening of associations",,"autism defined as distinct from schizophrenia; opposite of psychotic_symptoms (DSM-I, DSM-II), so kept apart"
 intellectual_impairment,DSM-II,"Schizophrenia, childhood type",description,"the developmental defects may lead to mental retardation, which is diagnosed as well",,
 intellectual_impairment,DSM-IV,Asperger's disorder,E,"delay in cognitive development, self-help skills, adaptive behaviour or curiosity about the environment",,
 intellectual_impairment,DSM-5,Autism spectrum disorder,E,intellectual disability occurring together with autism,,
