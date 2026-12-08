@@ -1,140 +1,107 @@
 concept,seed
-social_reciprocity,social reciprocity
 social_reciprocity,emotional reciprocity
-social_reciprocity,social withdrawal
 social_reciprocity,aloofness
+social_reciprocity,social withdrawal
 social_reciprocity,lack of empathy
-social_reciprocity,indifference to other people
 social_reciprocity,joint attention
-social_reciprocity,sharing enjoyment with others
-social_reciprocity,unresponsive to people
+social_reciprocity,indifference to people
 nonverbal_communication,eye contact
-nonverbal_communication,avoiding eye contact
 nonverbal_communication,gestures
 nonverbal_communication,pointing
 nonverbal_communication,facial expressions
-nonverbal_communication,body language
-nonverbal_communication,nonverbal communication
+nonverbal_communication,body posture
 relationships,friendships
-relationships,making friends
 relationships,peer relationships
-relationships,social isolation
+relationships,isolation
 relationships,loneliness
-relationships,playing with other children
-relationships,social skills
+relationships,companionship
 language_delay,language delay
-language_delay,speech delay
-language_delay,delayed speech
-language_delay,non-speaking
 language_delay,mutism
 language_delay,first words
 language_delay,minimally verbal
-language_delay,language development
-conversation,conversation
+language_delay,late talking
 conversation,back-and-forth conversation
 conversation,turn-taking
-conversation,small talk
-conversation,starting a conversation
-conversation,conversational skills
+conversation,chit-chat
+conversation,dialogue
 atypical_speech,echolalia
 atypical_speech,pronoun reversal
-atypical_speech,idiosyncratic language
+atypical_speech,neologisms
 atypical_speech,monotone voice
 atypical_speech,unusual prosody
 atypical_speech,scripted speech
-atypical_speech,pedantic speech
-atypical_speech,repeating phrases
+atypical_speech,pedantic phrasing
 play_imagination,pretend play
 play_imagination,make-believe
-play_imagination,imaginative play
-play_imagination,symbolic play
+play_imagination,imagination
 play_imagination,imitation
-play_imagination,role play
+play_imagination,fantasy
 motor_stereotypies,stereotypies
 motor_stereotypies,hand flapping
 motor_stereotypies,rocking
 motor_stereotypies,spinning
-motor_stereotypies,repetitive movements
 motor_stereotypies,toe walking
-motor_stereotypies,finger flicking
 motor_stereotypies,stimming
+motor_stereotypies,finger flicking
 object_preoccupation,lining up toys
-object_preoccupation,spinning wheels
 object_preoccupation,parts of objects
-object_preoccupation,attachment to objects
-object_preoccupation,fascination with objects
-object_preoccupation,repetitive use of objects
+object_preoccupation,wheels
+object_preoccupation,collecting
+object_preoccupation,gadgets
 sameness_routines,insistence on sameness
 sameness_routines,routines
 sameness_routines,rituals
 sameness_routines,resistance to change
 sameness_routines,rigidity
 sameness_routines,inflexibility
-sameness_routines,need for predictability
+sameness_routines,predictability
 restricted_interests,special interests
-restricted_interests,restricted interests
 restricted_interests,obsessions
 restricted_interests,preoccupations
-restricted_interests,narrow interests
 restricted_interests,fixations
 restricted_interests,encyclopedic knowledge
-sensory,sensory sensitivity
+restricted_interests,narrow focus
 sensory,sensory overload
 sensory,hypersensitivity
-sensory,hyposensitivity
-sensory,sensory processing
-sensory,sensitivity to noise
+sensory,hyporeactivity
 sensory,covering ears
 sensory,aversion to textures
-sensory,insensitivity to pain
+sensory,pain tolerance
 early_onset,early onset
 early_onset,infancy
 early_onset,toddlerhood
-early_onset,first years of life
-early_onset,early signs
-early_onset,early childhood
-early_onset,before age three
+early_onset,preschool years
+early_onset,before three
 developmental_unevenness,uneven development
 developmental_unevenness,immaturity
-developmental_unevenness,developmental delay
-developmental_unevenness,arrested development
 developmental_unevenness,splinter skills
-developmental_unevenness,uneven abilities
-separation_from_mother,symbiosis with the mother
+developmental_unevenness,patchy abilities
+separation_from_mother,maternal symbiosis
 separation_from_mother,mother-child bond
 separation_from_mother,separation-individuation
-separation_from_mother,maternal attachment
-separation_from_mother,ego development
-separation_from_mother,identity formation
+separation_from_mother,ego formation
+separation_from_mother,identity
 psychotic_symptoms,psychosis
 psychotic_symptoms,schizophrenia
-psychotic_symptoms,childhood schizophrenia
 psychotic_symptoms,delusions
 psychotic_symptoms,hallucinations
-psychotic_symptoms,psychotic
-absence_of_psychosis,no delusions
-absence_of_psychosis,no hallucinations
-absence_of_psychosis,not psychotic
-absence_of_psychosis,distinct from schizophrenia
-absence_of_psychosis,absence of psychosis
+psychotic_symptoms,insanity
 absence_of_psychosis,intact reality testing
+absence_of_psychosis,lucidity
+absence_of_psychosis,coherent thinking
+absence_of_psychosis,non-psychotic
 intellectual_impairment,intellectual disability
 intellectual_impairment,mental retardation
 intellectual_impairment,low IQ
 intellectual_impairment,cognitive impairment
-intellectual_impairment,learning disability
-intellectual_impairment,mentally handicapped
-intellectual_impairment,developmental disability
-functional_impairment,functional impairment
-functional_impairment,daily living skills
+intellectual_impairment,feeble-mindedness
+functional_impairment,daily living
 functional_impairment,adaptive functioning
-functional_impairment,independent living
-functional_impairment,quality of life
-functional_impairment,impairment in daily life
+functional_impairment,independence
+functional_impairment,wellbeing
 later_life_presentation,masking
 later_life_presentation,camouflaging
 later_life_presentation,adult diagnosis
-later_life_presentation,late diagnosis
 later_life_presentation,residual symptoms
 later_life_presentation,compensating strategies
 anxiety_affect,anxiety
@@ -143,44 +110,37 @@ anxiety_affect,tantrums
 anxiety_affect,meltdowns
 anxiety_affect,mood swings
 anxiety_affect,rage
-anxiety_affect,emotional dysregulation
+anxiety_affect,affective dysregulation
 anxiety_affect,fearfulness
 self_injury,self-injury
-self_injury,head banging
-self_injury,self-harm
-self_injury,self-injurious behaviour
 self_injury,biting oneself
-self_injury,hitting oneself
 self_injury,skin picking
+self_injury,hair pulling
+self_injury,scratching
 regression,regression
-regression,loss of skills
-regression,loss of language
-regression,developmental regression
 regression,deterioration
-regression,losing words
+regression,disintegration
+regression,loss of acquired competencies
+regression,backsliding
 head_growth,head circumference
-head_growth,head growth
 head_growth,microcephaly
 head_growth,macrocephaly
-head_growth,brain growth
 head_growth,brain size
-motor_decline,loss of hand skills
-motor_decline,hand wringing
+head_growth,skull growth
 motor_decline,gait abnormality
 motor_decline,ataxia
-motor_decline,motor decline
-motor_decline,poor coordination
+motor_decline,clumsiness
+motor_decline,dyspraxia
+motor_decline,declining dexterity
 support_needs,support needs
-support_needs,level of support
-support_needs,high-functioning
-support_needs,low-functioning
-support_needs,severity level
-support_needs,requiring substantial support
+support_needs,severity
+support_needs,level of assistance
+support_needs,supervision
 nonliteral_language,literal interpretation
 nonliteral_language,idioms
 nonliteral_language,sarcasm
 nonliteral_language,irony
 nonliteral_language,jokes
 nonliteral_language,metaphors
-nonliteral_language,figurative language
-nonliteral_language,pragmatic language
+nonliteral_language,figurative meaning
+nonliteral_language,pragmatics
