@@ -146,16 +146,16 @@ nonliteral_language,metaphors
 nonliteral_language,figurative language
 nonliteral_language,pragmatics
 baseline_psychology,hypnosis
-baseline_psychology,placebo
+baseline_psychology,pyromania
 baseline_psychology,groupthink
 baseline_psychology,deindividuation
 baseline_psychology,authoritarianism
 baseline_psychology,machiavellianism
 baseline_psychology,narcissism
-baseline_psychology,neuroticism
-baseline_psychology,conscientiousness
-baseline_psychology,agreeableness
-baseline_psychology,extraversion
+baseline_psychology,kleptomania
+baseline_psychology,logotherapy
+baseline_psychology,psychokinesis
+baseline_psychology,hypnagogia
 baseline_psychology,conformity
 baseline_psychology,obedience
 baseline_psychology,prejudice
@@ -174,4 +174,4 @@ baseline_psychology,mesmerism
 baseline_psychology,heuristics
 baseline_psychology,priming
 baseline_psychology,self-actualization
-baseline_psychology,dissociation
+baseline_psychology,graphology
