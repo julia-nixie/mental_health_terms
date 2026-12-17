@@ -17,6 +17,8 @@ MIN_MONTHS = 12     # no regression with fewer months that have a hit
 HAC_LAGS = 12       # months of autocorrelation allowed for in the p-values
 ALPHA = 0.05        # solid line if significant, dashed if not
 SIG_ON = "p_fdr"    # "p_fdr" (adjusted across all terms) or "p" (unadjusted)
+OUT = "reddit_monthly_trends.jpg"   # the figure is saved here ("" = do not save)
+DPI = 150
 
 rd = pd.read_csv("merged_counts.csv")
 rd = rd[rd["type"] == "total"].copy()
@@ -93,6 +95,8 @@ for ax in axs.flat[len(terms):]:
 fig.supylabel("per million rows" + (f", {SMOOTH}-month window" if SMOOTH > 1 else "")
               + f"; regression weighted by monthly counts, solid = significant ({SIG_ON} < {ALPHA})")
 fig.tight_layout()
+if OUT:
+    fig.savefig(OUT, dpi=DPI)
 plt.show()
 
 try:
